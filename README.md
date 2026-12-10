@@ -4,9 +4,11 @@ Datos públicos de la SBS (Perú) para consumo de la app **Apalancate** (y uso p
 
 ## Qué contiene
 
-`data/sbs_financials.json` con el resultado neto (utilidad/pérdida) por entidad financiera, extraído de los **Estados de Ganancias y Pérdidas** publicados por la SBS:
+`data/sbs_financials.json` con datos extraídos de los reportes oficiales publicados por la SBS (Perú).
 
-| Sistema | Código reporte | Hoja | URL base (corte ejemplo oct-2026) |
+### 1) Resultado neto (utilidad/pérdida) — Estado de Ganancias y Pérdidas
+
+| Sistema | Código reporte | Hoja | Ejemplo (oct-2026) |
 |---|---|---:|---|
 | Banca Múltiple | `B-2201` | `2` | <https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-2201-oc2026.XLS> |
 | Empresas Financieras | `B-3101` | `2` | <https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-3101-oc2026.XLS> |
@@ -15,7 +17,20 @@ Datos públicos de la SBS (Perú) para consumo de la app **Apalancate** (y uso p
 
 - Campo extraído: fila **`RESULTADO NETO DEL EJERCICIO`** (MN / ME / TOTAL).
 - Unidad: **miles de S/** (según el propio reporte SBS).
-- Cada reporte en el JSON incluye su `source_url` exacto.
+
+### 2) Indicadores financieros (todos los indicadores del reporte)
+
+| Sistema | Código reporte | Hoja | Ejemplo (oct-2026) |
+|---|---|---:|---|
+| Banca Múltiple | `B-2401` | `3` | <https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-2401-oc2026.XLS> |
+| Empresas Financieras | `B-3301` | `3` | <https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-3301-oc2026.XLS> |
+| Cajas Municipales | `C-1301` | `Indic-CM` | <https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-1301-oc2026.XLS> |
+| Cajas Rurales | `C-2301` | `Indic-CR` | <https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-2301-oc2026.XLS> |
+
+- Se extraen **todos** los indicadores presentes en la hoja (ROE, ROA, morosidad, calidad, solvencia, liquidez, eficiencia, etc., según lo publicado por SBS).
+- Cada indicador queda como una serie por entidad para que la app elija cuál graficar.
+
+Cada reporte en el JSON incluye su `source_url` exacto.
 
 Fuentes oficiales:
 - Portal SBS: <https://www.sbs.gob.pe/estadisticas-y-publicaciones/estadisticas->
@@ -25,12 +40,16 @@ Fuentes oficiales:
 
 ## Estructura del JSON
 
-- `schema_version`: versión del esquema.
+- `schema_version`: versión del esquema (`2`).
 - `source`: proveedor y URLs base.
 - `cutoff`: año/mes/corte.
 - `unit` / `currency`: unidad y moneda.
 - `systems.<sistema>.reports.resultado_neto.items[]`: `{ entidad, mn_miles_s, me_miles_s, total_miles_s }`.
-- `systems.<sistema>.reports.indicadores`: **reservado** para futuros indicadores (ROE, ROA, morosidad, calidad, etc.). Por ahora `status: "pendiente_extraccion"`. Los reportes de indicadores por sistema son: `B-2401` (banca), `B-3301` (financieras), `C-1301` (CMAC), `C-2301` (CRAC).
+- `systems.<sistema>.reports.indicadores.catalog[]`: lista de indicadores, cada uno:
+  - `key`: identificador estable (slug).
+  - `label`: nombre del indicador tal como aparece en el reporte SBS.
+  - `group`: grupo/sección (ej. `SOLVENCIA`, `CALIDAD DE ACTIVOS`, `RENTABILIDAD`, etc., cuando existe).
+  - `items[]`: `{ entidad, valor, es_total }` (`valor` numérico según el reporte; `es_total` marca filas agregadas tipo "TOTAL ...").
 
 ## Actualizar datos
 

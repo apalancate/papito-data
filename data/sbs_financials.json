@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "generated_at_utc": "2026-12-10T18:15:15+00:00",
+  "schema_version": 2,
+  "generated_at_utc": "2026-12-10T18:35:16+00:00",
   "source": {
     "provider": "Superintendencia de Banca, Seguros y AFP (SBS Perú)",
     "portal_url": "https://www.sbs.gob.pe/estadisticas-y-publicaciones/estadisticas-",
@@ -157,10 +157,2474 @@
         "indicadores": {
           "label": "Indicadores Financieros por Empresa Bancaria",
           "report_code": "B-2401",
+          "sheet": "3",
           "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-2401-oc2026.XLS",
-          "status": "pendiente_extraccion",
-          "items": [],
-          "note": "Estructura reservada para ROE/ROA/morosidad/calidad etc. Extraer desde el XLS fuente."
+          "catalog": [
+            {
+              "key": "ratio_de_capital_global_al_31_08_2026",
+              "label": "Ratio de Capital Global (al 31/08/2026)",
+              "group": "SOLVENCIA",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 15.831467,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 13.657727,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 17.523234,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 15.733205,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 15.211409,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 17.384814,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 26.359598,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 15.249098,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 20.93073,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 14.339198,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 18.565422,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 18.450528,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 22.064566,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 15.674209,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 44.818601,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 43.693681,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 27.226026,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 23.585348,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 18.486661,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 21.5715,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 17.13,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "pasivo_total_capital_social_y_reservas_n_de_veces",
+              "label": "Pasivo Total / Capital Social y Reservas ( N° de veces )",
+              "group": "SOLVENCIA",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 8.01,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 4.05,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 10.12,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 6.2,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 11.32,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 5.84,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 10.09,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 8.58,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 7.6,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 6.2,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 5.95,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 7.61,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 3.6,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 6.32,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 2.86,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 7.27,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 5.9,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 4.14,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 3.51,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 6.14,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 8.12,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_criterio_sbs_creditos_directos",
+              "label": "Créditos Atrasados (criterio SBS)* / Créditos Directos",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 2.63,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 4.36,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 2.6,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 4.53,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 3.04,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 3.46,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 2.06,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 3.79,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 2.06,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 2.38,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 2.25,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 3.35,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 2.47,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 1.07,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 5.31,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 3.41,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 3.4,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 2.74,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_con_mas_de_90_dias_de_atraso_creditos_directos",
+              "label": "Créditos Atrasados con más de 90 días de atraso / Créditos Directos",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 2.358167,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 4.100115,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 2.275864,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 4.365917,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 2.848705,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 3.029128,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 1.934134,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 2.491385,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 1.808539,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 2.170656,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 1.742137,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 3.083952,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 2.258402,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 1.069088,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 3.217376,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 3.112371,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 2.420716,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 2.394139,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_refinanciados_y_reestructurados_creditos_directos",
+              "label": "Créditos Refinanciados y Reestructurados / Créditos Directos",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 1.55,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 2.7,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 1.09,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 1.89,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 1.15,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 3.73,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 0.82,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 1.12,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 0.53,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 0.89,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 2.33,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 1.43,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 0.69,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 0.11,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 4.4,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 3.26,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 1.53,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_mn_criterio_sbs_creditos_directos_mn",
+              "label": "Créditos Atrasados MN (criterio SBS)* / Créditos Directos MN",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 3.04,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 4.12,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 3.23,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 5.05,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 3.12,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 3.82,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 2.36,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 3.78,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 2.09,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 2.38,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 1.55,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 3.35,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 2.74,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 5.31,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 3.41,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 3.4,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 3.17,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_me_criterio_sbs_creditos_directos_me",
+              "label": "Créditos Atrasados ME (criterio SBS)* / Créditos Directos ME",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 1.5,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 7.54,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 1.32,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 3.03,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 2.85,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 2.39,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 1.19,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 17.25,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 1.97,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 2.73,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 1.93,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 16.07,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 1.6,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "provisiones_creditos_atrasados",
+              "label": "Provisiones / Créditos Atrasados",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 166.96,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 172.73,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 187.73,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 173.62,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 192.88,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 202.67,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 161.2,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 165.31,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 154.93,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 316.01,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 193.4,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 212.35,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 253.05,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 158.9,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 168.11,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 402.72,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 275.08,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 184.99,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "cartera_atrasada_ajustada",
+              "label": "Cartera Atrasada Ajustada **",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 4.421244,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 6.474467,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 4.003775,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 9.562257,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 4.103086,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 4.59841,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 3.902451,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 8.131982,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 3.442089,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 10.871587,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 2.332982,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 12.560128,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 8.334127,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 1.069088,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 0.541055,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 12.011064,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 11.649082,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 13.60976,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 4.637286,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "cartera_de_alto_riesgo_ajustada",
+              "label": "Cartera de Alto Riesgo Ajustada ***",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 5.938761,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 9.127244,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 5.077837,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 11.403718,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 5.239447,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 8.271225,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 4.705649,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 9.202077,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 3.964219,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 11.680678,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 4.656904,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 13.854706,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 8.979771,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 1.069088,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 0.541055,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 12.111415,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 15.674805,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 16.529501,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 6.133845,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "gastos_de_administracion_anualizados_activo_productivo_promedio",
+              "label": "Gastos de Administración Anualizados / Activo Productivo Promedio",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 2.921677,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 4.888195,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 3.521982,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 2.545449,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 1.9247,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 2.682521,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 3.534146,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 2.861643,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 7.682036,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 2.228914,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 12.400103,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 2.362467,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 14.389332,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 10.32047,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 1.240124,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 1.138459,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 1.456697,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 15.097199,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 12.272187,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 9.773286,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 3.516687,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "gastos_de_operacion_margen_financiero_total",
+              "label": "Gastos de Operación / Margen Financiero Total",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 39.655227,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 51.502889,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 38.266084,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 46.414554,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 42.528466,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 44.600256,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 42.825486,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 43.381144,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 48.053832,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 55.149943,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 48.180081,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 38.498888,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 55.752516,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 53.2799,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 38.734297,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 52.433998,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 52.816187,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 47.128406,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 40.283678,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 40.004216,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 41.569522,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ingresos_financieros_ingresos_totales",
+              "label": "Ingresos Financieros / Ingresos Totales",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 81.248599,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 94.631781,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 77.698033,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 86.310217,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 86.65327,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 82.824202,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 69.544116,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 82.772839,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 94.902867,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 91.186517,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 75.933172,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 85.234068,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 76.29966,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 83.779276,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 83.416244,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 85.343064,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 91.978808,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 90.536117,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 86.36006,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 88.953054,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 81.735384,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ingresos_financieros_anualizados_activo_productivo_promedio",
+              "label": "Ingresos Financieros Anualizados / Activo Productivo Promedio",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 8.724536,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 12.959196,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 9.224323,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 8.414817,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 7.567722,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 7.680667,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 5.790065,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 8.959072,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 19.534466,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 7.43519,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 24.659074,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 8.400168,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 24.862066,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 23.712407,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 4.750999,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 3.884879,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 5.961877,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 35.2304,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 29.427888,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 28.594271,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 9.679917,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_directos_personal_s_miles",
+              "label": "Créditos Directos / Personal ( S/ Miles )",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 11036.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 2539.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 4806.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 8142.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 9749.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 8517.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 6921.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 8113.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 1595.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 7188.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 2480.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 25628.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 1345.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 1060.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 17137.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 8040.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 30057.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 687.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 1568.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 899.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 5188.0,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "depositos_numero_de_oficinas_s_miles",
+              "label": "Depósitos / Número de Oficinas ( S/ Miles )",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 348668.529333,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 56289.946115,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 498592.912585,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 574976.435083,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 280156.058115,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 317748.230886,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 6345022.567,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 409793.039423,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 41864.213667,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 431088.033818,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 69143.867527,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 7466876.142,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 47528.364677,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 33820.042786,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 1366452.33,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 1916447.85,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 3989253.004,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 26537.908223,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 14139.091183,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 7548.873452,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 236535.740438,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "utilidad_neta_anualizada_patrimonio_promedio",
+              "label": "Utilidad Neta Anualizada / Patrimonio Promedio",
+              "group": "RENTABILIDAD",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 17.82458,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 8.680705,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 27.689428,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 3.96805,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 14.649593,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 14.052015,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 21.714343,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 17.443842,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 24.007815,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 9.584917,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 21.251388,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 16.606353,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 16.639185,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 15.049729,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 6.479446,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 7.209906,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 6.32588,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 26.785243,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 13.762869,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 25.671892,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 20.193581,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "utilidad_neta_anualizada_activo_promedio",
+              "label": "Utilidad Neta Anualizada / Activo Promedio",
+              "group": "RENTABILIDAD",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 2.292398,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 1.766363,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 3.405906,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 0.513521,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 1.406192,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 2.191762,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 2.840758,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 2.19702,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 3.506958,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 1.4171,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 4.094089,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 2.32763,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 3.71515,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 1.434955,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 1.502034,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 1.083239,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 1.095047,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 5.90883,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 3.756688,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 4.89713,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 2.686132,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ratio_de_liquidez_mn_promedio_de_saldos_del_mes",
+              "label": "Ratio de Liquidez MN (Promedio de saldos del mes)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 24.23,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 20.15,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 28.96,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 36.6,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 31.3,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 27.56,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 101.57,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 29.09,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 21.82,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 34.88,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 24.18,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 45.52,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 33.07,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 28.48,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 123.93,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 206.41,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 64.05,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 26.5,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 25.91,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 71.06,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 29.74,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ratio_de_liquidez_me_promedio_de_saldos_del_mes",
+              "label": "Ratio de Liquidez ME (Promedio de saldos del mes)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 50.19,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 58.11,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 49.1,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 44.21,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 52.59,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 59.79,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 85.98,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 50.63,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 203.25,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 50.47,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 114.88,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 44.39,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 201.11,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 65.24,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 51.35,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 96.46,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 63.86,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 95.82,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 101.31,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 399811.47,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 52.78,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "caja_y_bancos_mn_obligaciones_a_la_vista_mn_n_de_veces",
+              "label": "Caja y Bancos MN / Obligaciones a la Vista MN ( N° de veces )",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 0.23,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 0.85,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 0.17,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 3.08,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 0.36,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 0.14,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 0.23,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 0.34,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 61.07,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 1.64,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 0.1,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 1.19,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 2.55,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 3.29,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 0.24,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 200.34,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 0.26,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "caja_y_bancos_en_me_obligaciones_a_la_vista_me_n_de_veces",
+              "label": "Caja y Bancos en ME / Obligaciones a la Vista ME ( N° de veces)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "B. BBVA Perú",
+                  "valor": 0.74,
+                  "es_total": false
+                },
+                {
+                  "entidad": "BANCOM",
+                  "valor": 5.79,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
+                  "valor": 1.2,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Pichincha",
+                  "valor": 5.35,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 1.54,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Scotiabank Perú",
+                  "valor": 1.3,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "valor": 1.08,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "valor": 1.72,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "valor": 278.7,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. GNB",
+                  "valor": 7.47,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Falabella Perú",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Santander Perú",
+                  "valor": 0.68,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Ripley",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Alfin Banco",
+                  "valor": 1.87,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. ICBC",
+                  "valor": 1.9,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "valor": 3.57,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. BCI Perú",
+                  "valor": 2.97,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Compartamos Banco",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Santander Consumer Bank",
+                  "valor": 1672.66,
+                  "es_total": false
+                },
+                {
+                  "entidad": "B. Efectiva****",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
+                  "valor": 1.23,
+                  "es_total": true
+                }
+              ]
+            }
+          ]
         }
       }
     },
@@ -215,10 +2679,766 @@
         "indicadores": {
           "label": "Indicadores Financieros por Empresa Financiera",
           "report_code": "B-3301",
+          "sheet": "3",
           "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-3301-oc2026.XLS",
-          "status": "pendiente_extraccion",
-          "items": [],
-          "note": "Estructura reservada para ROE/ROA/morosidad/calidad etc. Extraer desde el XLS fuente."
+          "catalog": [
+            {
+              "key": "ratio_de_capital_global_al_31_08_2026",
+              "label": "Ratio de Capital Global (al 31/08/2026)",
+              "group": "SOLVENCIA",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 15.44,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 23.99,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 15.41,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 19.69,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 13.52,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 23.61,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 17.108336,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "pasivo_total_capital_social_y_reservas_n_de_veces",
+              "label": "Pasivo Total / Capital Social y Reservas (N° de veces)",
+              "group": "SOLVENCIA",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 6.79,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 4.21,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 4.77,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 3.05,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 6.57,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 1.78,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 4.52,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_criterio_sbs_creditos_directos",
+              "label": "Créditos Atrasados (criterio SBS)* / Créditos Directos",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 4.4,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 6.57,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 3.34,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 4.47,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 9.4,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 5.74,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 4.62,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_con_mas_de_90_dias_de_atraso_creditos_directos",
+              "label": "Créditos Atrasados con más de 90 días de atraso / Créditos Directos",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 3.28,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 4.53,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 2.96,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 3.24,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 7.16,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 3.53,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 3.5,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_refinanciados_y_reestructurados_creditos_directos",
+              "label": "Créditos Refinanciados y Reestructurados / Créditos Directos",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 0.79,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 0.73,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 0.67,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 1.98,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 2.22,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 1.09,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 1.15,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "provisiones_creditos_atrasados",
+              "label": "Provisiones / Créditos Atrasados",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 150.84,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 186.83,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 175.71,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 202.28,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 110.65,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 168.54,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 164.56,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "cartera_atrasada_ajustada",
+              "label": "Cartera Atrasada Ajustada **",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 7.627498,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 15.401454,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 14.654032,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 6.144063,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 16.392934,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 10.485669,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 11.210436,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "cartera_de_alto_riesgo_ajustada",
+              "label": "Cartera de Alto Riesgo Ajustada ***",
+              "group": "CALIDAD DE ACTIVOS",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 8.389833,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 16.065406,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 15.244072,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 8.085109,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 18.443655,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 11.520304,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 12.285499,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "gastos_de_administracion_anualizado_activo_productivo_promedio",
+              "label": "Gastos de Administración Anualizado / Activo Productivo Promedio",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 11.26,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 19.76,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 17.65,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 10.28,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 12.86,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 20.56,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 13.35,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "gastos_de_operacion_margen_financiero_total",
+              "label": "Gastos de Operación / Margen Financiero Total",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 59.07,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 49.13,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 65.85,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 54.02,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 63.61,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 70.47,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 60.94,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ingresos_financieros_ingresos_totales",
+              "label": "Ingresos Financieros / Ingresos Totales",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 93.74,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 96.3,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 68.98,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 83.77,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 96.44,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 78.13,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 82.95,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ingresos_financieros_anualizados_activo_productivo_promedio",
+              "label": "Ingresos Financieros Anualizados / Activo Productivo Promedio",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 23.16,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 48.59,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 23.68,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 20.92,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 26.72,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 29.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 24.93,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_directos_personal_s_miles",
+              "label": "Créditos Directos / Personal (S/ Miles)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 845.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 433.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 1359.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 6277.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 644.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 494.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 1084.0,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "depositos_numero_de_oficinas_s_miles",
+              "label": "Depósitos / Número de Oficinas (S/ Miles)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 14789.464142,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 8097.923531,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 20181.843835,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 10026.567708,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 110028.1675,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 15499.451971,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "utilidad_anualizada_patrimonio_promedio",
+              "label": "Utilidad Anualizada / Patrimonio Promedio",
+              "group": "RENTABILIDAD",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 16.1,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 35.39,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": -0.01,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 18.72,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 18.62,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 4.09,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 14.84,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "utilidad_anualizada_activo_promedio",
+              "label": "Utilidad Anualizada / Activo Promedio",
+              "group": "RENTABILIDAD",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 2.53,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 8.06,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 4.99,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 2.43,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 1.22,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 2.79,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ratio_de_liquidez_mn_promedio_de_saldos_del_mes",
+              "label": "Ratio de Liquidez MN (Promedio de saldos del mes)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 17.89,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 44.09,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 20.27,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 9.97,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 32.6,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 22.14,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 19.97,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ratio_de_liquidez_me_promedio_de_saldos_del_mes",
+              "label": "Ratio de Liquidez ME (Promedio de saldos del mes)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "Financiera Confianza",
+                  "valor": 97.57,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Qapaq",
+                  "valor": 97.54,
+                  "es_total": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "valor": 103.51,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Mitsui Auto Finance",
+                  "valor": 23.05,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Proempresa",
+                  "valor": 92.54,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Financiera Surgir",
+                  "valor": 127.29,
+                  "es_total": false
+                },
+                {
+                  "entidad": "Total Empresas Financieras1/",
+                  "valor": 68.91,
+                  "es_total": true
+                }
+              ]
+            }
+          ]
         }
       }
     },
@@ -303,10 +3523,1594 @@
         "indicadores": {
           "label": "Indicadores Financieros por Caja Municipal",
           "report_code": "C-1301",
+          "sheet": "Indic-CM",
           "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-1301-oc2026.XLS",
-          "status": "pendiente_extraccion",
-          "items": [],
-          "note": "Estructura reservada para ROE/ROA/morosidad/calidad etc. Extraer desde el XLS fuente."
+          "catalog": [
+            {
+              "key": "ratio_de_capital_global_al_30_09_2026",
+              "label": "Ratio de Capital Global (al 30/09/2026)",
+              "group": "SOLVENCIA",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 15.01,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 14.78,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 13.56,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 15.17,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 15.92,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 15.39,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 13.93,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 16.57,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 18.4,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 17.06,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 15.533247,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 14.11,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 15.507647,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "pasivo_total_capital_social_y_reservas_no_de_veces",
+              "label": "Pasivo Total / Capital Social y Reservas ( Nº de veces )",
+              "group": "SOLVENCIA",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 11.14,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 9.11,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 2.48,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 8.39,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 8.61,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 5.81,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 5.88,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 9.35,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 5.41,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 5.24,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 8.68,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 4.99,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 8.59,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_criterio_sbs_creditos_directos",
+              "label": "Créditos Atrasados (criterio SBS)** / Créditos Directos",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 4.5,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 4.1,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 15.14,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 4.44,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 4.57,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 8.71,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 10.75,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 6.77,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 6.21,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 5.32,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 4.99,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 4.78,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 4.98,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_con_mas_de_90_dias_de_atraso_creditos_directos",
+              "label": "Créditos Atrasados con más de 90 días de atraso / Créditos Directos",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 3.606505,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 3.634203,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 13.761992,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 3.635859,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 3.337824,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 7.47245,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 9.381171,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 5.815554,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 5.270972,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 4.593578,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 4.162969,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 3.430984,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 4.151886,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_mn_criterio_sbs_creditos_directos_mn",
+              "label": "Créditos Atrasados MN (criterio SBS)** / Créditos Directos MN",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 4.51,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 4.05,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 15.16,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 4.44,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 4.57,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 8.74,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 10.63,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 6.79,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 6.12,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 5.31,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 4.98,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 4.81,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 4.98,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_me_criterio_sbs_creditos_directos_me",
+              "label": "Créditos Atrasados ME (criterio SBS)** / Créditos Directos ME",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 1.91,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 27.35,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 13.38,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 100.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 2.83,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 100.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 70.75,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 7.15,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 3.34,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 6.7,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "provisiones_creditos_atrasados",
+              "label": "Provisiones / Créditos Atrasados (%)",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 142.61,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 201.07,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 83.72,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 155.48,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 156.9,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 113.84,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 101.61,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 179.25,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 118.2,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 173.96,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 162.91,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 136.04,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 162.52,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "cartera_de_alto_riesgo_creditos_directos",
+              "label": "Cartera de Alto Riesgo / Créditos Directos (%)",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 6.08,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 4.86,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 16.87,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 5.58,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 5.16,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 10.08,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 12.46,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 9.24,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 6.77,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 6.87,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 6.4,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 5.67,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 6.39,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "cartera_atrasada_ajustada",
+              "label": "Cartera Atrasada Ajustada ****",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 9.726427,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 5.326203,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 18.322457,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 6.688011,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 7.172051,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 11.240463,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 12.007723,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 19.251982,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 9.342591,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 8.685704,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 9.84374,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 6.77425,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 9.798672,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "cartera_de_alto_riesgo_ajustada",
+              "label": "Cartera de Alto Riesgo Ajustada *****",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 11.225261,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 6.077601,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 19.986764,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 7.805166,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 7.747299,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 12.572004,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 13.689208,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 21.396228,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 9.883089,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 10.185265,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 11.18063,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 7.653062,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 11.128837,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "gastos_de_administracion_anualizados_creditos_directos_e_indirectos_promedio",
+              "label": "Gastos de Administración Anualizados/ Créditos Directos e Indirectos Promedio (%)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 6.710232,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 7.637909,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 16.859672,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 7.203482,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 11.144796,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 11.956234,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 16.590707,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 9.433523,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 8.882582,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 10.21136,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 8.088675,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 13.593861,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 8.166611,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "gastos_de_operacion_anualizados_margen_financiero_total_anualizado",
+              "label": "Gastos de Operación Anualizados / Margen Financiero Total Anualizado (%)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 47.097918,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 53.866272,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 79.123446,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 45.433565,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 64.636995,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 71.540946,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 77.22154,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 58.529768,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 61.28799,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 62.837344,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 52.869624,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 59.913955,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 53.012987,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ingresos_financieros_anualizados_activo_productivo_promedio",
+              "label": "Ingresos Financieros Anualizados / Activo Productivo Promedio (%)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 17.569706,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 17.657225,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 25.721664,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 18.602931,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 19.759137,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 22.74847,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 25.827864,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 20.89632,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 17.749731,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 18.980876,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 18.697174,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 25.572781,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 18.79682,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_directos_empleados_miles_s",
+              "label": "Créditos Directos / Empleados (Miles S/)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 2039.921581,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 1496.894968,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 421.053422,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 1717.930222,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 1249.938542,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 856.805988,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 564.262756,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 1631.533052,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 1106.428245,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 1184.198784,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 1583.227121,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 1104.203097,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 1572.895265,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_directos_numero_de_oficinas_miles_s",
+              "label": "Créditos Directos / Número de Oficinas (Miles S/)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 48213.103111,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 46219.06217,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 10105.282127,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 38441.138237,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 36844.342247,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 15892.369124,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 13108.257865,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 31315.145642,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 26111.706588,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 29681.019057,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 37663.104805,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 18127.334173,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 37058.386196,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "depositos_creditos_directos",
+              "label": "Depósitos/ Créditos Directos (%)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 90.28,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 84.79,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 111.88,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 85.68,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 88.65,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 89.67,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 102.3,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 89.15,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 102.16,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 83.13,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 87.75,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 91.57,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 87.81,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "utilidad_neta_anualizada_sobre_patrimonio_promedio",
+              "label": "Utilidad Neta Anualizada sobre Patrimonio Promedio (%)",
+              "group": "RENTABILIDAD",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 24.327274,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 27.131403,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 1.342666,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 28.947474,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 16.738484,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 8.895183,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 8.663539,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 30.071196,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 14.208332,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 12.705278,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 24.383041,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 28.390211,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 24.459085,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "utilidad_neta_anualizada_sobre_activo_promedio",
+              "label": "Utilidad Neta Anualizada sobre Activo Promedio (%)",
+              "group": "RENTABILIDAD",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 2.329459,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 3.155344,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 0.261807,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 3.562139,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 2.107071,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 1.339103,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 1.194332,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 3.630667,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 2.449648,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 2.207322,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 2.918048,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 4.417233,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 2.940027,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ratio_de_liquidez_en_m_n_promedio_del_mes",
+              "label": "Ratio de Liquidez en M.N. (%) (promedio del mes)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 19.01,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 22.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 29.43,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 22.67,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 21.55,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 19.34,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 25.15,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 22.84,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 23.58,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 20.87,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 21.39,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 20.92,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 21.39,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ratio_de_liquidez_en_m_e_promedio_del_mes",
+              "label": "Ratio de Liquidez en M.E. (%) (promedio del mes)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 105.3,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 98.43,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 93.42,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 101.47,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 65.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 157.2,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 99.05,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 96.94,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 98.1,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 91.89,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 101.41,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 49.25,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 100.58,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "adeudos_pasivo_total",
+              "label": "Adeudos / Pasivo Total (%)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 12.44,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 9.79,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 9.76,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": 9.99,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": 3.59,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": 3.85,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": 1.16,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": 0.04,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 9.83,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 8.88,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 1.46,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 8.77,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "posicion_global_en_m_e_patrimonio_efectivo",
+              "label": "Posición Global en M.E. / Patrimonio Efectivo ( %) ***",
+              "group": "POSICIÓN EN MONEDA EXTRANJERA",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "valor": 0.462972,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "valor": 0.031965,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": -0.075615,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 0.070113,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "valor": -0.030294,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "valor": -0.277346,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "valor": -0.174304,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Piura 1/",
+                  "valor": -0.415957,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "valor": -0.35466,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "valor": 0.005346,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CMAC",
+                  "valor": 0.046886,
+                  "es_total": true
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "valor": 0.142117,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CM",
+                  "valor": 0.048444,
+                  "es_total": true
+                }
+              ]
+            }
+          ]
         }
       }
     },
@@ -355,10 +5159,814 @@
         "indicadores": {
           "label": "Indicadores Financieros por Caja Rural de Ahorro y Crédito",
           "report_code": "C-2301",
+          "sheet": "Indic-CR",
           "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-2301-oc2026.XLS",
-          "status": "pendiente_extraccion",
-          "items": [],
-          "note": "Estructura reservada para ROE/ROA/morosidad/calidad etc. Extraer desde el XLS fuente."
+          "catalog": [
+            {
+              "key": "ratio_de_capital_global_al_30_09_2026",
+              "label": "Ratio de Capital Global (al 30/09/2026)",
+              "group": "SOLVENCIA",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 17.71,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 12.88,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 14.13,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 13.99,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 15.015434,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "pasivo_total_capital_social_y_reservas_no_de_veces",
+              "label": "Pasivo Total / Capital Social y Reservas ( Nº de veces )",
+              "group": "SOLVENCIA",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 2.43,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 6.24,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 2.09,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 2.14,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 3.31,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_criterio_sbs_creditos_directos",
+              "label": "Créditos Atrasados (criterio SBS)** / Créditos Directos",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 2.94,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 8.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 5.55,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 3.64,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 5.88,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_con_mas_de_90_dias_de_atraso_creditos_directos",
+              "label": "Créditos Atrasados con más de 90 días de atraso / Créditos Directos",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 2.64782,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 5.958708,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 4.124204,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 3.304302,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 4.54524,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_mn_criterio_sbs_creditos_directos_mn",
+              "label": "Créditos Atrasados MN (criterio SBS)** / Créditos Directos MN",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 2.94,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 7.99,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 5.55,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 3.64,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 5.88,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_atrasados_me_criterio_sbs_creditos_directos_me",
+              "label": "Créditos Atrasados ME (criterio SBS)** / Créditos Directos ME",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 100.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 100.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 100.0,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "provisiones_creditos_atrasados",
+              "label": "Provisiones / Créditos Atrasados (%)",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 316.1,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 116.66,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 111.44,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 135.2,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 148.05,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "cartera_de_alto_riesgo_creditos_directos",
+              "label": "Cartera de Alto Riesgo / Créditos Directos (%)",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 5.59,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 11.65,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 6.62,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 4.6,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 8.75,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "cartera_atrasada_ajustada",
+              "label": "Cartera Atrasada Ajustada ****",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 13.722056,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 12.020209,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 9.183425,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 4.824399,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 11.950897,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "cartera_de_alto_riesgo_ajustada",
+              "label": "Cartera de Alto Riesgo Ajustada *****",
+              "group": "CALIDAD DE ACTIVOS *",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 16.078981,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 15.515553,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 10.208789,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 5.77431,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 14.631019,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "gastos_de_administracion_anualizados_creditos_directos_e_indirectos_promedio",
+              "label": "Gastos de Administración Anualizados/ Créditos Directos e Indirectos Promedio (%)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 6.280368,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 14.755144,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 12.179417,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 10.14104,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 9.00628,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "gastos_de_operacion_anualizados_margen_financiero_total_anualizado",
+              "label": "Gastos de Operación Anualizados / Margen Financiero Total Anualizado (%)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 67.147295,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 63.609627,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 70.184469,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 78.004524,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 66.471947,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ingresos_financieros_anualizados_activo_productivo_promedio",
+              "label": "Ingresos Financieros Anualizados / Activo Productivo Promedio (%)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 27.683283,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 27.77666,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 22.614918,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 16.517375,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 26.317727,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_directos_empleados_miles_s",
+              "label": "Créditos Directos / Empleados (Miles S/)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 846.29987,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 853.721372,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 981.128511,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 1788.437019,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 884.079837,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "creditos_directos_numero_de_oficinas_miles_s",
+              "label": "Créditos Directos / Número de Oficinas (Miles S/)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 7140.655154,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 13840.136857,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 17415.031076,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 50076.23653,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 11129.811285,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "depositos_creditos_directos",
+              "label": "Depósitos/ Créditos Directos (%)",
+              "group": "EFICIENCIA Y GESTIÓN",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 66.14,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 92.09,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 94.36,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 99.85,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 84.43,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "utilidad_neta_anualizada_sobre_patrimonio_promedio",
+              "label": "Utilidad Neta Anualizada sobre Patrimonio Promedio (%)",
+              "group": "RENTABILIDAD",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 7.366433,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 3.206694,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 4.299293,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 8.33316,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 4.206029,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "utilidad_neta_anualizada_sobre_activo_promedio",
+              "label": "Utilidad Neta Anualizada sobre Activo Promedio (%)",
+              "group": "RENTABILIDAD",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 1.876721,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 0.470246,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 1.033574,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 1.376969,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 0.825895,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ratio_de_liquidez_en_m_n_promedio_del_mes",
+              "label": "Ratio de Liquidez en M.N. (%) (promedio del mes)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 29.03,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 20.05,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 17.72,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 37.78,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 23.53,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "ratio_de_liquidez_en_m_e_promedio_del_mes",
+              "label": "Ratio de Liquidez en M.E. (%) (promedio del mes)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 6955.2,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 87.85,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 113.06,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 10654.14,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 152.51,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "adeudos_pasivo_total",
+              "label": "Adeudos / Pasivo Total (%)",
+              "group": "LIQUIDEZ",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": 16.01,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": 5.4,
+                  "es_total": true
+                }
+              ]
+            },
+            {
+              "key": "posicion_global_en_m_e_patrimonio_efectivo",
+              "label": "Posición Global en M.E. / Patrimonio Efectivo ( %) ***",
+              "group": "POSICIÓN EN MONEDA EXTRANJERA",
+              "items": [
+                {
+                  "entidad": "CRAC Cencosud Scotia",
+                  "valor": -3.411378,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Los Andes",
+                  "valor": 0.842486,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Prymera",
+                  "valor": 2.468676,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC Incasur",
+                  "valor": 0.41542,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CRAC del Centro",
+                  "valor": 0.0,
+                  "es_total": false
+                },
+                {
+                  "entidad": "TOTAL CRAC",
+                  "valor": -0.989676,
+                  "es_total": true
+                }
+              ]
+            }
+          ]
         }
       }
     }

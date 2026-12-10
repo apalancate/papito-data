@@ -55,8 +55,8 @@ SYSTEMS = {
         },
         "indicadores": {
             "report_code": "B-2401",
+            "sheet": "3",
             "label": "Indicadores Financieros por Empresa Bancaria",
-            "source": "SBS (por implementar extracción detallada)",
         },
     },
     "empresas_financieras": {
@@ -68,8 +68,8 @@ SYSTEMS = {
         },
         "indicadores": {
             "report_code": "B-3301",
+            "sheet": "3",
             "label": "Indicadores Financieros por Empresa Financiera",
-            "source": "SBS (por implementar extracción detallada)",
         },
     },
     "cajas_municipales": {
@@ -81,8 +81,8 @@ SYSTEMS = {
         },
         "indicadores": {
             "report_code": "C-1301",
+            "sheet": "Indic-CM",
             "label": "Indicadores Financieros por Caja Municipal",
-            "source": "SBS (por implementar extracción detallada)",
         },
     },
     "cajas_rurales": {
@@ -94,8 +94,8 @@ SYSTEMS = {
         },
         "indicadores": {
             "report_code": "C-2301",
+            "sheet": "Indic-CR",
             "label": "Indicadores Financieros por Caja Rural de Ahorro y Crédito",
-            "source": "SBS (por implementar extracción detallada)",
         },
     },
 }
@@ -141,6 +141,34 @@ def _is_number(value) -> bool:
     return isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
 
 
+def _to_num(v):
+    """Convierte valor de celda a número (o None/texto si no aplica). No inventa valores."""
+    if _is_number(v):
+        # redondeo suave para flotantes binarios del XLS; la fuente real es el XLS.
+        return round(float(v), 6)
+    s = _norm_text(v)
+    if not s or s == "-":
+        return None
+    # formato "1 234" o "( 1 234)" o "1,234"
+    s2 = s.replace(" ", "").replace(",", "")
+    s2 = s2.replace("(", "-").replace(")", "")
+    try:
+        return round(float(s2), 6)
+    except ValueError:
+        return s  # conservar como texto si no es numérico (no inventar)
+
+
+def _slugify(text: str) -> str:
+    # Normaliza a ascii simple para key estable
+    import unicodedata
+
+    t = unicodedata.normalize("NFKD", text)
+    t = t.encode("ascii", "ignore").decode("ascii")
+    t = t.lower()
+    t = re.sub(r"[^a-z0-9]+", "_", t).strip("_")
+    return t[:80] or "indicador"
+
+
 def parse_resultado_neto(xls_path: Path, sheet_name: str) -> list[dict]:
     """Extrae entidades y su resultado neto (MN/ME/TOTAL) de la hoja de GyP."""
     wb = CalamineWorkbook.from_path(str(xls_path))
@@ -154,7 +182,7 @@ def parse_resultado_neto(xls_path: Path, sheet_name: str) -> list[dict]:
     name_row_idx = None
     sub_row_idx = None
     for i, row in enumerate(rows[:20]):
-        cells = [_norm_text(c) for c in row[:80]]
+        cells = [_norm_text(c) for c in row[:120]]
         if "MN" in cells and "ME" in cells and "TOTAL" in cells:
             sub_row_idx = i
             name_row_idx = i - 1
@@ -198,28 +226,13 @@ def parse_resultado_neto(xls_path: Path, sheet_name: str) -> list[dict]:
             me = result_row[col + 1] if col + 1 < len(result_row) else None
             total = result_row[col + 2] if col + 2 < len(result_row) else None
 
-            def to_num(v):
-                if _is_number(v):
-                    # redondeo suave para flotantes binarios del XLS; la fuente real es el XLS.
-                    return round(float(v), 6)
-                s = _norm_text(v)
-                if not s or s == "-":
-                    return None
-                # formato "1 234" o "( 1 234)" o "1,234"
-                s2 = s.replace(" ", "").replace(",", "")
-                s2 = s2.replace("(", "-").replace(")", "")
-                try:
-                    return round(float(s2), 6)
-                except ValueError:
-                    return s  # conservar como texto si no es numérico (no inventar)
-
             if entity and not any(tag.lower() in entity.lower() for tag in SKIP_NAME_SUBSTRINGS):
                 items.append(
                     {
                         "entidad": entity,
-                        "mn_miles_s": to_num(mn),
-                        "me_miles_s": to_num(me),
-                        "total_miles_s": to_num(total),
+                        "mn_miles_s": _to_num(mn),
+                        "me_miles_s": _to_num(me),
+                        "total_miles_s": _to_num(total),
                     }
                 )
             col += 3
@@ -231,41 +244,176 @@ def parse_resultado_neto(xls_path: Path, sheet_name: str) -> list[dict]:
     return items
 
 
+def parse_indicadores(xls_path: Path, sheet_name: str) -> list[dict]:
+    """Extrae TODOS los indicadores de una hoja de indicadores SBS.
+
+    Devuelve un catalogo: [{key,label,group,items:[{entidad,valor,es_total}]}].
+    Soporta layouts con entidades en columnas (una o varias bandas horizontales).
+    """
+    wb = CalamineWorkbook.from_path(str(xls_path))
+    names = wb.sheet_names
+    if sheet_name not in names:
+        raise ValueError(f"Hoja '{sheet_name}' no existe en {xls_path.name}. Hojas: {names}")
+    ws = wb.get_sheet_by_name(sheet_name)
+    rows = ws.to_python(skip_empty_area=False)
+    if not rows:
+        return []
+
+    max_col = max((len(r) for r in rows), default=0)
+
+    # 1) Detectar fila(s) de nombres de entidad: filas con >=3 textos no numéricos (excl. cabeceras)
+    header_rows: list[int] = []
+    for i, row in enumerate(rows[:30]):
+        text_count = 0
+        for c in row[1:]:
+            s = _norm_text(c)
+            if s and not _is_number(c):
+                # descartar etiquetas de cabecera típicas
+                if s.lower() in {"( en porcentaje )", "en porcentaje"}:
+                    continue
+                text_count += 1
+        if text_count >= 3:
+            header_rows.append(i)
+    # dedup por cercanía (quedarse con la primera de un bloque cercano)
+    filtered_headers: list[int] = []
+    for i in header_rows:
+        if not filtered_headers or i - filtered_headers[-1] > 2:
+            filtered_headers.append(i)
+    header_rows = filtered_headers
+
+    # 2) Construir mapa col -> entidad
+    col_entity: dict[int, str] = {}
+    for hr in header_rows:
+        for c in range(1, max_col):
+            name = _norm_text(rows[hr][c]) if c < len(rows[hr]) else ""
+            if not name:
+                continue
+            if name.lower() in {"( en porcentaje )", "en porcentaje"}:
+                continue
+            col_entity[c] = name
+
+    # Si no se detectó por el método anterior, fallback: usar fila con más celdas de texto en zona superior
+    if not col_entity:
+        best_i, best_n = 0, 0
+        for i in range(min(20, len(rows))):
+            n = sum(1 for c in rows[i][1:] if _norm_text(c) and not _is_number(c))
+            if n > best_n:
+                best_i, best_n = i, n
+        for c in range(1, max_col):
+            name = _norm_text(rows[best_i][c]) if c < len(rows[best_i]) else ""
+            if name:
+                col_entity[c] = name
+        header_rows = [best_i]
+
+    entity_cols = sorted(col_entity.keys())
+    if not entity_cols:
+        raise ValueError(f"No se detectaron entidades en {xls_path.name}:{sheet_name}")
+
+    # 3) Recorrer filas: grupo (sección) vs indicador
+    data_start = max(header_rows) + 1 if header_rows else 0
+    group = None
+    catalog: list[dict] = []
+    seen_keys: dict[str, int] = {}
+
+    for row in rows[data_start:]:
+        if not row:
+            continue
+        label = _norm_text(row[0])
+        if not label:
+            continue
+        # saltar notas/pies
+        if label.startswith("*") or label.lower().startswith("nota") or label.lower().startswith("1/") or label.lower().startswith("2/"):
+            continue
+        # recoger valores numéricos en columnas de entidad
+        values: list[tuple[int, object]] = []
+        for c in entity_cols:
+            v = row[c] if c < len(row) else None
+            if v is None:
+                continue
+            if _is_number(v):
+                values.append((c, v))
+            else:
+                sv = _norm_text(v)
+                if sv and sv not in {"-", "..."}:
+                    # podría ser número en texto
+                    num = _to_num(v)
+                    if isinstance(num, (int, float)):
+                        values.append((c, num))
+        if not values:
+            # fila de grupo/sección (ej. "SOLVENCIA") si es corta y sin números
+            # evitar confundir con indicadores que no tienen datos
+            if len(label) <= 60 and not any(ch.isdigit() for ch in label[:3]):
+                group = label
+            continue
+
+        key = _slugify(label)
+        seen_keys[key] = seen_keys.get(key, 0) + 1
+        if seen_keys[key] > 1:
+            key = f"{key}_{seen_keys[key]}"
+
+        items = []
+        for c, v in values:
+            ent = col_entity.get(c, f"col_{c}")
+            es_total = "total" in ent.lower()
+            num = _to_num(v)
+            items.append({"entidad": ent, "valor": num, "es_total": es_total})
+
+        catalog.append(
+            {
+                "key": key,
+                "label": label,
+                "group": group,
+                "items": items,
+            }
+        )
+
+    return catalog
+
+
 def build_dataset(year: int, month: int, cache_dir: Path) -> dict:
     systems_out = {}
     for key, sysdef in SYSTEMS.items():
         reports_out = {}
-        for report_key in ("resultado_neto",):  # indicadores: estructura preparada, extracción futura
-            rdef = sysdef[report_key]
-            code = rdef["report_code"]
-            url = report_url(code, year, month)
-            filename = report_filename(code, year, month)
-            local = cache_dir / filename
-            print(f"Descargando {url}")
-            download(url, local)
-            items = parse_resultado_neto(local, rdef["pnl_sheet"])
-            reports_out[report_key] = {
-                "label": rdef["label"],
-                "report_code": code,
-                "sheet": rdef["pnl_sheet"],
-                "row": RESULT_ROW,
-                "source_url": url,
-                "items": items,
-            }
-        # indicador: declarar fuente (sin extraer aún) para soportar incorporación futura
+
+        # Resultado neto (Estado de Ganancias y Pérdidas)
+        rdef = sysdef["resultado_neto"]
+        code = rdef["report_code"]
+        url = report_url(code, year, month)
+        filename = report_filename(code, year, month)
+        local = cache_dir / filename
+        print(f"Descargando {url}")
+        download(url, local)
+        items = parse_resultado_neto(local, rdef["pnl_sheet"])
+        reports_out["resultado_neto"] = {
+            "label": rdef["label"],
+            "report_code": code,
+            "sheet": rdef["pnl_sheet"],
+            "row": RESULT_ROW,
+            "source_url": url,
+            "items": items,
+        }
+
+        # Indicadores financieros (todos los indicadores de la hoja)
         ind = sysdef["indicadores"]
+        ind_code = ind["report_code"]
+        ind_url = report_url(ind_code, year, month)
+        ind_filename = report_filename(ind_code, year, month)
+        ind_local = cache_dir / ind_filename
+        print(f"Descargando {ind_url}")
+        download(ind_url, ind_local)
+        catalog = parse_indicadores(ind_local, ind["sheet"])
         reports_out["indicadores"] = {
             "label": ind["label"],
-            "report_code": ind["report_code"],
-            "source_url": report_url(ind["report_code"], year, month),
-            "status": "pendiente_extraccion",
-            "items": [],
-            "note": "Estructura reservada para ROE/ROA/morosidad/calidad etc. Extraer desde el XLS fuente.",
+            "report_code": ind_code,
+            "sheet": ind["sheet"],
+            "source_url": ind_url,
+            "catalog": catalog,
         }
+
         systems_out[key] = {"label": sysdef["label"], "reports": reports_out}
 
     return {
-        "schema_version": 1,
+        "schema_version": 2,
         "generated_at_utc": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(),
         "source": {
             "provider": "Superintendencia de Banca, Seguros y AFP (SBS Perú)",
@@ -343,7 +491,8 @@ def main(argv: list[str]) -> int:
     # resumen
     for k, v in data["systems"].items():
         n = len(v["reports"]["resultado_neto"]["items"])
-        print(f"  {k}: {n} entidades")
+        ni = len(v["reports"]["indicadores"].get("catalog", []))
+        print(f"  {k}: {n} entidades, {ni} indicadores")
     return 0
 
 
