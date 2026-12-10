@@ -1,0 +1,2 @@
+# Lectura de archivos .XLS (BIFF) publicados por la SBS
+python-calamine>=0.6.2

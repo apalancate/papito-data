@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-10T18:15:15+00:00",
+  "source": {
+    "provider": "Superintendencia de Banca, Seguros y AFP (SBS Perú)",
+    "portal_url": "https://www.sbs.gob.pe/estadisticas-y-publicaciones/estadisticas-",
+    "files_base_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/",
+    "terms_note": "Datos públicos SBS. Verificar términos de uso en el portal SBS antes de redistribución masiva."
+  },
+  "cutoff": {
+    "year": 2026,
+    "month": 10,
+    "month_name": "Octubre",
+    "label": "Octubre 2026"
+  },
+  "currency": "PEN",
+  "unit": "miles_de_soles",
+  "systems": {
+    "banca_multiple": {
+      "label": "Banca Múltiple",
+      "reports": {
+        "resultado_neto": {
+          "label": "Estado de Ganancias y Pérdidas por Empresa Bancaria",
+          "report_code": "B-2201",
+          "sheet": "2",
+          "row": "RESULTADO NETO DEL EJERCICIO",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-2201-oc2026.XLS",
+          "items": [
+            {
+              "entidad": "Banco BBVA Perú",
+              "mn_miles_s": 1250196.24973,
+              "me_miles_s": 1097080.79725,
+              "total_miles_s": 2347277.04698
+            },
+            {
+              "entidad": "BANCOM",
+              "mn_miles_s": 27970.54875,
+              "me_miles_s": 6010.36352,
+              "total_miles_s": 33980.91227
+            },
+            {
+              "entidad": "Banco de Crédito del Perú",
+              "mn_miles_s": 3700569.96637,
+              "me_miles_s": 2565831.91789,
+              "total_miles_s": 6266401.88426
+            },
+            {
+              "entidad": "Banco Pichincha",
+              "mn_miles_s": -11151.37605,
+              "me_miles_s": 51014.99227,
+              "total_miles_s": 39863.61622
+            },
+            {
+              "entidad": "Banco Interamericano de Finanzas",
+              "mn_miles_s": 49504.28788,
+              "me_miles_s": 239554.05981,
+              "total_miles_s": 289058.34769
+            },
+            {
+              "entidad": "Scotiabank Perú",
+              "mn_miles_s": 926681.856,
+              "me_miles_s": 401438.24828,
+              "total_miles_s": 1328120.10428
+            },
+            {
+              "entidad": "Citibank",
+              "mn_miles_s": 154924.12035,
+              "me_miles_s": 68927.02984,
+              "total_miles_s": 223851.15019
+            },
+            {
+              "entidad": "Interbank",
+              "mn_miles_s": 1130399.8943,
+              "me_miles_s": 332829.12348,
+              "total_miles_s": 1463229.01778
+            },
+            {
+              "entidad": "Mibanco",
+              "mn_miles_s": 637569.16667,
+              "me_miles_s": -65753.0856,
+              "total_miles_s": 571816.08107
+            },
+            {
+              "entidad": "Banco GNB",
+              "mn_miles_s": 39696.06123,
+              "me_miles_s": 28779.23162,
+              "total_miles_s": 68475.29285
+            },
+            {
+              "entidad": "Banco Falabella Perú",
+              "mn_miles_s": 351035.03423,
+              "me_miles_s": -148385.23765,
+              "total_miles_s": 202649.79658
+            },
+            {
+              "entidad": "Banco Santander Perú",
+              "mn_miles_s": -76463.3476,
+              "me_miles_s": 294289.80427,
+              "total_miles_s": 217826.45667
+            },
+            {
+              "entidad": "Banco Ripley",
+              "mn_miles_s": 135891.40657,
+              "me_miles_s": -73607.7698,
+              "total_miles_s": 62283.63677
+            },
+            {
+              "entidad": "Alfin Banco",
+              "mn_miles_s": 30919.05337,
+              "me_miles_s": -8544.64059,
+              "total_miles_s": 22374.41278
+            },
+            {
+              "entidad": "Banco ICBC",
+              "mn_miles_s": 9297.0846,
+              "me_miles_s": 24595.60737,
+              "total_miles_s": 33892.69197
+            },
+            {
+              "entidad": "Bank of China",
+              "mn_miles_s": 8328.40563,
+              "me_miles_s": 11832.94713,
+              "total_miles_s": 20161.35276
+            },
+            {
+              "entidad": "Banco BCI Perú",
+              "mn_miles_s": -96830.55526,
+              "me_miles_s": 155183.45516,
+              "total_miles_s": 58352.8999
+            },
+            {
+              "entidad": "Compartamos Banco",
+              "mn_miles_s": 312262.16119,
+              "me_miles_s": -21572.51095,
+              "total_miles_s": 290689.65024
+            },
+            {
+              "entidad": "Banco Efectiva*",
+              "mn_miles_s": 91807.61574,
+              "me_miles_s": -8210.7446,
+              "total_miles_s": 83596.87114
+            },
+            {
+              "entidad": "Santander Consumer Bank",
+              "mn_miles_s": 145356.90347,
+              "me_miles_s": -49582.14354,
+              "total_miles_s": 95774.75993
+            },
+            {
+              "entidad": "Banco de Crédito con Sucursales en el Exterior",
+              "mn_miles_s": 3700569.96637,
+              "me_miles_s": 2565831.91771,
+              "total_miles_s": 6266401.88408
+            }
+          ]
+        },
+        "indicadores": {
+          "label": "Indicadores Financieros por Empresa Bancaria",
+          "report_code": "B-2401",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-2401-oc2026.XLS",
+          "status": "pendiente_extraccion",
+          "items": [],
+          "note": "Estructura reservada para ROE/ROA/morosidad/calidad etc. Extraer desde el XLS fuente."
+        }
+      }
+    },
+    "empresas_financieras": {
+      "label": "Empresas Financieras",
+      "reports": {
+        "resultado_neto": {
+          "label": "Estado de Ganancias y Pérdidas por Empresa Financiera",
+          "report_code": "B-3101",
+          "sheet": "2",
+          "row": "RESULTADO NETO DEL EJERCICIO",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-3101-oc2026.XLS",
+          "items": [
+            {
+              "entidad": "Financiera Confianza",
+              "mn_miles_s": 64034.79214,
+              "me_miles_s": -242.11511,
+              "total_miles_s": 63792.67703
+            },
+            {
+              "entidad": "Financiera Qapaq",
+              "mn_miles_s": 11034.01605,
+              "me_miles_s": 11414.1744,
+              "total_miles_s": 22448.19045
+            },
+            {
+              "entidad": "InFinance XP",
+              "mn_miles_s": 76027.26391,
+              "me_miles_s": -80463.09356,
+              "total_miles_s": -4435.82965
+            },
+            {
+              "entidad": "Mitsui Auto Finance",
+              "mn_miles_s": 64426.30461,
+              "me_miles_s": 13392.9348,
+              "total_miles_s": 77819.23941
+            },
+            {
+              "entidad": "Financiera Proempresa",
+              "mn_miles_s": 14053.78302,
+              "me_miles_s": -3156.25514,
+              "total_miles_s": 10897.52788
+            },
+            {
+              "entidad": "Financiera Surgir",
+              "mn_miles_s": 9557.06608,
+              "me_miles_s": -4547.81823,
+              "total_miles_s": 5009.24785
+            }
+          ]
+        },
+        "indicadores": {
+          "label": "Indicadores Financieros por Empresa Financiera",
+          "report_code": "B-3301",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-3301-oc2026.XLS",
+          "status": "pendiente_extraccion",
+          "items": [],
+          "note": "Estructura reservada para ROE/ROA/morosidad/calidad etc. Extraer desde el XLS fuente."
+        }
+      }
+    },
+    "cajas_municipales": {
+      "label": "Cajas Municipales",
+      "reports": {
+        "resultado_neto": {
+          "label": "Estado de Ganancias y Pérdidas por Caja Municipal",
+          "report_code": "C-1101",
+          "sheet": "gyp_cm",
+          "row": "RESULTADO NETO DEL EJERCICIO",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-1101-oc2026.XLS",
+          "items": [
+            {
+              "entidad": "CMAC Arequipa**",
+              "mn_miles_s": 325489.73067,
+              "me_miles_s": -47958.34676,
+              "total_miles_s": 277531.38391
+            },
+            {
+              "entidad": "CMAC Cusco",
+              "mn_miles_s": 246934.66754,
+              "me_miles_s": -16106.17123,
+              "total_miles_s": 230828.49631
+            },
+            {
+              "entidad": "CMAC Del Santa",
+              "mn_miles_s": 731.13867,
+              "me_miles_s": -457.84081,
+              "total_miles_s": 273.29786
+            },
+            {
+              "entidad": "CMAC Huancayo",
+              "mn_miles_s": 358226.55842,
+              "me_miles_s": -41873.1689,
+              "total_miles_s": 316353.38952
+            },
+            {
+              "entidad": "CMAC Ica",
+              "mn_miles_s": 71409.94609,
+              "me_miles_s": -21403.73822,
+              "total_miles_s": 50006.20787
+            },
+            {
+              "entidad": "CMAC Maynas",
+              "mn_miles_s": 9429.22111,
+              "me_miles_s": -2738.41797,
+              "total_miles_s": 6690.80314
+            },
+            {
+              "entidad": "CMAC Paita",
+              "mn_miles_s": 1797.52305,
+              "me_miles_s": 37.75406,
+              "total_miles_s": 1835.27711
+            },
+            {
+              "entidad": "CMAC Piura***",
+              "mn_miles_s": 298007.73092,
+              "me_miles_s": -42400.79882,
+              "total_miles_s": 255606.9321
+            },
+            {
+              "entidad": "CMAC Tacna",
+              "mn_miles_s": 20319.36148,
+              "me_miles_s": -1203.31352,
+              "total_miles_s": 19116.04796
+            },
+            {
+              "entidad": "CMAC Trujillo",
+              "mn_miles_s": 71548.56461,
+              "me_miles_s": 852.56572,
+              "total_miles_s": 72401.13033
+            },
+            {
+              "entidad": "Caja Municipal de Crédito Popular Lima",
+              "mn_miles_s": 13731.07486,
+              "me_miles_s": 8596.99108,
+              "total_miles_s": 22328.06594
+            }
+          ]
+        },
+        "indicadores": {
+          "label": "Indicadores Financieros por Caja Municipal",
+          "report_code": "C-1301",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-1301-oc2026.XLS",
+          "status": "pendiente_extraccion",
+          "items": [],
+          "note": "Estructura reservada para ROE/ROA/morosidad/calidad etc. Extraer desde el XLS fuente."
+        }
+      }
+    },
+    "cajas_rurales": {
+      "label": "Cajas Rurales",
+      "reports": {
+        "resultado_neto": {
+          "label": "Estado de Ganancias y Pérdidas por Caja Rural de Ahorro y Crédito",
+          "report_code": "C-2101",
+          "sheet": "gyp_cr",
+          "row": "RESULTADO NETO DEL EJERCICIO",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-2101-oc2026.XLS",
+          "items": [
+            {
+              "entidad": "CRAC Censosud Scotia",
+              "mn_miles_s": 14664.72852,
+              "me_miles_s": -5182.50254,
+              "total_miles_s": 9482.22598
+            },
+            {
+              "entidad": "CRAC Los Andes",
+              "mn_miles_s": 13111.92455,
+              "me_miles_s": -6580.72833,
+              "total_miles_s": 6531.19622
+            },
+            {
+              "entidad": "CRAC Prymera",
+              "mn_miles_s": 616.45006,
+              "me_miles_s": 1609.03426,
+              "total_miles_s": 2225.48432
+            },
+            {
+              "entidad": "CRAC Incasur",
+              "mn_miles_s": 476.07238,
+              "me_miles_s": 231.2096,
+              "total_miles_s": 707.28198
+            },
+            {
+              "entidad": "CRAC del Centro",
+              "mn_miles_s": 0.0,
+              "me_miles_s": 0.0,
+              "total_miles_s": 0.0
+            }
+          ]
+        },
+        "indicadores": {
+          "label": "Indicadores Financieros por Caja Rural de Ahorro y Crédito",
+          "report_code": "C-2301",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-2301-oc2026.XLS",
+          "status": "pendiente_extraccion",
+          "items": [],
+          "note": "Estructura reservada para ROE/ROA/morosidad/calidad etc. Extraer desde el XLS fuente."
+        }
+      }
+    }
+  }
+}
