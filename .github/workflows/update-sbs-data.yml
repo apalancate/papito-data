@@ -1,6 +1,6 @@
 name: Update SBS data
 
-on:
+"on":
   workflow_dispatch:
     inputs:
       year:
