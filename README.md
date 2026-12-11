@@ -46,8 +46,8 @@ Fuentes oficiales:
 - `unit` / `currency`: unidad y moneda.
 - `systems.<sistema>.reports.resultado_neto.items[]`: `{ entidad, mn_miles_s, me_miles_s, total_miles_s }`.
 - `systems.<sistema>.reports.indicadores.catalog[]`: lista de indicadores, cada uno:
-  - `key`: identificador estable (slug).
-  - `label`: nombre del indicador tal como aparece en el reporte SBS.
+  - `key`: identificador **canónico/estable entre sistemas** para el mismo concepto (normalizado; no depende de la fecha del reporte ni de pequeñas variaciones de redacción). Ejemplos: `solvencia_ratio_capital_global`, `calidad_mora_sbs_sobre_directos`, `rentabilidad_roa`, `liquidez_ratio_mn`, `rentabilidad_roe`.
+  - `label`: nombre del indicador **tal como aparece** en el reporte SBS (fuente de verdad para mostrar al usuario).
   - `group`: grupo/sección (ej. `SOLVENCIA`, `CALIDAD DE ACTIVOS`, `RENTABILIDAD`, etc., cuando existe).
   - `items[]`: `{ entidad, valor, es_total }` (`valor` numérico según el reporte; `es_total` marca filas agregadas tipo "TOTAL ...").
 

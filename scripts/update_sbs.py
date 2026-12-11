@@ -166,7 +166,80 @@ def _slugify(text: str) -> str:
     t = t.encode("ascii", "ignore").decode("ascii")
     t = t.lower()
     t = re.sub(r"[^a-z0-9]+", "_", t).strip("_")
-    return t[:80] or "indicador"
+    return t[:120] or "indicador"
+
+
+def _norm_label(label: str) -> str:
+    """Normaliza label para matching de reglas (sin acentos, minusculas, espacios compactos)."""
+    import unicodedata
+
+    t = unicodedata.normalize("NFKD", label)
+    t = t.encode("ascii", "ignore").decode("ascii").lower()
+    t = t.replace("º", "o").replace("°", "o")
+    t = re.sub(r"\s+", " ", t).strip()
+    return t
+
+
+# Reglas de key canónica (orden importa: más específico primero).
+# El key se mantiene estable entre sistemas para el mismo concepto, aunque el label SBS varíe.
+_CANONICAL_KEY_RULES: list[tuple[str, str]] = [
+    # Solvencia
+    (r"ratio de capital global", "solvencia_ratio_capital_global"),
+    (r"pasivo total\s*/\s*capital social y reservas", "solvencia_pasivo_total_sobre_patrimonio"),
+    # Calidad de activos
+    (r"creditos atrasados con mas de 90 dias de atraso\s*/\s*creditos directos", "calidad_mora_90d_sobre_directos"),
+    (r"creditos atrasados mn \(criterio sbs\)\**\s*/\s*creditos directos mn", "calidad_mora_sbs_mn_sobre_directos_mn"),
+    (r"creditos atrasados me \(criterio sbs\)\**\s*/\s*creditos directos me", "calidad_mora_sbs_me_sobre_directos_me"),
+    (r"creditos atrasados \(criterio sbs\)\**\s*/\s*creditos directos$", "calidad_mora_sbs_sobre_directos"),
+    (r"creditos refinanciados y reestructurados\s*/\s*creditos directos", "calidad_refinanciados_reestructurados_sobre_directos"),
+    (r"provisiones\s*/\s*creditos atrasados", "calidad_cobertura_provisiones_sobre_atrasados"),
+    (r"cartera de alto riesgo\s*/\s*creditos directos", "calidad_cartera_alto_riesgo_sobre_directos"),
+    (r"cartera atrasada ajustada", "calidad_cartera_atrasada_ajustada"),
+    (r"cartera de alto riesgo ajustada", "calidad_cartera_alto_riesgo_ajustada"),
+    # Eficiencia / gestión
+    (r"gastos de administracion anualizad.*creditos directos e indirectos promedio", "eficiencia_gastos_administracion_sobre_creditos_directos_indirectos"),
+    (r"gastos de administracion anualizad.*activo productivo promedio", "eficiencia_gastos_administracion_sobre_activo_productivo"),
+    (r"gastos de operacion.*margen financiero total", "eficiencia_gastos_operacion_sobre_margen_financiero"),
+    (r"ingresos financieros anualizad.*activo productivo promedio", "eficiencia_ingresos_financieros_sobre_activo_productivo"),
+    (r"ingresos financieros\s*/\s*ingresos totales", "eficiencia_ingresos_financieros_sobre_ingresos_totales"),
+    (r"creditos directos\s*/\s*personal", "eficiencia_creditos_directos_por_personal_miles_s"),
+    (r"creditos directos\s*/\s*empleados", "eficiencia_creditos_directos_por_empleado_miles_s"),
+    (r"creditos directos\s*/\s*n(umero|o)\s*de oficinas", "eficiencia_creditos_directos_por_oficina_miles_s"),
+    (r"depositos\s*/\s*n(umero|o)\s*de oficinas", "eficiencia_depositos_por_oficina_miles_s"),
+    (r"depositos\s*/\s*creditos directos", "eficiencia_depositos_sobre_creditos_directos"),
+    # Rentabilidad
+    (r"utilidad.*patrimonio promedio", "rentabilidad_roe"),
+    (r"utilidad.*activo promedio", "rentabilidad_roa"),
+    # Liquidez
+    (r"ratio de liquidez.*m\.?\s*n\.?", "liquidez_ratio_mn"),
+    (r"ratio de liquidez.*m\.?\s*e\.?", "liquidez_ratio_me"),
+    (r"caja y bancos\s*mn\s*/\s*obligaciones a la vista\s*mn", "liquidez_caja_bancos_mn_sobre_obligaciones_vista_mn"),
+    (r"caja y bancos.*me\s*/\s*obligaciones a la vista\s*me", "liquidez_caja_bancos_me_sobre_obligaciones_vista_me"),
+    (r"adeudos\s*/\s*pasivo total", "liquidez_adeudos_sobre_pasivo_total"),
+    # Tipo de cambio / posición
+    (r"posicion global en m\.?\s*e\.?.*patrimonio efectivo", "tipo_cambio_posicion_global_me_sobre_patrimonio_efectivo"),
+]
+
+
+def canonical_indicator_key(label: str) -> str:
+    """Devuelve key canónica estable entre sistemas para un indicador SBS.
+
+    - Mantiene un key fijo para conceptos equivalentes aunque el label varíe
+      (fechas, redacción, "Nº"/"No", "sobre"/"/", etc.).
+    - Fallback: slug del label sin fechas.
+    """
+    norm = _norm_label(label)
+    # quitar fechas tipo "(al 31/08/2026)" para matching y fallback
+    norm_no_date = re.sub(r"\(al\s+\d{1,2}/\d{1,2}/\d{4}\)", "", norm).strip()
+    norm_no_date = re.sub(r"\s+", " ", norm_no_date)
+
+    for pattern, key in _CANONICAL_KEY_RULES:
+        if re.search(pattern, norm_no_date):
+            return key
+
+    # Fallback: slug sin fecha
+    cleaned = re.sub(r"\(al\s+\d{1,2}/\d{1,2}/\d{4}\)", "", label, flags=re.IGNORECASE).strip()
+    return _slugify(cleaned)
 
 
 def parse_resultado_neto(xls_path: Path, sheet_name: str) -> list[dict]:
@@ -346,7 +419,7 @@ def parse_indicadores(xls_path: Path, sheet_name: str) -> list[dict]:
                 group = label
             continue
 
-        key = _slugify(label)
+        key = canonical_indicator_key(label)
         seen_keys[key] = seen_keys.get(key, 0) + 1
         if seen_keys[key] > 1:
             key = f"{key}_{seen_keys[key]}"

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-10T19:02:32+00:00",
+  "generated_at_utc": "2026-12-11T00:22:10+00:00",
   "source": {
     "provider": "Superintendencia de Banca, Seguros y AFP (SBS Perú)",
     "portal_url": "https://www.sbs.gob.pe/estadisticas-y-publicaciones/estadisticas-",
@@ -161,7 +161,7 @@
           "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-2401-oc2026.XLS",
           "catalog": [
             {
-              "key": "ratio_de_capital_global_al_31_08_2026",
+              "key": "solvencia_ratio_capital_global",
               "label": "Ratio de Capital Global (al 31/08/2026)",
               "group": "SOLVENCIA",
               "items": [
@@ -273,7 +273,7 @@
               ]
             },
             {
-              "key": "pasivo_total_capital_social_y_reservas_n_de_veces",
+              "key": "solvencia_pasivo_total_sobre_patrimonio",
               "label": "Pasivo Total / Capital Social y Reservas ( N° de veces )",
               "group": "SOLVENCIA",
               "items": [
@@ -385,7 +385,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_criterio_sbs_creditos_directos",
+              "key": "calidad_mora_sbs_sobre_directos",
               "label": "Créditos Atrasados (criterio SBS)* / Créditos Directos",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -497,7 +497,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_con_mas_de_90_dias_de_atraso_creditos_directos",
+              "key": "calidad_mora_90d_sobre_directos",
               "label": "Créditos Atrasados con más de 90 días de atraso / Créditos Directos",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -609,7 +609,7 @@
               ]
             },
             {
-              "key": "creditos_refinanciados_y_reestructurados_creditos_directos",
+              "key": "calidad_refinanciados_reestructurados_sobre_directos",
               "label": "Créditos Refinanciados y Reestructurados / Créditos Directos",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -721,7 +721,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_mn_criterio_sbs_creditos_directos_mn",
+              "key": "calidad_mora_sbs_mn_sobre_directos_mn",
               "label": "Créditos Atrasados MN (criterio SBS)* / Créditos Directos MN",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -833,7 +833,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_me_criterio_sbs_creditos_directos_me",
+              "key": "calidad_mora_sbs_me_sobre_directos_me",
               "label": "Créditos Atrasados ME (criterio SBS)* / Créditos Directos ME",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -945,7 +945,7 @@
               ]
             },
             {
-              "key": "provisiones_creditos_atrasados",
+              "key": "calidad_cobertura_provisiones_sobre_atrasados",
               "label": "Provisiones / Créditos Atrasados",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -1057,7 +1057,7 @@
               ]
             },
             {
-              "key": "cartera_atrasada_ajustada",
+              "key": "calidad_cartera_atrasada_ajustada",
               "label": "Cartera Atrasada Ajustada **",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -1169,7 +1169,7 @@
               ]
             },
             {
-              "key": "cartera_de_alto_riesgo_ajustada",
+              "key": "calidad_cartera_alto_riesgo_ajustada",
               "label": "Cartera de Alto Riesgo Ajustada ***",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -1281,7 +1281,7 @@
               ]
             },
             {
-              "key": "gastos_de_administracion_anualizados_activo_productivo_promedio",
+              "key": "eficiencia_gastos_administracion_sobre_activo_productivo",
               "label": "Gastos de Administración Anualizados / Activo Productivo Promedio",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -1393,7 +1393,7 @@
               ]
             },
             {
-              "key": "gastos_de_operacion_margen_financiero_total",
+              "key": "eficiencia_gastos_operacion_sobre_margen_financiero",
               "label": "Gastos de Operación / Margen Financiero Total",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -1505,7 +1505,7 @@
               ]
             },
             {
-              "key": "ingresos_financieros_ingresos_totales",
+              "key": "eficiencia_ingresos_financieros_sobre_ingresos_totales",
               "label": "Ingresos Financieros / Ingresos Totales",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -1617,7 +1617,7 @@
               ]
             },
             {
-              "key": "ingresos_financieros_anualizados_activo_productivo_promedio",
+              "key": "eficiencia_ingresos_financieros_sobre_activo_productivo",
               "label": "Ingresos Financieros Anualizados / Activo Productivo Promedio",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -1729,7 +1729,7 @@
               ]
             },
             {
-              "key": "creditos_directos_personal_s_miles",
+              "key": "eficiencia_creditos_directos_por_personal_miles_s",
               "label": "Créditos Directos / Personal ( S/ Miles )",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -1841,7 +1841,7 @@
               ]
             },
             {
-              "key": "depositos_numero_de_oficinas_s_miles",
+              "key": "eficiencia_depositos_por_oficina_miles_s",
               "label": "Depósitos / Número de Oficinas ( S/ Miles )",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -1953,7 +1953,7 @@
               ]
             },
             {
-              "key": "utilidad_neta_anualizada_patrimonio_promedio",
+              "key": "rentabilidad_roe",
               "label": "Utilidad Neta Anualizada / Patrimonio Promedio",
               "group": "RENTABILIDAD",
               "items": [
@@ -2065,7 +2065,7 @@
               ]
             },
             {
-              "key": "utilidad_neta_anualizada_activo_promedio",
+              "key": "rentabilidad_roa",
               "label": "Utilidad Neta Anualizada / Activo Promedio",
               "group": "RENTABILIDAD",
               "items": [
@@ -2177,7 +2177,7 @@
               ]
             },
             {
-              "key": "ratio_de_liquidez_mn_promedio_de_saldos_del_mes",
+              "key": "liquidez_ratio_mn",
               "label": "Ratio de Liquidez MN (Promedio de saldos del mes)",
               "group": "LIQUIDEZ",
               "items": [
@@ -2289,7 +2289,7 @@
               ]
             },
             {
-              "key": "ratio_de_liquidez_me_promedio_de_saldos_del_mes",
+              "key": "liquidez_ratio_me",
               "label": "Ratio de Liquidez ME (Promedio de saldos del mes)",
               "group": "LIQUIDEZ",
               "items": [
@@ -2401,7 +2401,7 @@
               ]
             },
             {
-              "key": "caja_y_bancos_mn_obligaciones_a_la_vista_mn_n_de_veces",
+              "key": "liquidez_caja_bancos_mn_sobre_obligaciones_vista_mn",
               "label": "Caja y Bancos MN / Obligaciones a la Vista MN ( N° de veces )",
               "group": "LIQUIDEZ",
               "items": [
@@ -2513,7 +2513,7 @@
               ]
             },
             {
-              "key": "caja_y_bancos_en_me_obligaciones_a_la_vista_me_n_de_veces",
+              "key": "liquidez_caja_bancos_me_sobre_obligaciones_vista_me",
               "label": "Caja y Bancos en ME / Obligaciones a la Vista ME ( N° de veces)",
               "group": "LIQUIDEZ",
               "items": [
@@ -2683,7 +2683,7 @@
           "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-3301-oc2026.XLS",
           "catalog": [
             {
-              "key": "ratio_de_capital_global_al_31_08_2026",
+              "key": "solvencia_ratio_capital_global",
               "label": "Ratio de Capital Global (al 31/08/2026)",
               "group": "SOLVENCIA",
               "items": [
@@ -2725,7 +2725,7 @@
               ]
             },
             {
-              "key": "pasivo_total_capital_social_y_reservas_n_de_veces",
+              "key": "solvencia_pasivo_total_sobre_patrimonio",
               "label": "Pasivo Total / Capital Social y Reservas (N° de veces)",
               "group": "SOLVENCIA",
               "items": [
@@ -2767,7 +2767,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_criterio_sbs_creditos_directos",
+              "key": "calidad_mora_sbs_sobre_directos",
               "label": "Créditos Atrasados (criterio SBS)* / Créditos Directos",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -2809,7 +2809,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_con_mas_de_90_dias_de_atraso_creditos_directos",
+              "key": "calidad_mora_90d_sobre_directos",
               "label": "Créditos Atrasados con más de 90 días de atraso / Créditos Directos",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -2851,7 +2851,7 @@
               ]
             },
             {
-              "key": "creditos_refinanciados_y_reestructurados_creditos_directos",
+              "key": "calidad_refinanciados_reestructurados_sobre_directos",
               "label": "Créditos Refinanciados y Reestructurados / Créditos Directos",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -2893,7 +2893,7 @@
               ]
             },
             {
-              "key": "provisiones_creditos_atrasados",
+              "key": "calidad_cobertura_provisiones_sobre_atrasados",
               "label": "Provisiones / Créditos Atrasados",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -2935,7 +2935,7 @@
               ]
             },
             {
-              "key": "cartera_atrasada_ajustada",
+              "key": "calidad_cartera_atrasada_ajustada",
               "label": "Cartera Atrasada Ajustada **",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -2977,7 +2977,7 @@
               ]
             },
             {
-              "key": "cartera_de_alto_riesgo_ajustada",
+              "key": "calidad_cartera_alto_riesgo_ajustada",
               "label": "Cartera de Alto Riesgo Ajustada ***",
               "group": "CALIDAD DE ACTIVOS",
               "items": [
@@ -3019,7 +3019,7 @@
               ]
             },
             {
-              "key": "gastos_de_administracion_anualizado_activo_productivo_promedio",
+              "key": "eficiencia_gastos_administracion_sobre_activo_productivo",
               "label": "Gastos de Administración Anualizado / Activo Productivo Promedio",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -3061,7 +3061,7 @@
               ]
             },
             {
-              "key": "gastos_de_operacion_margen_financiero_total",
+              "key": "eficiencia_gastos_operacion_sobre_margen_financiero",
               "label": "Gastos de Operación / Margen Financiero Total",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -3103,7 +3103,7 @@
               ]
             },
             {
-              "key": "ingresos_financieros_ingresos_totales",
+              "key": "eficiencia_ingresos_financieros_sobre_ingresos_totales",
               "label": "Ingresos Financieros / Ingresos Totales",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -3145,7 +3145,7 @@
               ]
             },
             {
-              "key": "ingresos_financieros_anualizados_activo_productivo_promedio",
+              "key": "eficiencia_ingresos_financieros_sobre_activo_productivo",
               "label": "Ingresos Financieros Anualizados / Activo Productivo Promedio",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -3187,7 +3187,7 @@
               ]
             },
             {
-              "key": "creditos_directos_personal_s_miles",
+              "key": "eficiencia_creditos_directos_por_personal_miles_s",
               "label": "Créditos Directos / Personal (S/ Miles)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -3229,7 +3229,7 @@
               ]
             },
             {
-              "key": "depositos_numero_de_oficinas_s_miles",
+              "key": "eficiencia_depositos_por_oficina_miles_s",
               "label": "Depósitos / Número de Oficinas (S/ Miles)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -3271,7 +3271,7 @@
               ]
             },
             {
-              "key": "utilidad_anualizada_patrimonio_promedio",
+              "key": "rentabilidad_roe",
               "label": "Utilidad Anualizada / Patrimonio Promedio",
               "group": "RENTABILIDAD",
               "items": [
@@ -3313,7 +3313,7 @@
               ]
             },
             {
-              "key": "utilidad_anualizada_activo_promedio",
+              "key": "rentabilidad_roa",
               "label": "Utilidad Anualizada / Activo Promedio",
               "group": "RENTABILIDAD",
               "items": [
@@ -3355,7 +3355,7 @@
               ]
             },
             {
-              "key": "ratio_de_liquidez_mn_promedio_de_saldos_del_mes",
+              "key": "liquidez_ratio_mn",
               "label": "Ratio de Liquidez MN (Promedio de saldos del mes)",
               "group": "LIQUIDEZ",
               "items": [
@@ -3397,7 +3397,7 @@
               ]
             },
             {
-              "key": "ratio_de_liquidez_me_promedio_de_saldos_del_mes",
+              "key": "liquidez_ratio_me",
               "label": "Ratio de Liquidez ME (Promedio de saldos del mes)",
               "group": "LIQUIDEZ",
               "items": [
@@ -3527,7 +3527,7 @@
           "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-1301-oc2026.XLS",
           "catalog": [
             {
-              "key": "ratio_de_capital_global_al_30_09_2026",
+              "key": "solvencia_ratio_capital_global",
               "label": "Ratio de Capital Global (al 30/09/2026)",
               "group": "SOLVENCIA",
               "items": [
@@ -3599,7 +3599,7 @@
               ]
             },
             {
-              "key": "pasivo_total_capital_social_y_reservas_no_de_veces",
+              "key": "solvencia_pasivo_total_sobre_patrimonio",
               "label": "Pasivo Total / Capital Social y Reservas ( Nº de veces )",
               "group": "SOLVENCIA",
               "items": [
@@ -3671,7 +3671,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_criterio_sbs_creditos_directos",
+              "key": "calidad_mora_sbs_sobre_directos",
               "label": "Créditos Atrasados (criterio SBS)** / Créditos Directos",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -3743,7 +3743,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_con_mas_de_90_dias_de_atraso_creditos_directos",
+              "key": "calidad_mora_90d_sobre_directos",
               "label": "Créditos Atrasados con más de 90 días de atraso / Créditos Directos",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -3815,7 +3815,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_mn_criterio_sbs_creditos_directos_mn",
+              "key": "calidad_mora_sbs_mn_sobre_directos_mn",
               "label": "Créditos Atrasados MN (criterio SBS)** / Créditos Directos MN",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -3887,7 +3887,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_me_criterio_sbs_creditos_directos_me",
+              "key": "calidad_mora_sbs_me_sobre_directos_me",
               "label": "Créditos Atrasados ME (criterio SBS)** / Créditos Directos ME",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -3959,7 +3959,7 @@
               ]
             },
             {
-              "key": "provisiones_creditos_atrasados",
+              "key": "calidad_cobertura_provisiones_sobre_atrasados",
               "label": "Provisiones / Créditos Atrasados (%)",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -4031,7 +4031,7 @@
               ]
             },
             {
-              "key": "cartera_de_alto_riesgo_creditos_directos",
+              "key": "calidad_cartera_alto_riesgo_sobre_directos",
               "label": "Cartera de Alto Riesgo / Créditos Directos (%)",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -4103,7 +4103,7 @@
               ]
             },
             {
-              "key": "cartera_atrasada_ajustada",
+              "key": "calidad_cartera_atrasada_ajustada",
               "label": "Cartera Atrasada Ajustada ****",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -4175,7 +4175,7 @@
               ]
             },
             {
-              "key": "cartera_de_alto_riesgo_ajustada",
+              "key": "calidad_cartera_alto_riesgo_ajustada",
               "label": "Cartera de Alto Riesgo Ajustada *****",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -4247,7 +4247,7 @@
               ]
             },
             {
-              "key": "gastos_de_administracion_anualizados_creditos_directos_e_indirectos_promedio",
+              "key": "eficiencia_gastos_administracion_sobre_creditos_directos_indirectos",
               "label": "Gastos de Administración Anualizados/ Créditos Directos e Indirectos Promedio (%)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -4319,7 +4319,7 @@
               ]
             },
             {
-              "key": "gastos_de_operacion_anualizados_margen_financiero_total_anualizado",
+              "key": "eficiencia_gastos_operacion_sobre_margen_financiero",
               "label": "Gastos de Operación Anualizados / Margen Financiero Total Anualizado (%)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -4391,7 +4391,7 @@
               ]
             },
             {
-              "key": "ingresos_financieros_anualizados_activo_productivo_promedio",
+              "key": "eficiencia_ingresos_financieros_sobre_activo_productivo",
               "label": "Ingresos Financieros Anualizados / Activo Productivo Promedio (%)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -4463,7 +4463,7 @@
               ]
             },
             {
-              "key": "creditos_directos_empleados_miles_s",
+              "key": "eficiencia_creditos_directos_por_empleado_miles_s",
               "label": "Créditos Directos / Empleados (Miles S/)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -4535,7 +4535,7 @@
               ]
             },
             {
-              "key": "creditos_directos_numero_de_oficinas_miles_s",
+              "key": "eficiencia_creditos_directos_por_oficina_miles_s",
               "label": "Créditos Directos / Número de Oficinas (Miles S/)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -4607,7 +4607,7 @@
               ]
             },
             {
-              "key": "depositos_creditos_directos",
+              "key": "eficiencia_depositos_sobre_creditos_directos",
               "label": "Depósitos/ Créditos Directos (%)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -4679,7 +4679,7 @@
               ]
             },
             {
-              "key": "utilidad_neta_anualizada_sobre_patrimonio_promedio",
+              "key": "rentabilidad_roe",
               "label": "Utilidad Neta Anualizada sobre Patrimonio Promedio (%)",
               "group": "RENTABILIDAD",
               "items": [
@@ -4751,7 +4751,7 @@
               ]
             },
             {
-              "key": "utilidad_neta_anualizada_sobre_activo_promedio",
+              "key": "rentabilidad_roa",
               "label": "Utilidad Neta Anualizada sobre Activo Promedio (%)",
               "group": "RENTABILIDAD",
               "items": [
@@ -4823,7 +4823,7 @@
               ]
             },
             {
-              "key": "ratio_de_liquidez_en_m_n_promedio_del_mes",
+              "key": "liquidez_ratio_mn",
               "label": "Ratio de Liquidez en M.N. (%) (promedio del mes)",
               "group": "LIQUIDEZ",
               "items": [
@@ -4895,7 +4895,7 @@
               ]
             },
             {
-              "key": "ratio_de_liquidez_en_m_e_promedio_del_mes",
+              "key": "liquidez_ratio_me",
               "label": "Ratio de Liquidez en M.E. (%) (promedio del mes)",
               "group": "LIQUIDEZ",
               "items": [
@@ -4967,7 +4967,7 @@
               ]
             },
             {
-              "key": "adeudos_pasivo_total",
+              "key": "liquidez_adeudos_sobre_pasivo_total",
               "label": "Adeudos / Pasivo Total (%)",
               "group": "LIQUIDEZ",
               "items": [
@@ -5039,7 +5039,7 @@
               ]
             },
             {
-              "key": "posicion_global_en_m_e_patrimonio_efectivo",
+              "key": "tipo_cambio_posicion_global_me_sobre_patrimonio_efectivo",
               "label": "Posición Global en M.E. / Patrimonio Efectivo ( %) ***",
               "group": "POSICIÓN EN MONEDA EXTRANJERA",
               "items": [
@@ -5163,7 +5163,7 @@
           "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-2301-oc2026.XLS",
           "catalog": [
             {
-              "key": "ratio_de_capital_global_al_30_09_2026",
+              "key": "solvencia_ratio_capital_global",
               "label": "Ratio de Capital Global (al 30/09/2026)",
               "group": "SOLVENCIA",
               "items": [
@@ -5200,7 +5200,7 @@
               ]
             },
             {
-              "key": "pasivo_total_capital_social_y_reservas_no_de_veces",
+              "key": "solvencia_pasivo_total_sobre_patrimonio",
               "label": "Pasivo Total / Capital Social y Reservas ( Nº de veces )",
               "group": "SOLVENCIA",
               "items": [
@@ -5237,7 +5237,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_criterio_sbs_creditos_directos",
+              "key": "calidad_mora_sbs_sobre_directos",
               "label": "Créditos Atrasados (criterio SBS)** / Créditos Directos",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -5274,7 +5274,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_con_mas_de_90_dias_de_atraso_creditos_directos",
+              "key": "calidad_mora_90d_sobre_directos",
               "label": "Créditos Atrasados con más de 90 días de atraso / Créditos Directos",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -5311,7 +5311,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_mn_criterio_sbs_creditos_directos_mn",
+              "key": "calidad_mora_sbs_mn_sobre_directos_mn",
               "label": "Créditos Atrasados MN (criterio SBS)** / Créditos Directos MN",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -5348,7 +5348,7 @@
               ]
             },
             {
-              "key": "creditos_atrasados_me_criterio_sbs_creditos_directos_me",
+              "key": "calidad_mora_sbs_me_sobre_directos_me",
               "label": "Créditos Atrasados ME (criterio SBS)** / Créditos Directos ME",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -5385,7 +5385,7 @@
               ]
             },
             {
-              "key": "provisiones_creditos_atrasados",
+              "key": "calidad_cobertura_provisiones_sobre_atrasados",
               "label": "Provisiones / Créditos Atrasados (%)",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -5422,7 +5422,7 @@
               ]
             },
             {
-              "key": "cartera_de_alto_riesgo_creditos_directos",
+              "key": "calidad_cartera_alto_riesgo_sobre_directos",
               "label": "Cartera de Alto Riesgo / Créditos Directos (%)",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -5459,7 +5459,7 @@
               ]
             },
             {
-              "key": "cartera_atrasada_ajustada",
+              "key": "calidad_cartera_atrasada_ajustada",
               "label": "Cartera Atrasada Ajustada ****",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -5491,7 +5491,7 @@
               ]
             },
             {
-              "key": "cartera_de_alto_riesgo_ajustada",
+              "key": "calidad_cartera_alto_riesgo_ajustada",
               "label": "Cartera de Alto Riesgo Ajustada *****",
               "group": "CALIDAD DE ACTIVOS *",
               "items": [
@@ -5523,7 +5523,7 @@
               ]
             },
             {
-              "key": "gastos_de_administracion_anualizados_creditos_directos_e_indirectos_promedio",
+              "key": "eficiencia_gastos_administracion_sobre_creditos_directos_indirectos",
               "label": "Gastos de Administración Anualizados/ Créditos Directos e Indirectos Promedio (%)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -5560,7 +5560,7 @@
               ]
             },
             {
-              "key": "gastos_de_operacion_anualizados_margen_financiero_total_anualizado",
+              "key": "eficiencia_gastos_operacion_sobre_margen_financiero",
               "label": "Gastos de Operación Anualizados / Margen Financiero Total Anualizado (%)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -5597,7 +5597,7 @@
               ]
             },
             {
-              "key": "ingresos_financieros_anualizados_activo_productivo_promedio",
+              "key": "eficiencia_ingresos_financieros_sobre_activo_productivo",
               "label": "Ingresos Financieros Anualizados / Activo Productivo Promedio (%)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -5634,7 +5634,7 @@
               ]
             },
             {
-              "key": "creditos_directos_empleados_miles_s",
+              "key": "eficiencia_creditos_directos_por_empleado_miles_s",
               "label": "Créditos Directos / Empleados (Miles S/)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -5671,7 +5671,7 @@
               ]
             },
             {
-              "key": "creditos_directos_numero_de_oficinas_miles_s",
+              "key": "eficiencia_creditos_directos_por_oficina_miles_s",
               "label": "Créditos Directos / Número de Oficinas (Miles S/)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -5708,7 +5708,7 @@
               ]
             },
             {
-              "key": "depositos_creditos_directos",
+              "key": "eficiencia_depositos_sobre_creditos_directos",
               "label": "Depósitos/ Créditos Directos (%)",
               "group": "EFICIENCIA Y GESTIÓN",
               "items": [
@@ -5745,7 +5745,7 @@
               ]
             },
             {
-              "key": "utilidad_neta_anualizada_sobre_patrimonio_promedio",
+              "key": "rentabilidad_roe",
               "label": "Utilidad Neta Anualizada sobre Patrimonio Promedio (%)",
               "group": "RENTABILIDAD",
               "items": [
@@ -5782,7 +5782,7 @@
               ]
             },
             {
-              "key": "utilidad_neta_anualizada_sobre_activo_promedio",
+              "key": "rentabilidad_roa",
               "label": "Utilidad Neta Anualizada sobre Activo Promedio (%)",
               "group": "RENTABILIDAD",
               "items": [
@@ -5819,7 +5819,7 @@
               ]
             },
             {
-              "key": "ratio_de_liquidez_en_m_n_promedio_del_mes",
+              "key": "liquidez_ratio_mn",
               "label": "Ratio de Liquidez en M.N. (%) (promedio del mes)",
               "group": "LIQUIDEZ",
               "items": [
@@ -5856,7 +5856,7 @@
               ]
             },
             {
-              "key": "ratio_de_liquidez_en_m_e_promedio_del_mes",
+              "key": "liquidez_ratio_me",
               "label": "Ratio de Liquidez en M.E. (%) (promedio del mes)",
               "group": "LIQUIDEZ",
               "items": [
@@ -5893,7 +5893,7 @@
               ]
             },
             {
-              "key": "adeudos_pasivo_total",
+              "key": "liquidez_adeudos_sobre_pasivo_total",
               "label": "Adeudos / Pasivo Total (%)",
               "group": "LIQUIDEZ",
               "items": [
@@ -5930,7 +5930,7 @@
               ]
             },
             {
-              "key": "posicion_global_en_m_e_patrimonio_efectivo",
+              "key": "tipo_cambio_posicion_global_me_sobre_patrimonio_efectivo",
               "label": "Posición Global en M.E. / Patrimonio Efectivo ( %) ***",
               "group": "POSICIÓN EN MONEDA EXTRANJERA",
               "items": [
