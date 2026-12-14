@@ -1,0 +1,2440 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-14T21:39:03+00:00",
+  "source": {
+    "provider": "Superintendencia de Banca, Seguros y AFP (SBS Perú)",
+    "portal_url": "https://www.sbs.gob.pe/estadisticas-y-publicaciones/estadisticas-/sistema-financiero/estadisticas-de-tasas-de-interes",
+    "saee_base_url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx",
+    "terms_note": "Datos públicos SBS. Verificar términos de uso en el portal SBS antes de redistribución masiva."
+  },
+  "currency": "PEN",
+  "unit": "porcentaje_tasa_anual",
+  "filter": {
+    "scope": "persona_de_a_pie",
+    "incluye_grupos": [
+      "Consumo",
+      "Hipotecarios"
+    ],
+    "incluye_detalle": [
+      "Consumo (agregado)",
+      "Tarjetas de Crédito (consumo)",
+      "Préstamos Revolventes (consumo)",
+      "Préstamos no Revolventes para automóviles",
+      "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
+      "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+      "Créditos pignoraticios",
+      "Hipotecarios (agregado)",
+      "Préstamos hipotecarios para vivienda"
+    ],
+    "excluye": [
+      "Corporativos",
+      "Grandes Empresas",
+      "Medianas Empresas",
+      "Pequeñas Empresas",
+      "Microempresas"
+    ]
+  },
+  "systems": {
+    "banca_multiple": {
+      "label": "Banca Múltiple",
+      "reports": {
+        "tasas_activas_persona": {
+          "label": "TASA DE INTERÉS PROMEDIO DEL SISTEMA BANCARIO",
+          "source_url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
+          "source_file": "B_TIActivaTipoCreditoEmpresaMN035303.xlsx",
+          "cutoff": {
+            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas en los Últimos 30 Días Útiles Por Tipo de Crédito al 11/12/2026"
+          },
+          "currency": "PEN",
+          "unit": "porcentaje_tasa_anual",
+          "filter": {
+            "incluye_grupos": [
+              "Consumo",
+              "Hipotecarios"
+            ],
+            "incluye_nota": "Incluye Créditos pignoraticios (bloque Consumo en el cuadro SBS).",
+            "excluye": [
+              "Corporativos",
+              "Grandes Empresas",
+              "Medianas Empresas",
+              "Pequeñas Empresas",
+              "Microempresas"
+            ]
+          },
+          "catalog": [
+            {
+              "key": "consumo",
+              "label": "Consumo",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "BBVA",
+                  "tasa_anual_pct": 57.44,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bancom",
+                  "tasa_anual_pct": 15.11,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Crédito",
+                  "tasa_anual_pct": 60.73,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Pichincha",
+                  "tasa_anual_pct": 40.48,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BIF",
+                  "tasa_anual_pct": 25.62,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Scotiabank",
+                  "tasa_anual_pct": 53.41,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "tasa_anual_pct": 59.14,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "tasa_anual_pct": 54.16,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "GNB",
+                  "tasa_anual_pct": 17.71,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Falabella",
+                  "tasa_anual_pct": 81.88,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Ripley",
+                  "tasa_anual_pct": 82.79,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Alfin",
+                  "tasa_anual_pct": 51.76,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "ICBC",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BCI",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Compartamos",
+                  "tasa_anual_pct": 36.41,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander Cons. Bank",
+                  "tasa_anual_pct": 50.12,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Efectiva",
+                  "tasa_anual_pct": 69.07,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 60.28,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_tarjetas_credito",
+              "label": "Tarjetas de Crédito",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "BBVA",
+                  "tasa_anual_pct": 78.85,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bancom",
+                  "tasa_anual_pct": 34.08,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Crédito",
+                  "tasa_anual_pct": 71.9,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Pichincha",
+                  "tasa_anual_pct": 48.34,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BIF",
+                  "tasa_anual_pct": 61.88,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Scotiabank",
+                  "tasa_anual_pct": 65.65,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "tasa_anual_pct": 69.08,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "GNB",
+                  "tasa_anual_pct": 34.56,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Falabella",
+                  "tasa_anual_pct": 88.34,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Ripley",
+                  "tasa_anual_pct": 101.65,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Alfin",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "ICBC",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BCI",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Compartamos",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander Cons. Bank",
+                  "tasa_anual_pct": 100.95,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Efectiva",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 75.19,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_prestamos_revolventes",
+              "label": "Préstamos Revolventes",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "BBVA",
+                  "tasa_anual_pct": 11.52,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bancom",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Crédito",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Pichincha",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BIF",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Scotiabank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "tasa_anual_pct": 62.83,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "GNB",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Falabella",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Ripley",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Alfin",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "ICBC",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BCI",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Compartamos",
+                  "tasa_anual_pct": 89.1,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander Cons. Bank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Efectiva",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 13.36,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_automoviles",
+              "label": "Préstamos no Revolventes para automóviles",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "BBVA",
+                  "tasa_anual_pct": 11.85,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bancom",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Crédito",
+                  "tasa_anual_pct": 11.15,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Pichincha",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BIF",
+                  "tasa_anual_pct": 13.19,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Scotiabank",
+                  "tasa_anual_pct": 6.95,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "GNB",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Falabella",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Ripley",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Alfin",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "ICBC",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BCI",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Compartamos",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander Cons. Bank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Efectiva",
+                  "tasa_anual_pct": 69.32,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 15.71,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_libre_disponibilidad_hasta_360_dias",
+              "label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "BBVA",
+                  "tasa_anual_pct": 21.09,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bancom",
+                  "tasa_anual_pct": 28.62,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Crédito",
+                  "tasa_anual_pct": 90.97,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Pichincha",
+                  "tasa_anual_pct": 13.83,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BIF",
+                  "tasa_anual_pct": 3.44,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Scotiabank",
+                  "tasa_anual_pct": 24.92,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "tasa_anual_pct": 28.51,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "tasa_anual_pct": 68.62,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "GNB",
+                  "tasa_anual_pct": 9.5,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Falabella",
+                  "tasa_anual_pct": 37.64,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Ripley",
+                  "tasa_anual_pct": 60.19,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Alfin",
+                  "tasa_anual_pct": 56.38,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "ICBC",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BCI",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Compartamos",
+                  "tasa_anual_pct": 49.95,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander Cons. Bank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Efectiva",
+                  "tasa_anual_pct": 82.72,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 83.92,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_libre_disponibilidad_mas_360_dias",
+              "label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "BBVA",
+                  "tasa_anual_pct": 17.24,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bancom",
+                  "tasa_anual_pct": 14.96,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Crédito",
+                  "tasa_anual_pct": 22.5,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Pichincha",
+                  "tasa_anual_pct": 13.49,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BIF",
+                  "tasa_anual_pct": 17.13,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Scotiabank",
+                  "tasa_anual_pct": 18.45,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "tasa_anual_pct": 17.86,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "tasa_anual_pct": 35.92,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "GNB",
+                  "tasa_anual_pct": 12.23,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Falabella",
+                  "tasa_anual_pct": 28.66,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Ripley",
+                  "tasa_anual_pct": 34.88,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Alfin",
+                  "tasa_anual_pct": 51.59,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "ICBC",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BCI",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Compartamos",
+                  "tasa_anual_pct": 35.19,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander Cons. Bank",
+                  "tasa_anual_pct": 45.49,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Efectiva",
+                  "tasa_anual_pct": 68.69,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 25.37,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_creditos_pignoraticios",
+              "label": "Créditos pignoraticios",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "BBVA",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bancom",
+                  "tasa_anual_pct": 54.89,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Crédito",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Pichincha",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BIF",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Scotiabank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "GNB",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Falabella",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Ripley",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Alfin",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "ICBC",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BCI",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Compartamos",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander Cons. Bank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Efectiva",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 54.89,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "hipotecarios",
+              "label": "Hipotecarios",
+              "group": "HIPOTECARIOS",
+              "items": [
+                {
+                  "entidad": "BBVA",
+                  "tasa_anual_pct": 7.68,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bancom",
+                  "tasa_anual_pct": 9.68,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Crédito",
+                  "tasa_anual_pct": 8.09,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Pichincha",
+                  "tasa_anual_pct": 7.99,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BIF",
+                  "tasa_anual_pct": 7.88,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Scotiabank",
+                  "tasa_anual_pct": 7.37,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "tasa_anual_pct": 7.6,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "tasa_anual_pct": 13.82,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "GNB",
+                  "tasa_anual_pct": 7.39,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Falabella",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Ripley",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Alfin",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "ICBC",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BCI",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Compartamos",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander Cons. Bank",
+                  "tasa_anual_pct": 10.55,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Efectiva",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 7.81,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "hipotecario_vivienda",
+              "label": "Préstamos hipotecarios para vivienda",
+              "group": "HIPOTECARIOS",
+              "items": [
+                {
+                  "entidad": "BBVA",
+                  "tasa_anual_pct": 7.68,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bancom",
+                  "tasa_anual_pct": 9.68,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Crédito",
+                  "tasa_anual_pct": 8.09,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Pichincha",
+                  "tasa_anual_pct": 7.99,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BIF",
+                  "tasa_anual_pct": 7.88,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Scotiabank",
+                  "tasa_anual_pct": 7.37,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Interbank",
+                  "tasa_anual_pct": 7.6,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mibanco",
+                  "tasa_anual_pct": 13.82,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "GNB",
+                  "tasa_anual_pct": 7.39,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Falabella",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Ripley",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Alfin",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "ICBC",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Bank of China",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "BCI",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Compartamos",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Santander Cons. Bank",
+                  "tasa_anual_pct": 10.55,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Efectiva",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 7.81,
+                  "es_promedio": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "cajas_municipales": {
+      "label": "Cajas Municipales",
+      "reports": {
+        "tasas_activas_persona": {
+          "label": "TASA DE INTERÉS PROMEDIO DEL SISTEMA DE CAJAS MUNICIPALES",
+          "source_url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=C",
+          "source_file": "C_TIActivaTipoCreditoEmpresaMN035346.xlsx",
+          "cutoff": {
+            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas Durante el Mes Por tipo de Crédito a Octubre del 2026"
+          },
+          "currency": "PEN",
+          "unit": "porcentaje_tasa_anual",
+          "filter": {
+            "incluye_grupos": [
+              "Consumo",
+              "Hipotecarios"
+            ],
+            "incluye_nota": "Incluye Créditos pignoraticios (bloque Consumo en el cuadro SBS).",
+            "excluye": [
+              "Corporativos",
+              "Grandes Empresas",
+              "Medianas Empresas",
+              "Pequeñas Empresas",
+              "Microempresas"
+            ]
+          },
+          "catalog": [
+            {
+              "key": "consumo",
+              "label": "Consumo",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "tasa_anual_pct": 33.56,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "tasa_anual_pct": 30.75,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC del Santa",
+                  "tasa_anual_pct": 44.14,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "tasa_anual_pct": 31.71,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "tasa_anual_pct": 29.99,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "tasa_anual_pct": 18.99,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "tasa_anual_pct": 40.86,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Piura",
+                  "tasa_anual_pct": 44.19,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "tasa_anual_pct": 23.26,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "tasa_anual_pct": 33.27,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "tasa_anual_pct": 22.28,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 33.66,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_tarjetas_credito",
+              "label": "Tarjetas de Crédito",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC del Santa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Piura",
+                  "tasa_anual_pct": 37.1,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 37.1,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_prestamos_revolventes",
+              "label": "Préstamos Revolventes",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC del Santa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Piura",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": null,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_automoviles",
+              "label": "Préstamos no Revolventes para automóviles",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC del Santa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Piura",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": null,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_libre_disponibilidad_hasta_360_dias",
+              "label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "tasa_anual_pct": 37.78,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "tasa_anual_pct": 46.81,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC del Santa",
+                  "tasa_anual_pct": 51.12,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "tasa_anual_pct": 56.1,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "tasa_anual_pct": 36.27,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "tasa_anual_pct": 26.58,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "tasa_anual_pct": 60.38,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Piura",
+                  "tasa_anual_pct": 35.93,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "tasa_anual_pct": 39.95,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "tasa_anual_pct": 56.86,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "tasa_anual_pct": 45.95,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 46.62,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_libre_disponibilidad_mas_360_dias",
+              "label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "tasa_anual_pct": 33.27,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "tasa_anual_pct": 21.44,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC del Santa",
+                  "tasa_anual_pct": 42.17,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "tasa_anual_pct": 29.32,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "tasa_anual_pct": 28.48,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "tasa_anual_pct": 17.32,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "tasa_anual_pct": 38.63,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Piura",
+                  "tasa_anual_pct": 44.86,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "tasa_anual_pct": 21.59,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "tasa_anual_pct": 29.48,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "tasa_anual_pct": 21.32,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 31.44,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_creditos_pignoraticios",
+              "label": "Créditos pignoraticios",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "tasa_anual_pct": 79.72,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "tasa_anual_pct": 79.59,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC del Santa",
+                  "tasa_anual_pct": 83.64,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "tasa_anual_pct": 77.9,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "tasa_anual_pct": 96.64,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "tasa_anual_pct": 103.02,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "tasa_anual_pct": 79.4,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Piura",
+                  "tasa_anual_pct": 72.73,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "tasa_anual_pct": 79.59,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "tasa_anual_pct": 77.35,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "tasa_anual_pct": 64.74,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 73.98,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "hipotecarios",
+              "label": "Hipotecarios",
+              "group": "HIPOTECARIOS",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "tasa_anual_pct": 14.34,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "tasa_anual_pct": 13.3,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC del Santa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "tasa_anual_pct": 12.26,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "tasa_anual_pct": 13.68,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "tasa_anual_pct": 13.76,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Piura",
+                  "tasa_anual_pct": 15.22,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "tasa_anual_pct": 13.14,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "tasa_anual_pct": 16.0,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 13.68,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "hipotecario_vivienda",
+              "label": "Préstamos hipotecarios para vivienda",
+              "group": "HIPOTECARIOS",
+              "items": [
+                {
+                  "entidad": "CMAC Arequipa",
+                  "tasa_anual_pct": 14.34,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Cusco",
+                  "tasa_anual_pct": 13.3,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC del Santa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "tasa_anual_pct": 12.26,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Ica",
+                  "tasa_anual_pct": 13.68,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Maynas",
+                  "tasa_anual_pct": 13.76,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Paita",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Piura",
+                  "tasa_anual_pct": 15.22,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Tacna",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMAC Trujillo",
+                  "tasa_anual_pct": 13.14,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "CMCP Lima",
+                  "tasa_anual_pct": 16.0,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 13.68,
+                  "es_promedio": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "empresas_financieras": {
+      "label": "Empresas Financieras",
+      "reports": {
+        "tasas_activas_persona": {
+          "label": "TASA DE INTERÉS PROMEDIO DE LAS EMPRESAS FINANCIERAS",
+          "source_url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=F",
+          "source_file": "F_TIActivaTipoCreditoEmpresaMN035418.xlsx",
+          "cutoff": {
+            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas en los Últimos 30 Días Útiles Por Tipo de Crédito al 11/12/2026"
+          },
+          "currency": "PEN",
+          "unit": "porcentaje_tasa_anual",
+          "filter": {
+            "incluye_grupos": [
+              "Consumo",
+              "Hipotecarios"
+            ],
+            "incluye_nota": "Incluye Créditos pignoraticios (bloque Consumo en el cuadro SBS).",
+            "excluye": [
+              "Corporativos",
+              "Grandes Empresas",
+              "Medianas Empresas",
+              "Pequeñas Empresas",
+              "Microempresas"
+            ]
+          },
+          "catalog": [
+            {
+              "key": "consumo",
+              "label": "Consumo",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Confianza",
+                  "tasa_anual_pct": 36.57,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Qapaq",
+                  "tasa_anual_pct": 91.23,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "tasa_anual_pct": 65.86,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mitsui",
+                  "tasa_anual_pct": 18.05,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Proempresa",
+                  "tasa_anual_pct": 41.54,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Surgir",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 60.27,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_tarjetas_credito",
+              "label": "Tarjetas de Crédito",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Confianza",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Qapaq",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "tasa_anual_pct": 66.25,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mitsui",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Proempresa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Surgir",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 66.25,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_prestamos_revolventes",
+              "label": "Préstamos Revolventes",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Confianza",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Qapaq",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mitsui",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Proempresa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Surgir",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": null,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_automoviles",
+              "label": "Préstamos no Revolventes para automóviles",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Confianza",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Qapaq",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mitsui",
+                  "tasa_anual_pct": 18.05,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Proempresa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Surgir",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 18.05,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_libre_disponibilidad_hasta_360_dias",
+              "label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Confianza",
+                  "tasa_anual_pct": 48.02,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Qapaq",
+                  "tasa_anual_pct": 95.03,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "tasa_anual_pct": 42.95,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mitsui",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Proempresa",
+                  "tasa_anual_pct": 78.6,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Surgir",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 52.98,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_libre_disponibilidad_mas_360_dias",
+              "label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Confianza",
+                  "tasa_anual_pct": 34.99,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Qapaq",
+                  "tasa_anual_pct": 90.9,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "tasa_anual_pct": 35.14,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mitsui",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Proempresa",
+                  "tasa_anual_pct": 37.71,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Surgir",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 43.32,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_creditos_pignoraticios",
+              "label": "Créditos pignoraticios",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Confianza",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Qapaq",
+                  "tasa_anual_pct": 79.64,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mitsui",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Proempresa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Surgir",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 79.64,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "hipotecarios",
+              "label": "Hipotecarios",
+              "group": "HIPOTECARIOS",
+              "items": [
+                {
+                  "entidad": "Confianza",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Qapaq",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mitsui",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Proempresa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Surgir",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": null,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "hipotecario_vivienda",
+              "label": "Préstamos hipotecarios para vivienda",
+              "group": "HIPOTECARIOS",
+              "items": [
+                {
+                  "entidad": "Confianza",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Qapaq",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "InFinance XP",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Mitsui",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Proempresa",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Surgir",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": null,
+                  "es_promedio": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "cajas_rurales": {
+      "label": "Cajas Rurales",
+      "reports": {
+        "tasas_activas_persona": {
+          "label": "TASA DE INTERÉS PROMEDIO DEL SISTEMA DE CAJAS RURALES DE AHORRO Y CRÉDITO",
+          "source_url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=R",
+          "source_file": "R_TIActivaTipoCreditoEmpresaMN041018.xlsx",
+          "cutoff": {
+            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas Durante el Mes Por tipo de Crédito a Octubre del 2026"
+          },
+          "currency": "PEN",
+          "unit": "porcentaje_tasa_anual",
+          "filter": {
+            "incluye_grupos": [
+              "Consumo",
+              "Hipotecarios"
+            ],
+            "incluye_nota": "Incluye Créditos pignoraticios (bloque Consumo en el cuadro SBS).",
+            "excluye": [
+              "Corporativos",
+              "Grandes Empresas",
+              "Medianas Empresas",
+              "Pequeñas Empresas",
+              "Microempresas"
+            ]
+          },
+          "catalog": [
+            {
+              "key": "consumo",
+              "label": "Consumo",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Los Andes",
+                  "tasa_anual_pct": 37.14,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Prymera",
+                  "tasa_anual_pct": 41.9,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Incasur",
+                  "tasa_anual_pct": 19.12,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Cencosud Scotia",
+                  "tasa_anual_pct": 80.12,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 75.14,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_tarjetas_credito",
+              "label": "Tarjetas de Crédito",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Los Andes",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Prymera",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Incasur",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Cencosud Scotia",
+                  "tasa_anual_pct": 80.12,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 80.12,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_prestamos_revolventes",
+              "label": "Préstamos Revolventes",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Los Andes",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Prymera",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Incasur",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Cencosud Scotia",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": null,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_automoviles",
+              "label": "Préstamos no Revolventes para automóviles",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Los Andes",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Prymera",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Incasur",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Cencosud Scotia",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": null,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_libre_disponibilidad_hasta_360_dias",
+              "label": "Préstamos no Revolventes para libre disponibilidad hasta 360 días",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Los Andes",
+                  "tasa_anual_pct": 39.78,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Prymera",
+                  "tasa_anual_pct": 22.92,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Incasur",
+                  "tasa_anual_pct": 20.37,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Cencosud Scotia",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 38.19,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_no_revolvente_libre_disponibilidad_mas_360_dias",
+              "label": "Préstamos no Revolventes para libre disponibilidad a más de 360 días",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Los Andes",
+                  "tasa_anual_pct": 36.75,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Prymera",
+                  "tasa_anual_pct": 42.28,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Incasur",
+                  "tasa_anual_pct": 19.0,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Cencosud Scotia",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": 36.38,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "consumo_creditos_pignoraticios",
+              "label": "Créditos pignoraticios",
+              "group": "CONSUMO",
+              "items": [
+                {
+                  "entidad": "Los Andes",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Prymera",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Incasur",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Cencosud Scotia",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": null,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "hipotecarios",
+              "label": "Hipotecarios",
+              "group": "HIPOTECARIOS",
+              "items": [
+                {
+                  "entidad": "Los Andes",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Prymera",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Incasur",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Cencosud Scotia",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": null,
+                  "es_promedio": true
+                }
+              ]
+            },
+            {
+              "key": "hipotecario_vivienda",
+              "label": "Préstamos hipotecarios para vivienda",
+              "group": "HIPOTECARIOS",
+              "items": [
+                {
+                  "entidad": "Los Andes",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Prymera",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Incasur",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Cencosud Scotia",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Promedio",
+                  "tasa_anual_pct": null,
+                  "es_promedio": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}
