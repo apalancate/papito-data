@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T21:39:03+00:00",
+  "generated_at_utc": "2026-12-25T18:02:41+00:00",
   "source": {
     "provider": "Superintendencia de Banca, Seguros y AFP (SBS Perú)",
     "portal_url": "https://www.sbs.gob.pe/estadisticas-y-publicaciones/estadisticas-/sistema-financiero/estadisticas-de-tasas-de-interes",
@@ -41,9 +41,9 @@
         "tasas_activas_persona": {
           "label": "TASA DE INTERÉS PROMEDIO DEL SISTEMA BANCARIO",
           "source_url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=B",
-          "source_file": "B_TIActivaTipoCreditoEmpresaMN035303.xlsx",
+          "source_file": "B_TIActivaTipoCreditoEmpresaMN125031.xlsx",
           "cutoff": {
-            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas en los Últimos 30 Días Útiles Por Tipo de Crédito al 11/12/2026"
+            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas en los Últimos 30 Días Útiles Por Tipo de Crédito al 24/12/2026"
           },
           "currency": "PEN",
           "unit": "porcentaje_tasa_anual",
@@ -69,32 +69,37 @@
               "items": [
                 {
                   "entidad": "BBVA",
-                  "tasa_anual_pct": 57.44,
+                  "tasa_anual_pct": 57.66,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Bancom",
-                  "tasa_anual_pct": 15.11,
+                  "tasa_anual_pct": 15.01,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Crédito",
-                  "tasa_anual_pct": 60.73,
+                  "tasa_anual_pct": 61.17,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Pichincha",
-                  "tasa_anual_pct": 40.48,
+                  "tasa_anual_pct": 40.84,
                   "es_promedio": false
                 },
                 {
                   "entidad": "BIF",
-                  "tasa_anual_pct": 25.62,
+                  "tasa_anual_pct": 25.68,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Scotiabank",
-                  "tasa_anual_pct": 53.41,
+                  "tasa_anual_pct": 53.86,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
                   "es_promedio": false
                 },
                 {
@@ -104,22 +109,22 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "tasa_anual_pct": 59.14,
+                  "tasa_anual_pct": 60.1,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "tasa_anual_pct": 54.16,
+                  "tasa_anual_pct": 54.62,
                   "es_promedio": false
                 },
                 {
                   "entidad": "GNB",
-                  "tasa_anual_pct": 17.71,
+                  "tasa_anual_pct": 18.64,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Falabella",
-                  "tasa_anual_pct": 81.88,
+                  "tasa_anual_pct": 81.27,
                   "es_promedio": false
                 },
                 {
@@ -129,12 +134,12 @@
                 },
                 {
                   "entidad": "Ripley",
-                  "tasa_anual_pct": 82.79,
+                  "tasa_anual_pct": 83.38,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Alfin",
-                  "tasa_anual_pct": 51.76,
+                  "tasa_anual_pct": 52.46,
                   "es_promedio": false
                 },
                 {
@@ -154,22 +159,22 @@
                 },
                 {
                   "entidad": "Compartamos",
-                  "tasa_anual_pct": 36.41,
+                  "tasa_anual_pct": 36.32,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Santander Cons. Bank",
-                  "tasa_anual_pct": 50.12,
+                  "tasa_anual_pct": 51.72,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Efectiva",
-                  "tasa_anual_pct": 69.07,
+                  "tasa_anual_pct": 69.29,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 60.28,
+                  "tasa_anual_pct": 60.69,
                   "es_promedio": true
                 }
               ]
@@ -181,32 +186,37 @@
               "items": [
                 {
                   "entidad": "BBVA",
-                  "tasa_anual_pct": 78.85,
+                  "tasa_anual_pct": 78.63,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Bancom",
-                  "tasa_anual_pct": 34.08,
+                  "tasa_anual_pct": 33.08,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Crédito",
-                  "tasa_anual_pct": 71.9,
+                  "tasa_anual_pct": 71.83,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Pichincha",
-                  "tasa_anual_pct": 48.34,
+                  "tasa_anual_pct": 48.3,
                   "es_promedio": false
                 },
                 {
                   "entidad": "BIF",
-                  "tasa_anual_pct": 61.88,
+                  "tasa_anual_pct": 61.43,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Scotiabank",
-                  "tasa_anual_pct": 65.65,
+                  "tasa_anual_pct": 65.62,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
                   "es_promedio": false
                 },
                 {
@@ -216,7 +226,7 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "tasa_anual_pct": 69.08,
+                  "tasa_anual_pct": 69.77,
                   "es_promedio": false
                 },
                 {
@@ -226,12 +236,12 @@
                 },
                 {
                   "entidad": "GNB",
-                  "tasa_anual_pct": 34.56,
+                  "tasa_anual_pct": 35.94,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Falabella",
-                  "tasa_anual_pct": 88.34,
+                  "tasa_anual_pct": 87.31,
                   "es_promedio": false
                 },
                 {
@@ -241,7 +251,7 @@
                 },
                 {
                   "entidad": "Ripley",
-                  "tasa_anual_pct": 101.65,
+                  "tasa_anual_pct": 101.36,
                   "es_promedio": false
                 },
                 {
@@ -271,7 +281,7 @@
                 },
                 {
                   "entidad": "Santander Cons. Bank",
-                  "tasa_anual_pct": 100.95,
+                  "tasa_anual_pct": 101.21,
                   "es_promedio": false
                 },
                 {
@@ -281,7 +291,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 75.19,
+                  "tasa_anual_pct": 75.15,
                   "es_promedio": true
                 }
               ]
@@ -293,7 +303,7 @@
               "items": [
                 {
                   "entidad": "BBVA",
-                  "tasa_anual_pct": 11.52,
+                  "tasa_anual_pct": 11.43,
                   "es_promedio": false
                 },
                 {
@@ -327,13 +337,18 @@
                   "es_promedio": false
                 },
                 {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
                   "entidad": "Interbank",
                   "tasa_anual_pct": null,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "tasa_anual_pct": 62.83,
+                  "tasa_anual_pct": 62.14,
                   "es_promedio": false
                 },
                 {
@@ -378,7 +393,7 @@
                 },
                 {
                   "entidad": "Compartamos",
-                  "tasa_anual_pct": 89.1,
+                  "tasa_anual_pct": 89.27,
                   "es_promedio": false
                 },
                 {
@@ -393,7 +408,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 13.36,
+                  "tasa_anual_pct": 13.31,
                   "es_promedio": true
                 }
               ]
@@ -405,7 +420,7 @@
               "items": [
                 {
                   "entidad": "BBVA",
-                  "tasa_anual_pct": 11.85,
+                  "tasa_anual_pct": 11.94,
                   "es_promedio": false
                 },
                 {
@@ -415,7 +430,7 @@
                 },
                 {
                   "entidad": "Crédito",
-                  "tasa_anual_pct": 11.15,
+                  "tasa_anual_pct": 11.24,
                   "es_promedio": false
                 },
                 {
@@ -425,12 +440,17 @@
                 },
                 {
                   "entidad": "BIF",
-                  "tasa_anual_pct": 13.19,
+                  "tasa_anual_pct": 13.37,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Scotiabank",
-                  "tasa_anual_pct": 6.95,
+                  "tasa_anual_pct": 7.4,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
                   "es_promedio": false
                 },
                 {
@@ -500,12 +520,12 @@
                 },
                 {
                   "entidad": "Efectiva",
-                  "tasa_anual_pct": 69.32,
+                  "tasa_anual_pct": 68.9,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 15.71,
+                  "tasa_anual_pct": 15.85,
                   "es_promedio": true
                 }
               ]
@@ -517,32 +537,37 @@
               "items": [
                 {
                   "entidad": "BBVA",
-                  "tasa_anual_pct": 21.09,
+                  "tasa_anual_pct": 19.59,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Bancom",
-                  "tasa_anual_pct": 28.62,
+                  "tasa_anual_pct": 24.72,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Crédito",
-                  "tasa_anual_pct": 90.97,
+                  "tasa_anual_pct": 90.87,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Pichincha",
-                  "tasa_anual_pct": 13.83,
+                  "tasa_anual_pct": 14.19,
                   "es_promedio": false
                 },
                 {
                   "entidad": "BIF",
-                  "tasa_anual_pct": 3.44,
+                  "tasa_anual_pct": 3.81,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Scotiabank",
-                  "tasa_anual_pct": 24.92,
+                  "tasa_anual_pct": 24.74,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
                   "es_promedio": false
                 },
                 {
@@ -552,12 +577,12 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "tasa_anual_pct": 28.51,
+                  "tasa_anual_pct": 27.07,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "tasa_anual_pct": 68.62,
+                  "tasa_anual_pct": 69.1,
                   "es_promedio": false
                 },
                 {
@@ -567,7 +592,7 @@
                 },
                 {
                   "entidad": "Falabella",
-                  "tasa_anual_pct": 37.64,
+                  "tasa_anual_pct": 37.77,
                   "es_promedio": false
                 },
                 {
@@ -577,12 +602,12 @@
                 },
                 {
                   "entidad": "Ripley",
-                  "tasa_anual_pct": 60.19,
+                  "tasa_anual_pct": 60.02,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Alfin",
-                  "tasa_anual_pct": 56.38,
+                  "tasa_anual_pct": 57.09,
                   "es_promedio": false
                 },
                 {
@@ -602,22 +627,22 @@
                 },
                 {
                   "entidad": "Compartamos",
-                  "tasa_anual_pct": 49.95,
+                  "tasa_anual_pct": 49.56,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Santander Cons. Bank",
-                  "tasa_anual_pct": null,
+                  "tasa_anual_pct": 38.0,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Efectiva",
-                  "tasa_anual_pct": 82.72,
+                  "tasa_anual_pct": 88.09,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 83.92,
+                  "tasa_anual_pct": 83.66,
                   "es_promedio": true
                 }
               ]
@@ -629,32 +654,37 @@
               "items": [
                 {
                   "entidad": "BBVA",
-                  "tasa_anual_pct": 17.24,
+                  "tasa_anual_pct": 17.26,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Bancom",
-                  "tasa_anual_pct": 14.96,
+                  "tasa_anual_pct": 14.87,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Crédito",
-                  "tasa_anual_pct": 22.5,
+                  "tasa_anual_pct": 22.41,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Pichincha",
-                  "tasa_anual_pct": 13.49,
+                  "tasa_anual_pct": 13.6,
                   "es_promedio": false
                 },
                 {
                   "entidad": "BIF",
-                  "tasa_anual_pct": 17.13,
+                  "tasa_anual_pct": 17.04,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Scotiabank",
-                  "tasa_anual_pct": 18.45,
+                  "tasa_anual_pct": 18.51,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
                   "es_promedio": false
                 },
                 {
@@ -664,22 +694,22 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "tasa_anual_pct": 17.86,
+                  "tasa_anual_pct": 17.76,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "tasa_anual_pct": 35.92,
+                  "tasa_anual_pct": 36.8,
                   "es_promedio": false
                 },
                 {
                   "entidad": "GNB",
-                  "tasa_anual_pct": 12.23,
+                  "tasa_anual_pct": 12.87,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Falabella",
-                  "tasa_anual_pct": 28.66,
+                  "tasa_anual_pct": 28.35,
                   "es_promedio": false
                 },
                 {
@@ -689,12 +719,12 @@
                 },
                 {
                   "entidad": "Ripley",
-                  "tasa_anual_pct": 34.88,
+                  "tasa_anual_pct": 33.78,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Alfin",
-                  "tasa_anual_pct": 51.59,
+                  "tasa_anual_pct": 52.26,
                   "es_promedio": false
                 },
                 {
@@ -714,22 +744,22 @@
                 },
                 {
                   "entidad": "Compartamos",
-                  "tasa_anual_pct": 35.19,
+                  "tasa_anual_pct": 35.02,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Santander Cons. Bank",
-                  "tasa_anual_pct": 45.49,
+                  "tasa_anual_pct": 46.2,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Efectiva",
-                  "tasa_anual_pct": 68.69,
+                  "tasa_anual_pct": 68.91,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 25.37,
+                  "tasa_anual_pct": 25.46,
                   "es_promedio": true
                 }
               ]
@@ -746,7 +776,7 @@
                 },
                 {
                   "entidad": "Bancom",
-                  "tasa_anual_pct": 54.89,
+                  "tasa_anual_pct": 54.55,
                   "es_promedio": false
                 },
                 {
@@ -766,6 +796,11 @@
                 },
                 {
                   "entidad": "Scotiabank",
+                  "tasa_anual_pct": null,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
                   "tasa_anual_pct": null,
                   "es_promedio": false
                 },
@@ -841,7 +876,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 54.89,
+                  "tasa_anual_pct": 54.55,
                   "es_promedio": true
                 }
               ]
@@ -853,32 +888,37 @@
               "items": [
                 {
                   "entidad": "BBVA",
-                  "tasa_anual_pct": 7.68,
+                  "tasa_anual_pct": 7.67,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Bancom",
-                  "tasa_anual_pct": 9.68,
+                  "tasa_anual_pct": 9.66,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Crédito",
-                  "tasa_anual_pct": 8.09,
+                  "tasa_anual_pct": 8.18,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Pichincha",
-                  "tasa_anual_pct": 7.99,
+                  "tasa_anual_pct": 7.95,
                   "es_promedio": false
                 },
                 {
                   "entidad": "BIF",
-                  "tasa_anual_pct": 7.88,
+                  "tasa_anual_pct": 7.95,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Scotiabank",
-                  "tasa_anual_pct": 7.37,
+                  "tasa_anual_pct": 7.42,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
                   "es_promedio": false
                 },
                 {
@@ -888,17 +928,17 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "tasa_anual_pct": 7.6,
+                  "tasa_anual_pct": 7.62,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "tasa_anual_pct": 13.82,
+                  "tasa_anual_pct": 14.08,
                   "es_promedio": false
                 },
                 {
                   "entidad": "GNB",
-                  "tasa_anual_pct": 7.39,
+                  "tasa_anual_pct": 7.4,
                   "es_promedio": false
                 },
                 {
@@ -943,7 +983,7 @@
                 },
                 {
                   "entidad": "Santander Cons. Bank",
-                  "tasa_anual_pct": 10.55,
+                  "tasa_anual_pct": 10.59,
                   "es_promedio": false
                 },
                 {
@@ -953,7 +993,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 7.81,
+                  "tasa_anual_pct": 7.86,
                   "es_promedio": true
                 }
               ]
@@ -965,32 +1005,37 @@
               "items": [
                 {
                   "entidad": "BBVA",
-                  "tasa_anual_pct": 7.68,
+                  "tasa_anual_pct": 7.67,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Bancom",
-                  "tasa_anual_pct": 9.68,
+                  "tasa_anual_pct": 9.66,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Crédito",
-                  "tasa_anual_pct": 8.09,
+                  "tasa_anual_pct": 8.18,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Pichincha",
-                  "tasa_anual_pct": 7.99,
+                  "tasa_anual_pct": 7.95,
                   "es_promedio": false
                 },
                 {
                   "entidad": "BIF",
-                  "tasa_anual_pct": 7.88,
+                  "tasa_anual_pct": 7.95,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Scotiabank",
-                  "tasa_anual_pct": 7.37,
+                  "tasa_anual_pct": 7.42,
+                  "es_promedio": false
+                },
+                {
+                  "entidad": "Citibank",
+                  "tasa_anual_pct": null,
                   "es_promedio": false
                 },
                 {
@@ -1000,17 +1045,17 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "tasa_anual_pct": 7.6,
+                  "tasa_anual_pct": 7.62,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "tasa_anual_pct": 13.82,
+                  "tasa_anual_pct": 14.08,
                   "es_promedio": false
                 },
                 {
                   "entidad": "GNB",
-                  "tasa_anual_pct": 7.39,
+                  "tasa_anual_pct": 7.4,
                   "es_promedio": false
                 },
                 {
@@ -1055,7 +1100,7 @@
                 },
                 {
                   "entidad": "Santander Cons. Bank",
-                  "tasa_anual_pct": 10.55,
+                  "tasa_anual_pct": 10.59,
                   "es_promedio": false
                 },
                 {
@@ -1065,7 +1110,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 7.81,
+                  "tasa_anual_pct": 7.86,
                   "es_promedio": true
                 }
               ]
@@ -1080,9 +1125,9 @@
         "tasas_activas_persona": {
           "label": "TASA DE INTERÉS PROMEDIO DEL SISTEMA DE CAJAS MUNICIPALES",
           "source_url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=C",
-          "source_file": "C_TIActivaTipoCreditoEmpresaMN035346.xlsx",
+          "source_file": "C_TIActivaTipoCreditoEmpresaMN125041.xlsx",
           "cutoff": {
-            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas Durante el Mes Por tipo de Crédito a Octubre del 2026"
+            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas Durante el Mes Por tipo de Crédito a Noviembre del 2026"
           },
           "currency": "PEN",
           "unit": "porcentaje_tasa_anual",
@@ -1108,62 +1153,62 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "tasa_anual_pct": 33.56,
+                  "tasa_anual_pct": 33.14,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "tasa_anual_pct": 30.75,
+                  "tasa_anual_pct": 30.78,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC del Santa",
-                  "tasa_anual_pct": 44.14,
+                  "tasa_anual_pct": 41.92,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "tasa_anual_pct": 31.71,
+                  "tasa_anual_pct": 32.06,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "tasa_anual_pct": 29.99,
+                  "tasa_anual_pct": 31.37,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "tasa_anual_pct": 18.99,
+                  "tasa_anual_pct": 19.35,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "tasa_anual_pct": 40.86,
+                  "tasa_anual_pct": 44.0,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Piura",
-                  "tasa_anual_pct": 44.19,
+                  "tasa_anual_pct": 44.65,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "tasa_anual_pct": 23.26,
+                  "tasa_anual_pct": 23.34,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "tasa_anual_pct": 33.27,
+                  "tasa_anual_pct": 34.01,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "tasa_anual_pct": 22.28,
+                  "tasa_anual_pct": 21.56,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 33.66,
+                  "tasa_anual_pct": 33.76,
                   "es_promedio": true
                 }
               ]
@@ -1210,7 +1255,7 @@
                 },
                 {
                   "entidad": "CMAC Piura",
-                  "tasa_anual_pct": 37.1,
+                  "tasa_anual_pct": 37.56,
                   "es_promedio": false
                 },
                 {
@@ -1230,7 +1275,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 37.1,
+                  "tasa_anual_pct": 37.56,
                   "es_promedio": true
                 }
               ]
@@ -1376,62 +1421,62 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "tasa_anual_pct": 37.78,
+                  "tasa_anual_pct": 36.49,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "tasa_anual_pct": 46.81,
+                  "tasa_anual_pct": 46.56,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC del Santa",
-                  "tasa_anual_pct": 51.12,
+                  "tasa_anual_pct": 51.18,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "tasa_anual_pct": 56.1,
+                  "tasa_anual_pct": 57.21,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "tasa_anual_pct": 36.27,
+                  "tasa_anual_pct": 36.36,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "tasa_anual_pct": 26.58,
+                  "tasa_anual_pct": 26.62,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "tasa_anual_pct": 60.38,
+                  "tasa_anual_pct": 62.13,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Piura",
-                  "tasa_anual_pct": 35.93,
+                  "tasa_anual_pct": 36.11,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "tasa_anual_pct": 39.95,
+                  "tasa_anual_pct": 41.76,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "tasa_anual_pct": 56.86,
+                  "tasa_anual_pct": 58.58,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "tasa_anual_pct": 45.95,
+                  "tasa_anual_pct": 40.18,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 46.62,
+                  "tasa_anual_pct": 46.69,
                   "es_promedio": true
                 }
               ]
@@ -1443,62 +1488,62 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "tasa_anual_pct": 33.27,
+                  "tasa_anual_pct": 32.91,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "tasa_anual_pct": 21.44,
+                  "tasa_anual_pct": 21.6,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC del Santa",
-                  "tasa_anual_pct": 42.17,
+                  "tasa_anual_pct": 39.66,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "tasa_anual_pct": 29.32,
+                  "tasa_anual_pct": 29.7,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "tasa_anual_pct": 28.48,
+                  "tasa_anual_pct": 30.09,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "tasa_anual_pct": 17.32,
+                  "tasa_anual_pct": 17.43,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "tasa_anual_pct": 38.63,
+                  "tasa_anual_pct": 41.61,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Piura",
-                  "tasa_anual_pct": 44.86,
+                  "tasa_anual_pct": 45.37,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "tasa_anual_pct": 21.59,
+                  "tasa_anual_pct": 21.46,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "tasa_anual_pct": 29.48,
+                  "tasa_anual_pct": 30.28,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "tasa_anual_pct": 21.32,
+                  "tasa_anual_pct": 20.75,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 31.44,
+                  "tasa_anual_pct": 31.51,
                   "es_promedio": true
                 }
               ]
@@ -1510,7 +1555,7 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "tasa_anual_pct": 79.72,
+                  "tasa_anual_pct": 80.56,
                   "es_promedio": false
                 },
                 {
@@ -1525,27 +1570,27 @@
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "tasa_anual_pct": 77.9,
+                  "tasa_anual_pct": 75.49,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "tasa_anual_pct": 96.64,
+                  "tasa_anual_pct": 101.12,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "tasa_anual_pct": 103.02,
+                  "tasa_anual_pct": 103.69,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "tasa_anual_pct": 79.4,
+                  "tasa_anual_pct": 83.96,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Piura",
-                  "tasa_anual_pct": 72.73,
+                  "tasa_anual_pct": 73.58,
                   "es_promedio": false
                 },
                 {
@@ -1555,17 +1600,17 @@
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "tasa_anual_pct": 77.35,
+                  "tasa_anual_pct": 77.56,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "tasa_anual_pct": 64.74,
+                  "tasa_anual_pct": 63.23,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 73.98,
+                  "tasa_anual_pct": 74.17,
                   "es_promedio": true
                 }
               ]
@@ -1577,12 +1622,12 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "tasa_anual_pct": 14.34,
+                  "tasa_anual_pct": 14.38,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "tasa_anual_pct": 13.3,
+                  "tasa_anual_pct": 13.54,
                   "es_promedio": false
                 },
                 {
@@ -1592,17 +1637,17 @@
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "tasa_anual_pct": 12.26,
+                  "tasa_anual_pct": 12.33,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "tasa_anual_pct": 13.68,
+                  "tasa_anual_pct": 13.5,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "tasa_anual_pct": 13.76,
+                  "tasa_anual_pct": null,
                   "es_promedio": false
                 },
                 {
@@ -1612,7 +1657,7 @@
                 },
                 {
                   "entidad": "CMAC Piura",
-                  "tasa_anual_pct": 15.22,
+                  "tasa_anual_pct": 14.66,
                   "es_promedio": false
                 },
                 {
@@ -1622,17 +1667,17 @@
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "tasa_anual_pct": 13.14,
+                  "tasa_anual_pct": 12.93,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "tasa_anual_pct": 16.0,
+                  "tasa_anual_pct": 16.3,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 13.68,
+                  "tasa_anual_pct": 13.43,
                   "es_promedio": true
                 }
               ]
@@ -1644,12 +1689,12 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "tasa_anual_pct": 14.34,
+                  "tasa_anual_pct": 14.38,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "tasa_anual_pct": 13.3,
+                  "tasa_anual_pct": 13.54,
                   "es_promedio": false
                 },
                 {
@@ -1659,17 +1704,17 @@
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "tasa_anual_pct": 12.26,
+                  "tasa_anual_pct": 12.33,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "tasa_anual_pct": 13.68,
+                  "tasa_anual_pct": 13.5,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "tasa_anual_pct": 13.76,
+                  "tasa_anual_pct": null,
                   "es_promedio": false
                 },
                 {
@@ -1679,7 +1724,7 @@
                 },
                 {
                   "entidad": "CMAC Piura",
-                  "tasa_anual_pct": 15.22,
+                  "tasa_anual_pct": 14.66,
                   "es_promedio": false
                 },
                 {
@@ -1689,17 +1734,17 @@
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "tasa_anual_pct": 13.14,
+                  "tasa_anual_pct": 12.93,
                   "es_promedio": false
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "tasa_anual_pct": 16.0,
+                  "tasa_anual_pct": 16.3,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 13.68,
+                  "tasa_anual_pct": 13.43,
                   "es_promedio": true
                 }
               ]
@@ -1714,9 +1759,9 @@
         "tasas_activas_persona": {
           "label": "TASA DE INTERÉS PROMEDIO DE LAS EMPRESAS FINANCIERAS",
           "source_url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=F",
-          "source_file": "F_TIActivaTipoCreditoEmpresaMN035418.xlsx",
+          "source_file": "F_TIActivaTipoCreditoEmpresaMN125048.xlsx",
           "cutoff": {
-            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas en los Últimos 30 Días Útiles Por Tipo de Crédito al 11/12/2026"
+            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas en los Últimos 30 Días Útiles Por Tipo de Crédito al 24/12/2026"
           },
           "currency": "PEN",
           "unit": "porcentaje_tasa_anual",
@@ -1742,27 +1787,27 @@
               "items": [
                 {
                   "entidad": "Confianza",
-                  "tasa_anual_pct": 36.57,
+                  "tasa_anual_pct": 36.58,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Qapaq",
-                  "tasa_anual_pct": 91.23,
+                  "tasa_anual_pct": 91.39,
                   "es_promedio": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "tasa_anual_pct": 65.86,
+                  "tasa_anual_pct": 66.94,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Mitsui",
-                  "tasa_anual_pct": 18.05,
+                  "tasa_anual_pct": 18.06,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Proempresa",
-                  "tasa_anual_pct": 41.54,
+                  "tasa_anual_pct": 41.7,
                   "es_promedio": false
                 },
                 {
@@ -1772,7 +1817,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 60.27,
+                  "tasa_anual_pct": 61.15,
                   "es_promedio": true
                 }
               ]
@@ -1794,7 +1839,7 @@
                 },
                 {
                   "entidad": "InFinance XP",
-                  "tasa_anual_pct": 66.25,
+                  "tasa_anual_pct": 67.38,
                   "es_promedio": false
                 },
                 {
@@ -1814,7 +1859,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 66.25,
+                  "tasa_anual_pct": 67.38,
                   "es_promedio": true
                 }
               ]
@@ -1883,7 +1928,7 @@
                 },
                 {
                   "entidad": "Mitsui",
-                  "tasa_anual_pct": 18.05,
+                  "tasa_anual_pct": 18.06,
                   "es_promedio": false
                 },
                 {
@@ -1898,7 +1943,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 18.05,
+                  "tasa_anual_pct": 18.06,
                   "es_promedio": true
                 }
               ]
@@ -1910,17 +1955,17 @@
               "items": [
                 {
                   "entidad": "Confianza",
-                  "tasa_anual_pct": 48.02,
+                  "tasa_anual_pct": 50.5,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Qapaq",
-                  "tasa_anual_pct": 95.03,
+                  "tasa_anual_pct": 97.43,
                   "es_promedio": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "tasa_anual_pct": 42.95,
+                  "tasa_anual_pct": 41.87,
                   "es_promedio": false
                 },
                 {
@@ -1930,7 +1975,7 @@
                 },
                 {
                   "entidad": "Proempresa",
-                  "tasa_anual_pct": 78.6,
+                  "tasa_anual_pct": 77.42,
                   "es_promedio": false
                 },
                 {
@@ -1940,7 +1985,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 52.98,
+                  "tasa_anual_pct": 53.64,
                   "es_promedio": true
                 }
               ]
@@ -1952,7 +1997,7 @@
               "items": [
                 {
                   "entidad": "Confianza",
-                  "tasa_anual_pct": 34.99,
+                  "tasa_anual_pct": 34.9,
                   "es_promedio": false
                 },
                 {
@@ -1962,7 +2007,7 @@
                 },
                 {
                   "entidad": "InFinance XP",
-                  "tasa_anual_pct": 35.14,
+                  "tasa_anual_pct": 34.61,
                   "es_promedio": false
                 },
                 {
@@ -1972,7 +2017,7 @@
                 },
                 {
                   "entidad": "Proempresa",
-                  "tasa_anual_pct": 37.71,
+                  "tasa_anual_pct": 38.05,
                   "es_promedio": false
                 },
                 {
@@ -1982,7 +2027,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 43.32,
+                  "tasa_anual_pct": 43.21,
                   "es_promedio": true
                 }
               ]
@@ -1999,7 +2044,7 @@
                 },
                 {
                   "entidad": "Qapaq",
-                  "tasa_anual_pct": 79.64,
+                  "tasa_anual_pct": 79.86,
                   "es_promedio": false
                 },
                 {
@@ -2024,7 +2069,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 79.64,
+                  "tasa_anual_pct": 79.86,
                   "es_promedio": true
                 }
               ]
@@ -2123,9 +2168,9 @@
         "tasas_activas_persona": {
           "label": "TASA DE INTERÉS PROMEDIO DEL SISTEMA DE CAJAS RURALES DE AHORRO Y CRÉDITO",
           "source_url": "https://www.sbs.gob.pe/app/pp/EstadisticasSAEEPortal/Paginas/TIActivaTipoCreditoEmpresa.aspx?tip=R",
-          "source_file": "R_TIActivaTipoCreditoEmpresaMN041018.xlsx",
+          "source_file": "R_TIActivaTipoCreditoEmpresaMN125055.xlsx",
           "cutoff": {
-            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas Durante el Mes Por tipo de Crédito a Octubre del 2026"
+            "label": "Tasas Activas Anuales de las Operaciones en Moneda Nacional Realizadas Durante el Mes Por tipo de Crédito a Noviembre del 2026"
           },
           "currency": "PEN",
           "unit": "porcentaje_tasa_anual",
@@ -2151,27 +2196,27 @@
               "items": [
                 {
                   "entidad": "Los Andes",
-                  "tasa_anual_pct": 37.14,
+                  "tasa_anual_pct": 35.11,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Prymera",
-                  "tasa_anual_pct": 41.9,
+                  "tasa_anual_pct": 41.57,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Incasur",
-                  "tasa_anual_pct": 19.12,
+                  "tasa_anual_pct": 19.63,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Cencosud Scotia",
-                  "tasa_anual_pct": 80.12,
+                  "tasa_anual_pct": 82.28,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 75.14,
+                  "tasa_anual_pct": 75.87,
                   "es_promedio": true
                 }
               ]
@@ -2198,12 +2243,12 @@
                 },
                 {
                   "entidad": "Cencosud Scotia",
-                  "tasa_anual_pct": 80.12,
+                  "tasa_anual_pct": 82.28,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 80.12,
+                  "tasa_anual_pct": 82.28,
                   "es_promedio": true
                 }
               ]
@@ -2279,17 +2324,17 @@
               "items": [
                 {
                   "entidad": "Los Andes",
-                  "tasa_anual_pct": 39.78,
+                  "tasa_anual_pct": 37.61,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Prymera",
-                  "tasa_anual_pct": 22.92,
+                  "tasa_anual_pct": 32.91,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Incasur",
-                  "tasa_anual_pct": 20.37,
+                  "tasa_anual_pct": 21.55,
                   "es_promedio": false
                 },
                 {
@@ -2299,7 +2344,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 38.19,
+                  "tasa_anual_pct": 37.21,
                   "es_promedio": true
                 }
               ]
@@ -2311,17 +2356,17 @@
               "items": [
                 {
                   "entidad": "Los Andes",
-                  "tasa_anual_pct": 36.75,
+                  "tasa_anual_pct": 34.66,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Prymera",
-                  "tasa_anual_pct": 42.28,
+                  "tasa_anual_pct": 41.7,
                   "es_promedio": false
                 },
                 {
                   "entidad": "Incasur",
-                  "tasa_anual_pct": 19.0,
+                  "tasa_anual_pct": 19.56,
                   "es_promedio": false
                 },
                 {
@@ -2331,7 +2376,7 @@
                 },
                 {
                   "entidad": "Promedio",
-                  "tasa_anual_pct": 36.38,
+                  "tasa_anual_pct": 34.25,
                   "es_promedio": true
                 }
               ]
