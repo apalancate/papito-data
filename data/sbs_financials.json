@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-20T18:03:39+00:00",
+  "generated_at_utc": "2026-12-28T23:13:58+00:00",
   "source": {
     "provider": "Superintendencia de Banca, Seguros y AFP (SBS Perú)",
     "portal_url": "https://www.sbs.gob.pe/estadisticas-y-publicaciones/estadisticas-",
-    "files_base_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/",
+    "files_base_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/",
     "terms_note": "Datos públicos SBS. Verificar términos de uso en el portal SBS antes de redistribución masiva."
   },
   "cutoff": {
     "year": 2026,
-    "month": 10,
-    "month_name": "Octubre",
-    "label": "Octubre 2026"
+    "month": 11,
+    "month_name": "Noviembre",
+    "label": "Noviembre 2026"
   },
   "currency": "PEN",
   "unit": "miles_de_soles",
@@ -24,133 +24,133 @@
           "report_code": "B-2201",
           "sheet": "2",
           "row": "RESULTADO NETO DEL EJERCICIO",
-          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-2201-oc2026.XLS",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/B-2201-no2026.XLS",
           "items": [
             {
               "entidad": "Banco BBVA Perú",
-              "mn_miles_s": 1250196.24973,
-              "me_miles_s": 1097080.79725,
-              "total_miles_s": 2347277.04698
+              "mn_miles_s": 1337212.24074,
+              "me_miles_s": 1200272.03718,
+              "total_miles_s": 2537484.27792
             },
             {
               "entidad": "BANCOM",
-              "mn_miles_s": 27970.54875,
-              "me_miles_s": 6010.36352,
-              "total_miles_s": 33980.91227
+              "mn_miles_s": 30401.07904,
+              "me_miles_s": 6579.60666,
+              "total_miles_s": 36980.6857
             },
             {
               "entidad": "Banco de Crédito del Perú",
-              "mn_miles_s": 3700569.96637,
-              "me_miles_s": 2565831.91789,
-              "total_miles_s": 6266401.88426
+              "mn_miles_s": 4047778.20082,
+              "me_miles_s": 2832176.63325,
+              "total_miles_s": 6879954.83407
             },
             {
               "entidad": "Banco Pichincha",
-              "mn_miles_s": -11151.37605,
-              "me_miles_s": 51014.99227,
-              "total_miles_s": 39863.61622
+              "mn_miles_s": -10404.08494,
+              "me_miles_s": 52325.16088,
+              "total_miles_s": 41921.07594
             },
             {
               "entidad": "Banco Interamericano de Finanzas",
-              "mn_miles_s": 49504.28788,
-              "me_miles_s": 239554.05981,
-              "total_miles_s": 289058.34769
+              "mn_miles_s": 52074.75156,
+              "me_miles_s": 268839.0795,
+              "total_miles_s": 320913.83106
             },
             {
               "entidad": "Scotiabank Perú",
-              "mn_miles_s": 926681.856,
-              "me_miles_s": 401438.24828,
-              "total_miles_s": 1328120.10428
+              "mn_miles_s": 979967.57319,
+              "me_miles_s": 435090.25722,
+              "total_miles_s": 1415057.83041
             },
             {
               "entidad": "Citibank",
-              "mn_miles_s": 154924.12035,
-              "me_miles_s": 68927.02984,
-              "total_miles_s": 223851.15019
+              "mn_miles_s": 142709.94298,
+              "me_miles_s": 95227.8403,
+              "total_miles_s": 237937.78328
             },
             {
               "entidad": "Interbank",
-              "mn_miles_s": 1130399.8943,
-              "me_miles_s": 332829.12348,
-              "total_miles_s": 1463229.01778
+              "mn_miles_s": 1236092.74342,
+              "me_miles_s": 362354.65427,
+              "total_miles_s": 1598447.39769
             },
             {
               "entidad": "Mibanco",
-              "mn_miles_s": 637569.16667,
-              "me_miles_s": -65753.0856,
-              "total_miles_s": 571816.08107
+              "mn_miles_s": 696985.75753,
+              "me_miles_s": -79589.52618,
+              "total_miles_s": 617396.23135
             },
             {
               "entidad": "Banco GNB",
-              "mn_miles_s": 39696.06123,
-              "me_miles_s": 28779.23162,
-              "total_miles_s": 68475.29285
+              "mn_miles_s": 44566.04661,
+              "me_miles_s": 32062.05976,
+              "total_miles_s": 76628.10637
             },
             {
               "entidad": "Banco Falabella Perú",
-              "mn_miles_s": 351035.03423,
-              "me_miles_s": -148385.23765,
-              "total_miles_s": 202649.79658
+              "mn_miles_s": 375917.33659,
+              "me_miles_s": -165588.40987,
+              "total_miles_s": 210328.92672
             },
             {
               "entidad": "Banco Santander Perú",
-              "mn_miles_s": -76463.3476,
-              "me_miles_s": 294289.80427,
-              "total_miles_s": 217826.45667
+              "mn_miles_s": -85041.50973,
+              "me_miles_s": 324281.52736,
+              "total_miles_s": 239240.01763
             },
             {
               "entidad": "Banco Ripley",
-              "mn_miles_s": 135891.40657,
-              "me_miles_s": -73607.7698,
-              "total_miles_s": 62283.63677
+              "mn_miles_s": 147184.70664,
+              "me_miles_s": -80902.78325,
+              "total_miles_s": 66281.92339
             },
             {
               "entidad": "Alfin Banco",
-              "mn_miles_s": 30919.05337,
-              "me_miles_s": -8544.64059,
-              "total_miles_s": 22374.41278
+              "mn_miles_s": 34915.56725,
+              "me_miles_s": -12225.61307,
+              "total_miles_s": 22689.95418
             },
             {
               "entidad": "Banco ICBC",
-              "mn_miles_s": 9297.0846,
-              "me_miles_s": 24595.60737,
-              "total_miles_s": 33892.69197
+              "mn_miles_s": 10914.58202,
+              "me_miles_s": 26077.10543,
+              "total_miles_s": 36991.68745
             },
             {
               "entidad": "Bank of China",
-              "mn_miles_s": 8328.40563,
-              "me_miles_s": 11832.94713,
-              "total_miles_s": 20161.35276
+              "mn_miles_s": 8420.63933,
+              "me_miles_s": 12471.16794,
+              "total_miles_s": 20891.80727
             },
             {
               "entidad": "Banco BCI Perú",
-              "mn_miles_s": -96830.55526,
-              "me_miles_s": 155183.45516,
-              "total_miles_s": 58352.8999
+              "mn_miles_s": -97252.7805,
+              "me_miles_s": 156264.83411,
+              "total_miles_s": 59012.05361
             },
             {
               "entidad": "Compartamos Banco",
-              "mn_miles_s": 312262.16119,
-              "me_miles_s": -21572.51095,
-              "total_miles_s": 290689.65024
+              "mn_miles_s": 343497.59197,
+              "me_miles_s": -23815.47989,
+              "total_miles_s": 319682.11208
             },
             {
               "entidad": "Banco Efectiva*",
-              "mn_miles_s": 91807.61574,
-              "me_miles_s": -8210.7446,
-              "total_miles_s": 83596.87114
+              "mn_miles_s": 98819.0567,
+              "me_miles_s": -9668.38575,
+              "total_miles_s": 89150.67095
             },
             {
               "entidad": "Santander Consumer Bank",
-              "mn_miles_s": 145356.90347,
-              "me_miles_s": -49582.14354,
-              "total_miles_s": 95774.75993
+              "mn_miles_s": 160549.89399,
+              "me_miles_s": -56162.13131,
+              "total_miles_s": 104387.76268
             },
             {
               "entidad": "Banco de Crédito con Sucursales en el Exterior",
-              "mn_miles_s": 3700569.96637,
-              "me_miles_s": 2565831.91771,
-              "total_miles_s": 6266401.88408
+              "mn_miles_s": 4047778.20082,
+              "me_miles_s": 2832176.63317,
+              "total_miles_s": 6879954.83399
             }
           ]
         },
@@ -158,116 +158,116 @@
           "label": "Indicadores Financieros por Empresa Bancaria",
           "report_code": "B-2401",
           "sheet": "3",
-          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-2401-oc2026.XLS",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/B-2401-no2026.XLS",
           "catalog": [
             {
               "key": "solvencia_ratio_capital_global",
-              "label": "Ratio de Capital Global (al 31/08/2026)",
+              "label": "Ratio de Capital Global (al 31/10/2026)",
               "group": "SOLVENCIA",
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 15.831467,
+                  "valor": 16.12192,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 13.657727,
+                  "valor": 13.985706,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 17.523234,
+                  "valor": 17.459468,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 15.733205,
+                  "valor": 15.579482,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 15.211409,
+                  "valor": 15.499765,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 17.384814,
+                  "valor": 17.185362,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 26.359598,
+                  "valor": 23.036274,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 15.249098,
+                  "valor": 14.74267,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 20.93073,
+                  "valor": 20.462685,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 14.339198,
+                  "valor": 13.391067,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 18.565422,
+                  "valor": 18.463053,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 18.450528,
+                  "valor": 18.059484,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 22.064566,
+                  "valor": 22.640334,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 15.674209,
+                  "valor": 15.31205,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 44.818601,
+                  "valor": 43.495033,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 43.693681,
+                  "valor": 39.874402,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 27.226026,
+                  "valor": 24.063138,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 23.585348,
+                  "valor": 24.410735,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 18.486661,
+                  "valor": 18.300653,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 21.5715,
+                  "valor": 22.050529,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 17.13,
+                  "valor": 16.99,
                   "es_total": true
                 }
               ]
@@ -279,107 +279,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 8.01,
+                  "valor": 8.15,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 4.05,
+                  "valor": 4.08,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 10.12,
+                  "valor": 10.16,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 6.2,
+                  "valor": 6.24,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 11.32,
+                  "valor": 10.38,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 5.84,
+                  "valor": 5.98,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 10.09,
+                  "valor": 12.31,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 8.58,
+                  "valor": 8.41,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 7.6,
+                  "valor": 7.56,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 6.2,
+                  "valor": 6.12,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 5.95,
+                  "valor": 6.33,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 7.61,
+                  "valor": 7.82,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 3.6,
+                  "valor": 3.64,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 6.32,
+                  "valor": 6.3,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 2.86,
+                  "valor": 4.4,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 7.27,
+                  "valor": 19.93,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 5.9,
+                  "valor": 6.05,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 4.14,
+                  "valor": 4.02,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 3.51,
+                  "valor": 3.36,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 6.14,
+                  "valor": 6.16,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 8.12,
+                  "valor": 8.23,
                   "es_total": true
                 }
               ]
@@ -391,32 +391,32 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 2.63,
+                  "valor": 2.61,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 4.36,
+                  "valor": 4.56,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 2.6,
+                  "valor": 2.56,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 4.53,
+                  "valor": 4.3,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 3.04,
+                  "valor": 3.05,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 3.46,
+                  "valor": 3.45,
                   "es_total": false
                 },
                 {
@@ -426,42 +426,42 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 2.06,
+                  "valor": 2.02,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 3.79,
+                  "valor": 3.78,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 2.06,
+                  "valor": 1.99,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 2.38,
+                  "valor": 2.41,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 2.25,
+                  "valor": 2.31,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 3.35,
+                  "valor": 3.07,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 2.47,
+                  "valor": 2.59,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 1.07,
+                  "valor": 1.1,
                   "es_total": false
                 },
                 {
@@ -476,22 +476,22 @@
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 5.31,
+                  "valor": 5.28,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 3.41,
+                  "valor": 4.33,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 3.4,
+                  "valor": 3.54,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 2.74,
+                  "valor": 2.72,
                   "es_total": true
                 }
               ]
@@ -503,32 +503,32 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 2.358167,
+                  "valor": 2.344517,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 4.100115,
+                  "valor": 4.325468,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 2.275864,
+                  "valor": 2.223758,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 4.365917,
+                  "valor": 4.176956,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 2.848705,
+                  "valor": 2.893652,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 3.029128,
+                  "valor": 3.004353,
                   "es_total": false
                 },
                 {
@@ -538,42 +538,42 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 1.934134,
+                  "valor": 1.905905,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 2.491385,
+                  "valor": 2.451112,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 1.808539,
+                  "valor": 1.899911,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 2.170656,
+                  "valor": 2.199789,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 1.742137,
+                  "valor": 1.703979,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 3.083952,
+                  "valor": 2.757827,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 2.258402,
+                  "valor": 2.249664,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 1.069088,
+                  "valor": 1.098267,
                   "es_total": false
                 },
                 {
@@ -588,22 +588,22 @@
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 3.217376,
+                  "valor": 3.207789,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 3.112371,
+                  "valor": 3.963818,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 2.420716,
+                  "valor": 2.536828,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 2.394139,
+                  "valor": 2.368298,
                   "es_total": true
                 }
               ]
@@ -615,32 +615,32 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 1.55,
+                  "valor": 1.53,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 2.7,
+                  "valor": 2.65,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 1.09,
+                  "valor": 1.08,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 1.89,
+                  "valor": 1.81,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 1.15,
+                  "valor": 1.12,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 3.73,
+                  "valor": 3.49,
                   "es_total": false
                 },
                 {
@@ -650,37 +650,37 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 0.82,
+                  "valor": 0.83,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 1.12,
+                  "valor": 1.13,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 0.53,
+                  "valor": 0.54,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 0.89,
+                  "valor": 0.83,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 2.33,
+                  "valor": 1.88,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 1.43,
+                  "valor": 1.35,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 0.69,
+                  "valor": 0.72,
                   "es_total": false
                 },
                 {
@@ -705,17 +705,17 @@
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 4.4,
+                  "valor": 4.33,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 3.26,
+                  "valor": 3.21,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 1.53,
+                  "valor": 1.48,
                   "es_total": true
                 }
               ]
@@ -727,22 +727,22 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 3.04,
+                  "valor": 3.03,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 4.12,
+                  "valor": 4.38,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 3.23,
+                  "valor": 3.18,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 5.05,
+                  "valor": 4.83,
                   "es_total": false
                 },
                 {
@@ -752,7 +752,7 @@
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 3.82,
+                  "valor": 3.85,
                   "es_total": false
                 },
                 {
@@ -762,7 +762,7 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 2.36,
+                  "valor": 2.31,
                   "es_total": false
                 },
                 {
@@ -772,27 +772,27 @@
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 2.09,
+                  "valor": 2.02,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 2.38,
+                  "valor": 2.41,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 1.55,
+                  "valor": 1.72,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 3.35,
+                  "valor": 3.07,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 2.74,
+                  "valor": 2.88,
                   "es_total": false
                 },
                 {
@@ -812,22 +812,22 @@
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 5.31,
+                  "valor": 5.28,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 3.41,
+                  "valor": 4.33,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 3.4,
+                  "valor": 3.54,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 3.17,
+                  "valor": 3.15,
                   "es_total": true
                 }
               ]
@@ -844,27 +844,27 @@
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 7.54,
+                  "valor": 7.18,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 1.32,
+                  "valor": 1.29,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 3.03,
-                  "es_total": false
-                },
-                {
-                  "entidad": "B. Interamericano de Finanzas",
                   "valor": 2.85,
                   "es_total": false
                 },
                 {
+                  "entidad": "B. Interamericano de Finanzas",
+                  "valor": 2.9,
+                  "es_total": false
+                },
+                {
                   "entidad": "Scotiabank Perú",
-                  "valor": 2.39,
+                  "valor": 2.27,
                   "es_total": false
                 },
                 {
@@ -874,17 +874,17 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 1.19,
+                  "valor": 1.17,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 17.25,
+                  "valor": 17.23,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 1.97,
+                  "valor": 1.91,
                   "es_total": false
                 },
                 {
@@ -894,7 +894,7 @@
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 2.73,
+                  "valor": 2.7,
                   "es_total": false
                 },
                 {
@@ -909,7 +909,7 @@
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 1.93,
+                  "valor": 1.89,
                   "es_total": false
                 },
                 {
@@ -929,7 +929,7 @@
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 16.07,
+                  "valor": 2.43,
                   "es_total": false
                 },
                 {
@@ -939,7 +939,7 @@
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 1.6,
+                  "valor": 1.57,
                   "es_total": true
                 }
               ]
@@ -951,77 +951,77 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 166.96,
+                  "valor": 169.28,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 172.73,
+                  "valor": 169.07,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 187.73,
+                  "valor": 188.6,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 173.62,
+                  "valor": 178.24,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 192.88,
+                  "valor": 194.64,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 202.67,
+                  "valor": 202.14,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 0.0,
+                  "valor": 1033239.57,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 161.2,
+                  "valor": 164.32,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 165.31,
+                  "valor": 166.72,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 154.93,
+                  "valor": 158.4,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 316.01,
+                  "valor": 312.98,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 193.4,
+                  "valor": 182.26,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 212.35,
+                  "valor": 227.73,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 253.05,
+                  "valor": 251.64,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 158.9,
+                  "valor": 157.14,
                   "es_total": false
                 },
                 {
@@ -1036,22 +1036,22 @@
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 168.11,
+                  "valor": 169.05,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 402.72,
+                  "valor": 334.86,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 275.08,
+                  "valor": 265.27,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 184.99,
+                  "valor": 186.03,
                   "es_total": true
                 }
               ]
@@ -1063,77 +1063,77 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 4.421244,
+                  "valor": 4.332762,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 6.474467,
+                  "valor": 6.650981,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 4.003775,
+                  "valor": 3.973166,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 9.562257,
+                  "valor": 8.524106,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 4.103086,
+                  "valor": 4.027974,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 4.59841,
+                  "valor": 4.561583,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 0.0,
+                  "valor": 0.000117,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 3.902451,
+                  "valor": 3.742903,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 8.131982,
+                  "valor": 7.763902,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 3.442089,
+                  "valor": 3.421639,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 10.871587,
+                  "valor": 10.521831,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 2.332982,
+                  "valor": 2.389368,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 12.560128,
+                  "valor": 12.108652,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 8.334127,
+                  "valor": 8.521542,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 1.069088,
+                  "valor": 1.098267,
                   "es_total": false
                 },
                 {
@@ -1143,27 +1143,27 @@
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 0.541055,
+                  "valor": 0.514784,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 12.011064,
+                  "valor": 11.966955,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 11.649082,
+                  "valor": 11.729873,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 13.60976,
+                  "valor": 13.8012,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 4.637286,
+                  "valor": 4.546522,
                   "es_total": true
                 }
               ]
@@ -1175,77 +1175,77 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 5.938761,
+                  "valor": 5.832206,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 9.127244,
+                  "valor": 9.257404,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 5.077837,
+                  "valor": 5.039068,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 11.403718,
+                  "valor": 10.309097,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 5.239447,
+                  "valor": 5.132669,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 8.271225,
+                  "valor": 7.997682,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 0.0,
+                  "valor": 0.000117,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 4.705649,
+                  "valor": 4.561331,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 9.202077,
+                  "valor": 8.845907,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 3.964219,
+                  "valor": 3.950417,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 11.680678,
+                  "valor": 11.283749,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 4.656904,
+                  "valor": 4.268802,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 13.854706,
+                  "valor": 13.328699,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 8.979771,
+                  "valor": 9.194688,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 1.069088,
+                  "valor": 1.098267,
                   "es_total": false
                 },
                 {
@@ -1255,27 +1255,27 @@
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 0.541055,
+                  "valor": 0.514784,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 12.111415,
+                  "valor": 12.066547,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 15.674805,
+                  "valor": 15.721959,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 16.529501,
+                  "valor": 16.666017,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 6.133845,
+                  "valor": 5.997638,
                   "es_total": true
                 }
               ]
@@ -1287,107 +1287,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 2.921677,
+                  "valor": 2.880979,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 4.888195,
+                  "valor": 4.871039,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 3.521982,
+                  "valor": 3.569829,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 2.545449,
+                  "valor": 2.562867,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 1.9247,
+                  "valor": 1.913827,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 2.682521,
+                  "valor": 2.69619,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 3.534146,
+                  "valor": 3.749583,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 2.861643,
+                  "valor": 2.875834,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 7.682036,
+                  "valor": 7.68823,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 2.228914,
+                  "valor": 2.242923,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 12.400103,
+                  "valor": 12.337107,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 2.362467,
+                  "valor": 2.336607,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 14.389332,
+                  "valor": 14.359257,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 10.32047,
+                  "valor": 10.220555,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 1.240124,
+                  "valor": 1.210028,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 1.138459,
+                  "valor": 1.024095,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 1.456697,
+                  "valor": 1.453379,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 15.097199,
+                  "valor": 14.836835,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 12.272187,
+                  "valor": 12.268643,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 9.773286,
+                  "valor": 9.637571,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 3.516687,
+                  "valor": 3.529042,
                   "es_total": true
                 }
               ]
@@ -1399,107 +1399,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 39.655227,
+                  "valor": 39.672397,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 51.502889,
+                  "valor": 51.608369,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 38.266084,
+                  "valor": 38.670341,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 46.414554,
+                  "valor": 47.628532,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 42.528466,
+                  "valor": 42.849254,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 44.600256,
+                  "valor": 44.792143,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 42.825486,
+                  "valor": 43.907659,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 43.381144,
+                  "valor": 43.433969,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 48.053832,
+                  "valor": 48.059716,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 55.149943,
+                  "valor": 54.915815,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 48.180081,
+                  "valor": 49.049919,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 38.498888,
+                  "valor": 39.461451,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 55.752516,
+                  "valor": 55.766122,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 53.2799,
+                  "valor": 53.385668,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 38.734297,
+                  "valor": 38.663107,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 52.433998,
+                  "valor": 51.746911,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 52.816187,
+                  "valor": 54.823664,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 47.128406,
+                  "valor": 46.83287,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 40.283678,
+                  "valor": 40.789907,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 40.004216,
+                  "valor": 40.04608,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 41.569522,
+                  "valor": 41.817213,
                   "es_total": true
                 }
               ]
@@ -1511,107 +1511,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 81.248599,
+                  "valor": 81.16336,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 94.631781,
+                  "valor": 94.618069,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 77.698033,
+                  "valor": 77.601829,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 86.310217,
+                  "valor": 86.202653,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 86.65327,
+                  "valor": 86.583071,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 82.824202,
+                  "valor": 82.659041,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 69.544116,
+                  "valor": 68.930822,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 82.772839,
+                  "valor": 82.664184,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 94.902867,
+                  "valor": 94.90948,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 91.186517,
+                  "valor": 91.269466,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 75.933172,
+                  "valor": 75.66717,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 85.234068,
+                  "valor": 84.780418,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 76.29966,
+                  "valor": 76.118671,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 83.779276,
+                  "valor": 84.087734,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 83.416244,
+                  "valor": 83.909301,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 85.343064,
+                  "valor": 85.379818,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 91.978808,
+                  "valor": 91.850031,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 90.536117,
+                  "valor": 90.59302,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 86.36006,
+                  "valor": 86.473195,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 88.953054,
+                  "valor": 89.005737,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 81.735384,
+                  "valor": 81.631113,
                   "es_total": true
                 }
               ]
@@ -1623,107 +1623,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 8.724536,
+                  "valor": 8.773122,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 12.959196,
+                  "valor": 13.012579,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 9.224323,
+                  "valor": 9.27267,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 8.414817,
+                  "valor": 8.310516,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 7.567722,
+                  "valor": 7.564622,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 7.680667,
+                  "valor": 7.682527,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 5.790065,
+                  "valor": 6.174249,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 8.959072,
+                  "valor": 8.963228,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 19.534466,
+                  "valor": 19.753971,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 7.43519,
+                  "valor": 7.436676,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 24.659074,
+                  "valor": 24.440438,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 8.400168,
+                  "valor": 8.454748,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 24.862066,
+                  "valor": 24.840931,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 23.712407,
+                  "valor": 23.458904,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 4.750999,
+                  "valor": 4.652174,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 3.884879,
+                  "valor": 3.557696,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 5.961877,
+                  "valor": 5.895381,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 35.2304,
+                  "valor": 35.137618,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 29.427888,
+                  "valor": 29.593302,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 28.594271,
+                  "valor": 28.152154,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 9.679917,
+                  "valor": 9.717716,
                   "es_total": true
                 }
               ]
@@ -1735,107 +1735,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 11036.0,
+                  "valor": 11066.0,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 2539.0,
+                  "valor": 2562.0,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 4806.0,
+                  "valor": 4832.0,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 8142.0,
+                  "valor": 8299.0,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 9749.0,
+                  "valor": 9712.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 8517.0,
+                  "valor": 8549.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 6921.0,
+                  "valor": 7070.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 8113.0,
+                  "valor": 8150.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 1595.0,
+                  "valor": 1614.0,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 7188.0,
+                  "valor": 7167.0,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 2480.0,
+                  "valor": 2569.0,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 25628.0,
+                  "valor": 25544.0,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 1345.0,
+                  "valor": 1316.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 1060.0,
+                  "valor": 1054.0,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 17137.0,
+                  "valor": 16233.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 8040.0,
+                  "valor": 11140.0,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 30057.0,
+                  "valor": 30963.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 687.0,
+                  "valor": 694.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 1568.0,
+                  "valor": 0.0,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 899.0,
+                  "valor": 913.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 5188.0,
+                  "valor": 5336.0,
                   "es_total": true
                 }
               ]
@@ -1847,107 +1847,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 348668.529333,
+                  "valor": 348894.719894,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 56289.946115,
+                  "valor": 61524.524333,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 498592.912585,
+                  "valor": 497306.83747,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 574976.435083,
+                  "valor": 695732.2536,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 280156.058115,
+                  "valor": 282338.868607,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 317748.230886,
+                  "valor": 324249.053027,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 6345022.567,
+                  "valor": 7868099.872,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 409793.039423,
+                  "valor": 402418.254245,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 41864.213667,
+                  "valor": 41351.121021,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 431088.033818,
+                  "valor": 430121.938545,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 69143.867527,
+                  "valor": 72017.399148,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 7466876.142,
+                  "valor": 7194604.641,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 47528.364677,
+                  "valor": 47810.948323,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 33820.042786,
+                  "valor": 36261.076286,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 1366452.33,
+                  "valor": 2192363.14,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 1916447.85,
+                  "valor": 5396353.368,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 3989253.004,
+                  "valor": 4085882.341,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 26537.908223,
+                  "valor": 25855.258,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 14139.091183,
+                  "valor": 14868.421107,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 7548.873452,
+                  "valor": 7523.334551,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 236535.740438,
+                  "valor": 240664.736964,
                   "es_total": true
                 }
               ]
@@ -1959,107 +1959,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 17.82458,
+                  "valor": 17.786389,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 8.680705,
+                  "valor": 8.853257,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 27.689428,
+                  "valor": 27.878791,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 3.96805,
+                  "valor": 3.650788,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 14.649593,
+                  "valor": 14.865293,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 14.052015,
+                  "valor": 13.783979,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 21.714343,
+                  "valor": 21.114415,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 17.443842,
+                  "valor": 17.346844,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 24.007815,
+                  "valor": 23.64626,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 9.584917,
+                  "valor": 9.421593,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 21.251388,
+                  "valor": 21.349519,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 16.606353,
+                  "valor": 16.973443,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 16.639185,
+                  "valor": 16.307847,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 15.049729,
+                  "valor": 14.832147,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 6.479446,
+                  "valor": 6.661753,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 7.209906,
+                  "valor": 7.186974,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 6.32588,
+                  "valor": 6.398898,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 26.785243,
+                  "valor": 26.646277,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 13.762869,
+                  "valor": 13.978333,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 25.671892,
+                  "valor": 24.675122,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 20.193581,
+                  "valor": 20.181771,
                   "es_total": true
                 }
               ]
@@ -2071,107 +2071,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 2.292398,
+                  "valor": 2.283451,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 1.766363,
+                  "valor": 1.809595,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 3.405906,
+                  "valor": 3.413516,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 0.513521,
+                  "valor": 0.474158,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 1.406192,
+                  "valor": 1.428827,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 2.191762,
+                  "valor": 2.147358,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 2.840758,
+                  "valor": 2.698466,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 2.19702,
+                  "valor": 2.188214,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 3.506958,
+                  "valor": 3.451289,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 1.4171,
+                  "valor": 1.412313,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 4.094089,
+                  "valor": 4.005876,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 2.32763,
+                  "valor": 2.350656,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 3.71515,
+                  "valor": 3.674785,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 1.434955,
+                  "valor": 1.39506,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 1.502034,
+                  "valor": 1.519383,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 1.083239,
+                  "valor": 0.966744,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 1.095047,
+                  "valor": 1.087848,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 5.90883,
+                  "valor": 5.934157,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 3.756688,
+                  "valor": 3.750106,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 4.89713,
+                  "valor": 4.646121,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 2.686132,
+                  "valor": 2.675907,
                   "es_total": true
                 }
               ]
@@ -2183,107 +2183,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 24.23,
+                  "valor": 22.05,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 20.15,
+                  "valor": 19.29,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 28.96,
+                  "valor": 27.41,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 36.6,
+                  "valor": 36.46,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 31.3,
+                  "valor": 31.55,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 27.56,
+                  "valor": 26.48,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 101.57,
+                  "valor": 81.69,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 29.09,
+                  "valor": 27.29,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 21.82,
+                  "valor": 22.29,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 34.88,
+                  "valor": 33.71,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 24.18,
+                  "valor": 22.96,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 45.52,
+                  "valor": 48.94,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 33.07,
+                  "valor": 30.23,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 28.48,
+                  "valor": 29.97,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 123.93,
+                  "valor": 113.99,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 206.41,
+                  "valor": 168.89,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 64.05,
+                  "valor": 54.17,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 26.5,
+                  "valor": 25.54,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 25.91,
+                  "valor": 24.65,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 71.06,
+                  "valor": 71.29,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 29.74,
+                  "valor": 28.07,
                   "es_total": true
                 }
               ]
@@ -2295,107 +2295,107 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 50.19,
+                  "valor": 50.09,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 58.11,
+                  "valor": 61.9,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 49.1,
+                  "valor": 45.89,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 44.21,
+                  "valor": 43.22,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 52.59,
+                  "valor": 49.95,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 59.79,
+                  "valor": 54.85,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 85.98,
+                  "valor": 109.74,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 50.63,
+                  "valor": 49.65,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 203.25,
+                  "valor": 169.52,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 50.47,
+                  "valor": 53.8,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Falabella Perú",
-                  "valor": 114.88,
+                  "valor": 149.8,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 44.39,
+                  "valor": 45.37,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Ripley",
-                  "valor": 201.11,
+                  "valor": 343.12,
                   "es_total": false
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 65.24,
+                  "valor": 65.51,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 51.35,
+                  "valor": 63.12,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 96.46,
+                  "valor": 92.38,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 63.86,
+                  "valor": 67.79,
                   "es_total": false
                 },
                 {
                   "entidad": "Compartamos Banco",
-                  "valor": 95.82,
+                  "valor": 97.35,
                   "es_total": false
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 101.31,
+                  "valor": 103.98,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Efectiva****",
-                  "valor": 399811.47,
+                  "valor": 411105.17,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 52.78,
+                  "valor": 51.33,
                   "es_total": true
                 }
               ]
@@ -2407,52 +2407,52 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 0.23,
+                  "valor": 0.18,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 0.85,
+                  "valor": 0.88,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 0.17,
+                  "valor": 0.16,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 3.08,
+                  "valor": 3.22,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 0.36,
+                  "valor": 0.45,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 0.14,
+                  "valor": 0.17,
                   "es_total": false
                 },
                 {
                   "entidad": "Citibank",
-                  "valor": 0.23,
+                  "valor": 0.33,
                   "es_total": false
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 0.34,
+                  "valor": 0.28,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 61.07,
+                  "valor": 59.51,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 1.64,
+                  "valor": 0.41,
                   "es_total": false
                 },
                 {
@@ -2472,22 +2472,22 @@
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 1.19,
+                  "valor": 1.28,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 2.55,
+                  "valor": 7.43,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 3.29,
+                  "valor": 0.83,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 0.24,
+                  "valor": 0.94,
                   "es_total": false
                 },
                 {
@@ -2497,7 +2497,7 @@
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 200.34,
+                  "valor": 21.52,
                   "es_total": false
                 },
                 {
@@ -2507,7 +2507,7 @@
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 0.26,
+                  "valor": 0.25,
                   "es_total": true
                 }
               ]
@@ -2519,32 +2519,32 @@
               "items": [
                 {
                   "entidad": "B. BBVA Perú",
-                  "valor": 0.74,
+                  "valor": 0.77,
                   "es_total": false
                 },
                 {
                   "entidad": "BANCOM",
-                  "valor": 5.79,
+                  "valor": 5.21,
                   "es_total": false
                 },
                 {
                   "entidad": "B. De Crédito del Perú (con sucursales en el exterior)",
-                  "valor": 1.2,
+                  "valor": 1.28,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Pichincha",
-                  "valor": 5.35,
+                  "valor": 5.39,
                   "es_total": false
                 },
                 {
                   "entidad": "B. Interamericano de Finanzas",
-                  "valor": 1.54,
+                  "valor": 1.35,
                   "es_total": false
                 },
                 {
                   "entidad": "Scotiabank Perú",
-                  "valor": 1.3,
+                  "valor": 1.35,
                   "es_total": false
                 },
                 {
@@ -2554,17 +2554,17 @@
                 },
                 {
                   "entidad": "Interbank",
-                  "valor": 1.72,
+                  "valor": 1.64,
                   "es_total": false
                 },
                 {
                   "entidad": "Mibanco",
-                  "valor": 278.7,
+                  "valor": 260.84,
                   "es_total": false
                 },
                 {
                   "entidad": "B. GNB",
-                  "valor": 7.47,
+                  "valor": 9.89,
                   "es_total": false
                 },
                 {
@@ -2574,7 +2574,7 @@
                 },
                 {
                   "entidad": "B. Santander Perú",
-                  "valor": 0.68,
+                  "valor": 0.76,
                   "es_total": false
                 },
                 {
@@ -2584,22 +2584,22 @@
                 },
                 {
                   "entidad": "Alfin Banco",
-                  "valor": 1.87,
+                  "valor": 1.62,
                   "es_total": false
                 },
                 {
                   "entidad": "B. ICBC",
-                  "valor": 1.9,
+                  "valor": 1.63,
                   "es_total": false
                 },
                 {
                   "entidad": "Bank of China",
-                  "valor": 3.57,
+                  "valor": 1.11,
                   "es_total": false
                 },
                 {
                   "entidad": "B. BCI Perú",
-                  "valor": 2.97,
+                  "valor": 2.45,
                   "es_total": false
                 },
                 {
@@ -2609,7 +2609,7 @@
                 },
                 {
                   "entidad": "Santander Consumer Bank",
-                  "valor": 1672.66,
+                  "valor": 6488.91,
                   "es_total": false
                 },
                 {
@@ -2619,7 +2619,7 @@
                 },
                 {
                   "entidad": "Total Banca Múltiple (con sucursales en el exterior) 1/",
-                  "valor": 1.23,
+                  "valor": 1.24,
                   "es_total": true
                 }
               ]
@@ -2636,43 +2636,43 @@
           "report_code": "B-3101",
           "sheet": "2",
           "row": "RESULTADO NETO DEL EJERCICIO",
-          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-3101-oc2026.XLS",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/B-3101-no2026.XLS",
           "items": [
             {
               "entidad": "Financiera Confianza",
-              "mn_miles_s": 64034.79214,
-              "me_miles_s": -242.11511,
-              "total_miles_s": 63792.67703
+              "mn_miles_s": 69489.65035,
+              "me_miles_s": -259.62185,
+              "total_miles_s": 69230.0285
             },
             {
               "entidad": "Financiera Qapaq",
-              "mn_miles_s": 11034.01605,
-              "me_miles_s": 11414.1744,
-              "total_miles_s": 22448.19045
+              "mn_miles_s": 11479.79871,
+              "me_miles_s": 12455.35217,
+              "total_miles_s": 23935.15088
             },
             {
               "entidad": "InFinance XP",
-              "mn_miles_s": 76027.26391,
-              "me_miles_s": -80463.09356,
-              "total_miles_s": -4435.82965
+              "mn_miles_s": 68677.41687,
+              "me_miles_s": -89571.41105,
+              "total_miles_s": -20893.99418
             },
             {
               "entidad": "Mitsui Auto Finance",
-              "mn_miles_s": 64426.30461,
-              "me_miles_s": 13392.9348,
-              "total_miles_s": 77819.23941
+              "mn_miles_s": 69601.32921,
+              "me_miles_s": 14591.12368,
+              "total_miles_s": 84192.45289
             },
             {
               "entidad": "Financiera Proempresa",
-              "mn_miles_s": 14053.78302,
-              "me_miles_s": -3156.25514,
-              "total_miles_s": 10897.52788
+              "mn_miles_s": 15746.54573,
+              "me_miles_s": -3484.13734,
+              "total_miles_s": 12262.40839
             },
             {
               "entidad": "Financiera Surgir",
-              "mn_miles_s": 9557.06608,
-              "me_miles_s": -4547.81823,
-              "total_miles_s": 5009.24785
+              "mn_miles_s": 9933.04179,
+              "me_miles_s": -5193.55774,
+              "total_miles_s": 4739.48405
             }
           ]
         },
@@ -2680,46 +2680,46 @@
           "label": "Indicadores Financieros por Empresa Financiera",
           "report_code": "B-3301",
           "sheet": "3",
-          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/B-3301-oc2026.XLS",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/B-3301-no2026.XLS",
           "catalog": [
             {
               "key": "solvencia_ratio_capital_global",
-              "label": "Ratio de Capital Global (al 31/08/2026)",
+              "label": "Ratio de Capital Global (al 31/10/2026)",
               "group": "SOLVENCIA",
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 15.44,
+                  "valor": 15.42,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 23.99,
+                  "valor": 23.58,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 15.41,
+                  "valor": 15.33,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 19.69,
+                  "valor": 20.06,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 13.52,
+                  "valor": 13.72,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 23.61,
+                  "valor": 21.34,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 17.108336,
+                  "valor": 17.107908,
                   "es_total": true
                 }
               ]
@@ -2731,37 +2731,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 6.79,
+                  "valor": 6.8,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 4.21,
+                  "valor": 4.12,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 4.77,
+                  "valor": 5.04,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 3.05,
+                  "valor": 3.11,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 6.57,
+                  "valor": 6.64,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 1.78,
+                  "valor": 1.81,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 4.52,
+                  "valor": 4.62,
                   "es_total": true
                 }
               ]
@@ -2773,37 +2773,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 4.4,
+                  "valor": 4.31,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 6.57,
+                  "valor": 6.46,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 3.34,
+                  "valor": 3.2,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 4.47,
+                  "valor": 4.55,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 9.4,
+                  "valor": 8.99,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 5.74,
+                  "valor": 6.47,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 4.62,
+                  "valor": 4.56,
                   "es_total": true
                 }
               ]
@@ -2815,37 +2815,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 3.28,
+                  "valor": 3.17,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 4.53,
+                  "valor": 4.46,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 2.96,
+                  "valor": 2.81,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 3.24,
+                  "valor": 3.04,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 7.16,
+                  "valor": 6.72,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 3.53,
+                  "valor": 4.07,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 3.5,
+                  "valor": 3.36,
                   "es_total": true
                 }
               ]
@@ -2857,37 +2857,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 0.79,
+                  "valor": 0.75,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 0.73,
+                  "valor": 0.72,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 0.67,
+                  "valor": 0.65,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 1.98,
+                  "valor": 1.85,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 2.22,
+                  "valor": 2.29,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 1.09,
+                  "valor": 1.16,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 1.15,
+                  "valor": 1.11,
                   "es_total": true
                 }
               ]
@@ -2899,37 +2899,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 150.84,
+                  "valor": 151.96,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 186.83,
+                  "valor": 192.65,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 175.71,
+                  "valor": 180.17,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 202.28,
+                  "valor": 199.04,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 110.65,
+                  "valor": 111.87,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 168.54,
+                  "valor": 156.16,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 164.56,
+                  "valor": 165.17,
                   "es_total": true
                 }
               ]
@@ -2941,37 +2941,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 7.627498,
+                  "valor": 6.80856,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 15.401454,
+                  "valor": 15.466985,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 14.654032,
+                  "valor": 14.254711,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 6.144063,
+                  "valor": 6.14476,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 16.392934,
+                  "valor": 15.961722,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 10.485669,
+                  "valor": 10.951189,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 11.210436,
+                  "valor": 10.681557,
                   "es_total": true
                 }
               ]
@@ -2983,37 +2983,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 8.389833,
+                  "valor": 7.535187,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 16.065406,
+                  "valor": 16.1218,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 15.244072,
+                  "valor": 14.832918,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 8.085109,
+                  "valor": 7.965176,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 18.443655,
+                  "valor": 18.078162,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 11.520304,
+                  "valor": 12.050954,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 12.285499,
+                  "valor": 11.721479,
                   "es_total": true
                 }
               ]
@@ -3025,37 +3025,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 11.26,
+                  "valor": 11.21,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 19.76,
+                  "valor": 19.55,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 17.65,
+                  "valor": 17.75,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 10.28,
+                  "valor": 10.31,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 12.86,
+                  "valor": 13.03,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 20.56,
+                  "valor": 21.21,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 13.35,
+                  "valor": 13.47,
                   "es_total": true
                 }
               ]
@@ -3067,37 +3067,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 59.07,
+                  "valor": 58.95,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 49.13,
+                  "valor": 49.86,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 65.85,
+                  "valor": 66.33,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 54.02,
+                  "valor": 53.89,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 63.61,
+                  "valor": 64.12,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 70.47,
+                  "valor": 71.1,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 60.94,
+                  "valor": 61.17,
                   "es_total": true
                 }
               ]
@@ -3109,37 +3109,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 93.74,
+                  "valor": 93.65,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 96.3,
+                  "valor": 96.34,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 68.98,
+                  "valor": 68.77,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 83.77,
+                  "valor": 83.88,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 96.44,
+                  "valor": 96.48,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 78.13,
+                  "valor": 78.53,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 82.95,
+                  "valor": 82.86,
                   "es_total": true
                 }
               ]
@@ -3151,37 +3151,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 23.16,
+                  "valor": 23.13,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 48.59,
+                  "valor": 47.74,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 23.68,
+                  "valor": 23.52,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 20.92,
+                  "valor": 20.95,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 26.72,
+                  "valor": 26.7,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 29.0,
+                  "valor": 29.54,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 24.93,
+                  "valor": 24.79,
                   "es_total": true
                 }
               ]
@@ -3193,37 +3193,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 845.0,
+                  "valor": 820.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 433.0,
+                  "valor": 432.0,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 1359.0,
+                  "valor": 1406.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 6277.0,
+                  "valor": 6389.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 644.0,
+                  "valor": 634.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 494.0,
+                  "valor": 509.0,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 1084.0,
+                  "valor": 1083.0,
                   "es_total": true
                 }
               ]
@@ -3235,17 +3235,17 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 14789.464142,
+                  "valor": 14636.009627,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 8097.923531,
+                  "valor": 8123.992844,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 20181.843835,
+                  "valor": 20496.451165,
                   "es_total": false
                 },
                 {
@@ -3255,17 +3255,17 @@
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 10026.567708,
+                  "valor": 10136.041812,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 110028.1675,
+                  "valor": 111273.752,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 15499.451971,
+                  "valor": 15545.999066,
                   "es_total": true
                 }
               ]
@@ -3277,37 +3277,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 16.1,
+                  "valor": 15.78,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 35.39,
+                  "valor": 33.52,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": -0.01,
+                  "valor": -4.2,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 18.72,
+                  "valor": 18.37,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 18.62,
+                  "valor": 18.4,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 4.09,
+                  "valor": 3.74,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 14.84,
+                  "valor": 13.46,
                   "es_total": true
                 }
               ]
@@ -3319,22 +3319,22 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 2.53,
+                  "valor": 2.47,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 8.06,
+                  "valor": 7.74,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 0.0,
+                  "valor": -0.63,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 4.99,
+                  "valor": 4.93,
                   "es_total": false
                 },
                 {
@@ -3344,12 +3344,12 @@
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 1.22,
+                  "valor": 1.11,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 2.79,
+                  "valor": 2.52,
                   "es_total": true
                 }
               ]
@@ -3361,37 +3361,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 17.89,
+                  "valor": 18.51,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 44.09,
+                  "valor": 45.41,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 20.27,
+                  "valor": 21.49,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 9.97,
+                  "valor": 9.58,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 32.6,
+                  "valor": 32.76,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 22.14,
+                  "valor": 24.6,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 19.97,
+                  "valor": 20.75,
                   "es_total": true
                 }
               ]
@@ -3403,37 +3403,37 @@
               "items": [
                 {
                   "entidad": "Financiera Confianza",
-                  "valor": 97.57,
+                  "valor": 100.85,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Qapaq",
-                  "valor": 97.54,
+                  "valor": 98.69,
                   "es_total": false
                 },
                 {
                   "entidad": "InFinance XP",
-                  "valor": 103.51,
+                  "valor": 102.67,
                   "es_total": false
                 },
                 {
                   "entidad": "Mitsui Auto Finance",
-                  "valor": 23.05,
+                  "valor": 22.36,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Proempresa",
-                  "valor": 92.54,
+                  "valor": 100.3,
                   "es_total": false
                 },
                 {
                   "entidad": "Financiera Surgir",
-                  "valor": 127.29,
+                  "valor": 129.02,
                   "es_total": false
                 },
                 {
                   "entidad": "Total Empresas Financieras1/",
-                  "valor": 68.91,
+                  "valor": 69.32,
                   "es_total": true
                 }
               ]
@@ -3450,73 +3450,73 @@
           "report_code": "C-1101",
           "sheet": "gyp_cm",
           "row": "RESULTADO NETO DEL EJERCICIO",
-          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-1101-oc2026.XLS",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/C-1101-no2026.XLS",
           "items": [
             {
               "entidad": "CMAC Arequipa**",
-              "mn_miles_s": 325489.73067,
-              "me_miles_s": -47958.34676,
-              "total_miles_s": 277531.38391
+              "mn_miles_s": 360983.44553,
+              "me_miles_s": -54281.80472,
+              "total_miles_s": 306701.64081
             },
             {
               "entidad": "CMAC Cusco",
-              "mn_miles_s": 246934.66754,
-              "me_miles_s": -16106.17123,
-              "total_miles_s": 230828.49631
+              "mn_miles_s": 266453.26642,
+              "me_miles_s": -16535.42063,
+              "total_miles_s": 249917.84579
             },
             {
               "entidad": "CMAC Del Santa",
-              "mn_miles_s": 731.13867,
-              "me_miles_s": -457.84081,
-              "total_miles_s": 273.29786
+              "mn_miles_s": 784.62518,
+              "me_miles_s": -509.23033,
+              "total_miles_s": 275.39485
             },
             {
               "entidad": "CMAC Huancayo",
-              "mn_miles_s": 358226.55842,
-              "me_miles_s": -41873.1689,
-              "total_miles_s": 316353.38952
+              "mn_miles_s": 397370.10075,
+              "me_miles_s": -47428.17283,
+              "total_miles_s": 349941.92792
             },
             {
               "entidad": "CMAC Ica",
-              "mn_miles_s": 71409.94609,
-              "me_miles_s": -21403.73822,
-              "total_miles_s": 50006.20787
+              "mn_miles_s": 78156.88855,
+              "me_miles_s": -25118.50205,
+              "total_miles_s": 53038.3865
             },
             {
               "entidad": "CMAC Maynas",
-              "mn_miles_s": 9429.22111,
-              "me_miles_s": -2738.41797,
-              "total_miles_s": 6690.80314
+              "mn_miles_s": 8411.31395,
+              "me_miles_s": -2992.68723,
+              "total_miles_s": 5418.62672
             },
             {
               "entidad": "CMAC Paita",
-              "mn_miles_s": 1797.52305,
-              "me_miles_s": 37.75406,
-              "total_miles_s": 1835.27711
+              "mn_miles_s": 1745.86171,
+              "me_miles_s": 17.46862,
+              "total_miles_s": 1763.33033
             },
             {
               "entidad": "CMAC Piura***",
-              "mn_miles_s": 298007.73092,
-              "me_miles_s": -42400.79882,
-              "total_miles_s": 255606.9321
+              "mn_miles_s": 320069.19543,
+              "me_miles_s": -47448.66986,
+              "total_miles_s": 272620.52557
             },
             {
               "entidad": "CMAC Tacna",
-              "mn_miles_s": 20319.36148,
-              "me_miles_s": -1203.31352,
-              "total_miles_s": 19116.04796
+              "mn_miles_s": 22223.61628,
+              "me_miles_s": -1496.65367,
+              "total_miles_s": 20726.96261
             },
             {
               "entidad": "CMAC Trujillo",
-              "mn_miles_s": 71548.56461,
-              "me_miles_s": 852.56572,
-              "total_miles_s": 72401.13033
+              "mn_miles_s": 77066.87607,
+              "me_miles_s": 940.09862,
+              "total_miles_s": 78006.97469
             },
             {
               "entidad": "Caja Municipal de Crédito Popular Lima",
-              "mn_miles_s": 13731.07486,
-              "me_miles_s": 8596.99108,
-              "total_miles_s": 22328.06594
+              "mn_miles_s": 14729.70192,
+              "me_miles_s": 9449.64119,
+              "total_miles_s": 24179.34311
             }
           ]
         },
@@ -5110,7 +5110,16 @@
                 }
               ]
             }
-          ]
+          ],
+          "carried_over": true,
+          "carried_over_from_cutoff": {
+            "year": 2026,
+            "month": 10,
+            "month_name": "Octubre",
+            "label": "Octubre 2026"
+          },
+          "missing_source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/C-1301-no2026.XLS",
+          "missing_reason": "HTTP Error 404: Not Found"
         }
       }
     },
@@ -5122,31 +5131,31 @@
           "report_code": "C-2101",
           "sheet": "gyp_cr",
           "row": "RESULTADO NETO DEL EJERCICIO",
-          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-2101-oc2026.XLS",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/C-2101-no2026.XLS",
           "items": [
             {
               "entidad": "CRAC Censosud Scotia",
-              "mn_miles_s": 14664.72852,
-              "me_miles_s": -5182.50254,
-              "total_miles_s": 9482.22598
+              "mn_miles_s": 15476.31779,
+              "me_miles_s": -5738.07899,
+              "total_miles_s": 9738.2388
             },
             {
               "entidad": "CRAC Los Andes",
-              "mn_miles_s": 13111.92455,
-              "me_miles_s": -6580.72833,
-              "total_miles_s": 6531.19622
+              "mn_miles_s": 13884.32737,
+              "me_miles_s": -7154.07852,
+              "total_miles_s": 6730.24885
             },
             {
               "entidad": "CRAC Prymera",
-              "mn_miles_s": 616.45006,
-              "me_miles_s": 1609.03426,
-              "total_miles_s": 2225.48432
+              "mn_miles_s": 738.44375,
+              "me_miles_s": 1691.82327,
+              "total_miles_s": 2430.26702
             },
             {
               "entidad": "CRAC Incasur",
-              "mn_miles_s": 476.07238,
-              "me_miles_s": 231.2096,
-              "total_miles_s": 707.28198
+              "mn_miles_s": 552.64321,
+              "me_miles_s": 310.05976,
+              "total_miles_s": 862.70297
             },
             {
               "entidad": "CRAC del Centro",
@@ -5160,31 +5169,31 @@
           "label": "Indicadores Financieros por Caja Rural de Ahorro y Crédito",
           "report_code": "C-2301",
           "sheet": "Indic-CR",
-          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-2301-oc2026.XLS",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/C-2301-no2026.XLS",
           "catalog": [
             {
               "key": "solvencia_ratio_capital_global",
-              "label": "Ratio de Capital Global (al 30/09/2026)",
+              "label": "Ratio de Capital Global (al 31/10/2026)",
               "group": "SOLVENCIA",
               "items": [
                 {
                   "entidad": "CRAC Cencosud Scotia",
-                  "valor": 17.71,
+                  "valor": 17.52,
                   "es_total": false
                 },
                 {
                   "entidad": "CRAC Los Andes",
-                  "valor": 12.88,
+                  "valor": 13.98,
                   "es_total": false
                 },
                 {
                   "entidad": "CRAC Prymera",
-                  "valor": 14.13,
+                  "valor": 14.09,
                   "es_total": false
                 },
                 {
                   "entidad": "CRAC Incasur",
-                  "valor": 13.99,
+                  "valor": 14.08,
                   "es_total": false
                 },
                 {
@@ -5554,7 +5563,7 @@
                 },
                 {
                   "entidad": "TOTAL CRAC",
-                  "valor": 9.00628,
+                  "valor": 8.959781,
                   "es_total": true
                 }
               ]
@@ -5591,7 +5600,7 @@
                 },
                 {
                   "entidad": "TOTAL CRAC",
-                  "valor": 66.471947,
+                  "valor": 66.34846,
                   "es_total": true
                 }
               ]
@@ -5628,7 +5637,7 @@
                 },
                 {
                   "entidad": "TOTAL CRAC",
-                  "valor": 26.317727,
+                  "valor": 26.187696,
                   "es_total": true
                 }
               ]
@@ -5682,7 +5691,7 @@
                 },
                 {
                   "entidad": "CRAC Los Andes",
-                  "valor": 13840.136857,
+                  "valor": 14111.512089,
                   "es_total": false
                 },
                 {
@@ -5702,7 +5711,7 @@
                 },
                 {
                   "entidad": "TOTAL CRAC",
-                  "valor": 11129.811285,
+                  "valor": 11216.762936,
                   "es_total": true
                 }
               ]
@@ -5776,7 +5785,7 @@
                 },
                 {
                   "entidad": "TOTAL CRAC",
-                  "valor": 4.206029,
+                  "valor": 4.035696,
                   "es_total": true
                 }
               ]
@@ -5813,7 +5822,7 @@
                 },
                 {
                   "entidad": "TOTAL CRAC",
-                  "valor": 0.825895,
+                  "valor": 0.795644,
                   "es_total": true
                 }
               ]
@@ -5936,22 +5945,22 @@
               "items": [
                 {
                   "entidad": "CRAC Cencosud Scotia",
-                  "valor": -3.411378,
+                  "valor": -3.390533,
                   "es_total": false
                 },
                 {
                   "entidad": "CRAC Los Andes",
-                  "valor": 0.842486,
+                  "valor": 0.769709,
                   "es_total": false
                 },
                 {
                   "entidad": "CRAC Prymera",
-                  "valor": 2.468676,
+                  "valor": 2.433242,
                   "es_total": false
                 },
                 {
                   "entidad": "CRAC Incasur",
-                  "valor": 0.41542,
+                  "valor": 0.407362,
                   "es_total": false
                 },
                 {
@@ -5961,7 +5970,7 @@
                 },
                 {
                   "entidad": "TOTAL CRAC",
-                  "valor": -0.989676,
+                  "valor": -0.950914,
                   "es_total": true
                 }
               ]
