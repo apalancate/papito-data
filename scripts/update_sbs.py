@@ -443,7 +443,25 @@ def parse_indicadores(xls_path: Path, sheet_name: str) -> list[dict]:
     return catalog
 
 
-def build_dataset(year: int, month: int, cache_dir: Path) -> dict:
+def load_previous(output_path: Path) -> dict | None:
+    if not output_path.exists():
+        return None
+    try:
+        return json.loads(output_path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def get_previous_report(previous: dict | None, system_key: str, report_key: str) -> dict | None:
+    if not previous:
+        return None
+    try:
+        return previous["systems"][system_key]["reports"][report_key]
+    except Exception:
+        return None
+
+
+def build_dataset(year: int, month: int, cache_dir: Path, previous: dict | None = None) -> dict:
     systems_out = {}
     for key, sysdef in SYSTEMS.items():
         reports_out = {}
@@ -454,17 +472,32 @@ def build_dataset(year: int, month: int, cache_dir: Path) -> dict:
         url = report_url(code, year, month)
         filename = report_filename(code, year, month)
         local = cache_dir / filename
-        print(f"Descargando {url}")
-        download(url, local)
-        items = parse_resultado_neto(local, rdef["pnl_sheet"])
-        reports_out["resultado_neto"] = {
-            "label": rdef["label"],
-            "report_code": code,
-            "sheet": rdef["pnl_sheet"],
-            "row": RESULT_ROW,
-            "source_url": url,
-            "items": items,
-        }
+        try:
+            print(f"Descargando {url}")
+            download(url, local)
+            items = parse_resultado_neto(local, rdef["pnl_sheet"])
+            reports_out["resultado_neto"] = {
+                "label": rdef["label"],
+                "report_code": code,
+                "sheet": rdef["pnl_sheet"],
+                "row": RESULT_ROW,
+                "source_url": url,
+                "items": items,
+            }
+        except Exception as e:
+            prev = get_previous_report(previous, key, "resultado_neto")
+            if not prev:
+                raise
+            carried = dict(prev)
+            carried["carried_over"] = True
+            carried["carried_over_from_cutoff"] = (previous or {}).get("cutoff")
+            carried["missing_source_url"] = url
+            carried["missing_reason"] = str(e)
+            reports_out["resultado_neto"] = carried
+            print(
+                f"AVISO: no se pudo obtener {url} ({e}). "
+                f"Se conserva data previa de {carried.get('source_url')}"
+            )
 
         # Indicadores financieros (todos los indicadores de la hoja)
         ind = sysdef["indicadores"]
@@ -472,16 +505,31 @@ def build_dataset(year: int, month: int, cache_dir: Path) -> dict:
         ind_url = report_url(ind_code, year, month)
         ind_filename = report_filename(ind_code, year, month)
         ind_local = cache_dir / ind_filename
-        print(f"Descargando {ind_url}")
-        download(ind_url, ind_local)
-        catalog = parse_indicadores(ind_local, ind["sheet"])
-        reports_out["indicadores"] = {
-            "label": ind["label"],
-            "report_code": ind_code,
-            "sheet": ind["sheet"],
-            "source_url": ind_url,
-            "catalog": catalog,
-        }
+        try:
+            print(f"Descargando {ind_url}")
+            download(ind_url, ind_local)
+            catalog = parse_indicadores(ind_local, ind["sheet"])
+            reports_out["indicadores"] = {
+                "label": ind["label"],
+                "report_code": ind_code,
+                "sheet": ind["sheet"],
+                "source_url": ind_url,
+                "catalog": catalog,
+            }
+        except Exception as e:
+            prev = get_previous_report(previous, key, "indicadores")
+            if not prev:
+                raise
+            carried = dict(prev)
+            carried["carried_over"] = True
+            carried["carried_over_from_cutoff"] = (previous or {}).get("cutoff")
+            carried["missing_source_url"] = ind_url
+            carried["missing_reason"] = str(e)
+            reports_out["indicadores"] = carried
+            print(
+                f"AVISO: no se pudo obtener {ind_url} ({e}). "
+                f"Se conserva data previa de {carried.get('source_url')}"
+            )
 
         systems_out[key] = {"label": sysdef["label"], "reports": reports_out}
 
@@ -556,8 +604,9 @@ def main(argv: list[str]) -> int:
         parser.error("month debe estar entre 1 y 12")
 
     cache_dir = Path(args.cache_dir)
-    data = build_dataset(year, month, cache_dir)
     out = Path(args.output)
+    previous = load_previous(out)
+    data = build_dataset(year, month, cache_dir, previous)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"OK -> {out}")
@@ -565,7 +614,12 @@ def main(argv: list[str]) -> int:
     for k, v in data["systems"].items():
         n = len(v["reports"]["resultado_neto"]["items"])
         ni = len(v["reports"]["indicadores"].get("catalog", []))
-        print(f"  {k}: {n} entidades, {ni} indicadores")
+        carried = []
+        for rk, rv in v["reports"].items():
+            if rv.get("carried_over"):
+                carried.append(rk)
+        suffix = f" (carry-over: {', '.join(carried)})" if carried else ""
+        print(f"  {k}: {n} entidades, {ni} indicadores{suffix}")
     return 0
 
 
