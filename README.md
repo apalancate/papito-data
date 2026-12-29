@@ -50,6 +50,7 @@ Fuentes oficiales:
   - `label`: nombre del indicador **tal como aparece** en el reporte SBS (fuente de verdad para mostrar al usuario).
   - `group`: grupo/sección (ej. `SOLVENCIA`, `CALIDAD DE ACTIVOS`, `RENTABILIDAD`, etc., cuando existe).
   - `items[]`: `{ entidad, valor, es_total }` (`valor` numérico según el reporte; `es_total` marca filas agregadas tipo "TOTAL ...").
+- Campos opcionales (carry-over) a nivel de reporte (`systems.<sistema>.reports.resultado_neto` / `systems.<sistema>.reports.indicadores`), cuando un XLS oficial no estuvo disponible en el corte (faltante, error de descarga o parseo) y existía data previa: `carried_over: true`, `carried_over_from_cutoff` (`year`, `month`, `label`), `missing_source_url`, `missing_reason`. En ese caso `source_url` se mantiene como la URL del dato conservado (no se inventan cifras). Si no existe data previa para ese reporte, el script falla.
 
 ## Actualizar datos
 
@@ -65,6 +66,8 @@ python scripts/update_sbs.py --latest
 ```
 
 El script descarga los XLS oficiales de la SBS, extrae los valores y reescribe `data/sbs_financials.json`.
+
+Si un reporte esperado no está disponible en la SBS para el corte (por ejemplo, el XLS responde 404 o falla su parseo) y existe un `data/sbs_financials.json` previo, el script conserva el último dato disponible de ese reporte y lo marca con `carried_over=true` (sin inventar cifras). Si no hay dato previo para ese reporte, el script se detiene con error.
 
 ## Actualización automática (GitHub Actions)
 
