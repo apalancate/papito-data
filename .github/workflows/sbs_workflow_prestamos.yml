@@ -1,0 +1,48 @@
+name: Update SBS Préstamos
+
+"on":
+  workflow_dispatch:
+  push:
+    paths:
+      - "data/B_TIActivaTipoCreditoEmpresaMN*.xlsx"
+      - "data/C_TIActivaTipoCreditoEmpresaMN*.xlsx"
+      - "data/F_TIActivaTipoCreditoEmpresaMN*.xlsx"
+      - "data/R_TIActivaTipoCreditoEmpresaMN*.xlsx"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate JSON
+        shell: bash
+        run: |
+          set -euo pipefail
+          python scripts/sbs_update_prestamos.py
+
+      - name: Commit and push if changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add data/sbs_data_prestamos.json
+          if git diff --cached --quiet -- data/sbs_data_prestamos.json; then
+            echo "Sin cambios en data/sbs_data_prestamos.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: actualiza sbs_data_prestamos.json (tasas SBS)"
+          git push
