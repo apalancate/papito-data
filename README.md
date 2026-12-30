@@ -4,7 +4,7 @@ Datos públicos de la SBS (Perú) para consumo de la app **Apalancate** (y uso p
 
 ## Qué contiene
 
-`data/sbs_financials.json` con datos extraídos de los reportes oficiales publicados por la SBS (Perú).
+`data/sbs_data_salud.json` con datos extraídos de los reportes oficiales publicados por la SBS (Perú).
 
 ### 1) Resultado neto (utilidad/pérdida) — Estado de Ganancias y Pérdidas
 
@@ -59,27 +59,27 @@ Requiere Python 3.10+.
 ```bash
 pip install -r requirements.txt
 # Corte explícito (ej. Octubre 2026 = mes 10)
-python scripts/update_sbs.py --year 2026 --month 10
+python scripts/sbs_update_salud.py --year 2026 --month 10
 
 # O detectar el último corte disponible (prueba meses hacia atrás)
-python scripts/update_sbs.py --latest
+python scripts/sbs_update_salud.py --latest
 ```
 
-El script descarga los XLS oficiales de la SBS, extrae los valores y reescribe `data/sbs_financials.json`.
+El script descarga los XLS oficiales de la SBS, extrae los valores y reescribe `data/sbs_data_salud.json`.
 
-Si un reporte esperado no está disponible en la SBS para el corte (por ejemplo, el XLS responde 404 o falla su parseo) y existe un `data/sbs_financials.json` previo, el script conserva el último dato disponible de ese reporte y lo marca con `carried_over=true` (sin inventar cifras). Si no hay dato previo para ese reporte, el script se detiene con error.
+Si un reporte esperado no está disponible en la SBS para el corte (por ejemplo, el XLS responde 404 o falla su parseo) y existe un `data/sbs_data_salud.json` previo, el script conserva el último dato disponible de ese reporte y lo marca con `carried_over=true` (sin inventar cifras). Si no hay dato previo para ese reporte, el script se detiene con error.
 
 ## Actualización automática (GitHub Actions)
 
-El workflow `.github/workflows/update-sbs-data.yml` permite:
-- Ejecución manual (**Actions → Update SBS data → Run workflow**) con `year`/`month` opcionales.
+El workflow `.github/workflows/sbs_workflow_salud.yml` permite:
+- Ejecución manual (**Actions → Update SBS Salud Financiera → Run workflow**) con `year`/`month` opcionales.
 - Ejecución programada (cron mensual) que intenta detectar el último corte con `--latest`.
 
-Si hay cambios, el workflow hace commit de `data/sbs_financials.json`.
+Si hay cambios, el workflow hace commit de `data/sbs_data_salud.json`.
 
 ## Uso desde la app
 
 La app puede leer el JSON crudo (raw) desde GitHub:
-`https://raw.githubusercontent.com/<OWNER>/papito-data/main/data/sbs_financials.json`
+`https://raw.githubusercontent.com/<OWNER>/papito-data/main/data/sbs_data_salud.json`
 
 (Reemplaza `<OWNER>` por tu usuario/organización de GitHub.)
