@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-12-28T23:04:09+00:00",
+  "generated_at_utc": "2026-12-30T05:52:27+00:00",
   "source": {
     "provider": "Superintendencia de Banca, Seguros y AFP (SBS Perú)",
     "portal_url": "https://www.sbs.gob.pe/estadisticas-y-publicaciones/estadisticas-",
@@ -3524,61 +3524,61 @@
           "label": "Indicadores Financieros por Caja Municipal",
           "report_code": "C-1301",
           "sheet": "Indic-CM",
-          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Octubre/C-1301-oc2026.XLS",
+          "source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/C-1301-no2026.XLS",
           "catalog": [
             {
               "key": "solvencia_ratio_capital_global",
-              "label": "Ratio de Capital Global (al 30/09/2026)",
+              "label": "Ratio de Capital Global (al 31/10/2026)",
               "group": "SOLVENCIA",
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 15.01,
+                  "valor": 14.989351,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 14.78,
+                  "valor": 14.740649,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 13.56,
+                  "valor": 13.67243,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 15.17,
+                  "valor": 15.234396,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 15.92,
+                  "valor": 15.818621,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 15.39,
+                  "valor": 15.249037,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 13.93,
+                  "valor": 14.0124,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 16.57,
+                  "valor": 16.56116,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 18.4,
+                  "valor": 18.333638,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 17.06,
+                  "valor": 17.013068,
                   "es_total": false
                 },
                 {
@@ -3588,7 +3588,7 @@
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 14.11,
+                  "valor": 14.018347,
                   "es_total": false
                 },
                 {
@@ -3605,67 +3605,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 11.14,
+                  "valor": 11.24,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 9.11,
+                  "valor": 9.09,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 2.48,
+                  "valor": 2.5,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 8.39,
+                  "valor": 8.45,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 8.61,
+                  "valor": 8.65,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 5.81,
+                  "valor": 5.79,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 5.88,
+                  "valor": 5.87,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 9.35,
+                  "valor": 9.52,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 5.41,
+                  "valor": 5.45,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 5.24,
+                  "valor": 5.29,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 8.68,
+                  "valor": 8.75,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 4.99,
+                  "valor": 5.04,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 8.59,
+                  "valor": 8.66,
                   "es_total": true
                 }
               ]
@@ -3677,67 +3677,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 4.5,
-                  "es_total": false
-                },
-                {
-                  "entidad": "CMAC Cusco",
-                  "valor": 4.1,
-                  "es_total": false
-                },
-                {
-                  "entidad": "CMAC Del Santa",
-                  "valor": 15.14,
-                  "es_total": false
-                },
-                {
-                  "entidad": "CMAC Huancayo",
                   "valor": 4.44,
                   "es_total": false
                 },
                 {
+                  "entidad": "CMAC Cusco",
+                  "valor": 4.19,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Del Santa",
+                  "valor": 15.62,
+                  "es_total": false
+                },
+                {
+                  "entidad": "CMAC Huancayo",
+                  "valor": 4.18,
+                  "es_total": false
+                },
+                {
                   "entidad": "CMAC Ica",
-                  "valor": 4.57,
+                  "valor": 4.25,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 8.71,
+                  "valor": 9.08,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 10.75,
+                  "valor": 10.06,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 6.77,
+                  "valor": 6.76,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 6.21,
+                  "valor": 6.11,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 5.32,
+                  "valor": 5.3,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 4.99,
+                  "valor": 4.9,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 4.78,
+                  "valor": 5.13,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 4.98,
+                  "valor": 4.91,
                   "es_total": true
                 }
               ]
@@ -3749,67 +3749,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 3.606505,
+                  "valor": 3.524243,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 3.634203,
+                  "valor": 3.680957,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 13.761992,
+                  "valor": 14.297578,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 3.635859,
+                  "valor": 3.35394,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 3.337824,
+                  "valor": 3.259912,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 7.47245,
+                  "valor": 7.655213,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 9.381171,
+                  "valor": 9.231505,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 5.815554,
+                  "valor": 5.76287,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 5.270972,
+                  "valor": 5.124931,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 4.593578,
+                  "valor": 4.466956,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 4.162969,
+                  "valor": 4.057895,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 3.430984,
+                  "valor": 3.663719,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 4.151886,
+                  "valor": 4.051899,
                   "es_total": true
                 }
               ]
@@ -3821,67 +3821,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 4.51,
+                  "valor": 4.46,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 4.05,
+                  "valor": 4.14,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 15.16,
+                  "valor": 15.64,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 4.44,
+                  "valor": 4.17,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 4.57,
+                  "valor": 4.25,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 8.74,
+                  "valor": 9.1,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 10.63,
+                  "valor": 9.94,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 6.79,
+                  "valor": 6.77,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 6.12,
+                  "valor": 6.02,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 5.31,
+                  "valor": 5.3,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 4.98,
+                  "valor": 4.9,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 4.81,
+                  "valor": 5.17,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 4.98,
+                  "valor": 4.9,
                   "es_total": true
                 }
               ]
@@ -3893,12 +3893,12 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 1.91,
+                  "valor": 1.48,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 27.35,
+                  "valor": 27.99,
                   "es_total": false
                 },
                 {
@@ -3908,7 +3908,7 @@
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 13.38,
+                  "valor": 13.76,
                   "es_total": false
                 },
                 {
@@ -3928,7 +3928,7 @@
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 2.83,
+                  "valor": 3.0,
                   "es_total": false
                 },
                 {
@@ -3938,22 +3938,22 @@
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 70.75,
+                  "valor": 73.57,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 7.15,
+                  "valor": 6.32,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 3.34,
+                  "valor": 3.46,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 6.7,
+                  "valor": 6.03,
                   "es_total": true
                 }
               ]
@@ -3965,67 +3965,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 142.61,
+                  "valor": 142.49,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 201.07,
+                  "valor": 199.77,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 83.72,
+                  "valor": 83.74,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 155.48,
+                  "valor": 159.31,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 156.9,
+                  "valor": 165.81,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 113.84,
+                  "valor": 112.51,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 101.61,
+                  "valor": 111.97,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 179.25,
+                  "valor": 179.55,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 118.2,
+                  "valor": 118.32,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 173.96,
+                  "valor": 172.76,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 162.91,
+                  "valor": 164.25,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 136.04,
+                  "valor": 129.54,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 162.52,
+                  "valor": 163.69,
                   "es_total": true
                 }
               ]
@@ -4037,67 +4037,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 6.08,
+                  "valor": 5.98,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 4.86,
+                  "valor": 4.95,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 16.87,
+                  "valor": 17.17,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 5.58,
+                  "valor": 5.33,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 5.16,
+                  "valor": 5.09,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 10.08,
+                  "valor": 10.44,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 12.46,
+                  "valor": 12.64,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 9.24,
+                  "valor": 9.19,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 6.77,
+                  "valor": 6.64,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 6.87,
+                  "valor": 6.83,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 6.4,
+                  "valor": 6.31,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 5.67,
+                  "valor": 6.1,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 6.39,
+                  "valor": 6.3,
                   "es_total": true
                 }
               ]
@@ -4253,67 +4253,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 6.710232,
+                  "valor": 6.748535,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 7.637909,
+                  "valor": 7.597663,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 16.859672,
+                  "valor": 16.998645,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 7.203482,
+                  "valor": 7.191655,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 11.144796,
+                  "valor": 11.127963,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 11.956234,
+                  "valor": 11.983526,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 16.590707,
+                  "valor": 16.607943,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 9.433523,
+                  "valor": 9.492926,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 8.882582,
+                  "valor": 8.898817,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 10.21136,
+                  "valor": 10.266805,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 8.088675,
+                  "valor": 8.103407,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 13.593861,
+                  "valor": 13.586881,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 8.166611,
+                  "valor": 8.181622,
                   "es_total": true
                 }
               ]
@@ -4325,67 +4325,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 47.097918,
+                  "valor": 47.059677,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 53.866272,
+                  "valor": 53.392749,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 79.123446,
+                  "valor": 78.787913,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 45.433565,
+                  "valor": 45.20187,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 64.636995,
+                  "valor": 64.445507,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 71.540946,
+                  "valor": 71.392238,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 77.22154,
+                  "valor": 77.35193,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 58.529768,
+                  "valor": 58.954641,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 61.28799,
+                  "valor": 61.342506,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 62.837344,
+                  "valor": 63.020882,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 52.869624,
+                  "valor": 52.79637,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 59.913955,
+                  "valor": 59.89069,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 53.012987,
+                  "valor": 52.941137,
                   "es_total": true
                 }
               ]
@@ -4397,67 +4397,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 17.569706,
+                  "valor": 17.559944,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 17.657225,
+                  "valor": 17.682362,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 25.721664,
+                  "valor": 26.158514,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 18.602931,
+                  "valor": 18.592712,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 19.759137,
+                  "valor": 19.830197,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 22.74847,
+                  "valor": 22.799804,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 25.827864,
+                  "valor": 25.667058,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 20.89632,
+                  "valor": 20.861756,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 17.749731,
+                  "valor": 17.693756,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 18.980876,
+                  "valor": 18.979364,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 18.697174,
+                  "valor": 18.693764,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 25.572781,
+                  "valor": 25.572994,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 18.79682,
+                  "valor": 18.793957,
                   "es_total": true
                 }
               ]
@@ -4469,67 +4469,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 2039.921581,
+                  "valor": 2022.962006,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 1496.894968,
+                  "valor": 1519.686959,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 421.053422,
+                  "valor": 434.649268,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 1717.930222,
+                  "valor": 1704.801767,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 1249.938542,
+                  "valor": 1264.613349,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 856.805988,
+                  "valor": 853.947284,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 564.262756,
+                  "valor": 547.705573,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 1631.533052,
+                  "valor": 1630.416294,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 1106.428245,
+                  "valor": 1104.006894,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 1184.198784,
+                  "valor": 1182.856616,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 1583.227121,
+                  "valor": 1582.384203,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 1104.203097,
+                  "valor": 1093.413305,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 1572.895265,
+                  "valor": 1571.69188,
                   "es_total": true
                 }
               ]
@@ -4541,67 +4541,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 48213.103111,
+                  "valor": 48603.861064,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 46219.06217,
+                  "valor": 46922.801882,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 10105.282127,
+                  "valor": 10170.792873,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 38441.138237,
+                  "valor": 38713.206789,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 36844.342247,
+                  "valor": 37471.466322,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 15892.369124,
+                  "valor": 16059.718273,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 13108.257865,
+                  "valor": 13102.802565,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 31315.145642,
+                  "valor": 31514.037466,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 26111.706588,
+                  "valor": 26459.365236,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 29681.019057,
+                  "valor": 29486.164464,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 37663.104805,
+                  "valor": 37959.016457,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 18127.334173,
+                  "valor": 18405.790628,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 37058.386196,
+                  "valor": 37355.314802,
                   "es_total": true
                 }
               ]
@@ -4613,67 +4613,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 90.28,
+                  "valor": 89.06,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 84.79,
+                  "valor": 83.56,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 111.88,
+                  "valor": 111.91,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 85.68,
+                  "valor": 85.81,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 88.65,
+                  "valor": 87.6,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 89.67,
+                  "valor": 87.53,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 102.3,
+                  "valor": 102.53,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 89.15,
+                  "valor": 90.37,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 102.16,
+                  "valor": 101.59,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 83.13,
+                  "valor": 83.02,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 87.75,
+                  "valor": 87.35,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 91.57,
+                  "valor": 91.06,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 87.81,
+                  "valor": 87.41,
                   "es_total": true
                 }
               ]
@@ -4685,67 +4685,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 24.327274,
+                  "valor": 25.301549,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 27.131403,
+                  "valor": 27.844523,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 1.342666,
+                  "valor": 1.305773,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 28.947474,
+                  "valor": 28.529532,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 16.738484,
+                  "valor": 16.467132,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 8.895183,
+                  "valor": 6.906079,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 8.663539,
+                  "valor": 7.357557,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 30.071196,
+                  "valor": 29.510168,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 14.208332,
+                  "valor": 13.904403,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 12.705278,
+                  "valor": 12.61202,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 24.383041,
+                  "valor": 24.471019,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 28.390211,
+                  "valor": 28.357589,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 24.459085,
+                  "valor": 24.545275,
                   "es_total": true
                 }
               ]
@@ -4757,67 +4757,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 2.329459,
+                  "valor": 2.440564,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 3.155344,
+                  "valor": 3.26966,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 0.261807,
+                  "valor": 0.257087,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 3.562139,
+                  "valor": 3.554487,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 2.107071,
+                  "valor": 2.08084,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 1.339103,
+                  "valor": 1.04631,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 1.194332,
+                  "valor": 1.013316,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 3.630667,
+                  "valor": 3.679451,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 2.449648,
+                  "valor": 2.402587,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 2.207322,
+                  "valor": 2.191139,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 2.918048,
+                  "valor": 2.963061,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 4.417233,
+                  "valor": 4.457336,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 2.940027,
+                  "valor": 2.985151,
                   "es_total": true
                 }
               ]
@@ -4829,67 +4829,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 19.01,
+                  "valor": 18.37,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 22.0,
+                  "valor": 20.59,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 29.43,
+                  "valor": 30.3,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 22.67,
+                  "valor": 22.41,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 21.55,
+                  "valor": 21.17,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 19.34,
+                  "valor": 18.79,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 25.15,
+                  "valor": 24.87,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 22.84,
+                  "valor": 22.57,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 23.58,
+                  "valor": 23.32,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 20.87,
+                  "valor": 21.3,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 21.39,
+                  "valor": 20.9,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 20.92,
+                  "valor": 19.88,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 21.39,
+                  "valor": 20.88,
                   "es_total": true
                 }
               ]
@@ -4901,67 +4901,67 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 105.3,
+                  "valor": 106.34,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 98.43,
+                  "valor": 99.16,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": 93.42,
+                  "valor": 96.48,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 101.47,
+                  "valor": 102.98,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 65.0,
+                  "valor": 67.05,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 157.2,
+                  "valor": 159.76,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 99.05,
+                  "valor": 100.79,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 96.94,
+                  "valor": 92.85,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": 98.1,
+                  "valor": 97.24,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 91.89,
+                  "valor": 93.09,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 101.41,
+                  "valor": 101.81,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 49.25,
+                  "valor": 49.71,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 100.58,
+                  "valor": 100.97,
                   "es_total": true
                 }
               ]
@@ -4973,12 +4973,12 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 12.44,
+                  "valor": 13.69,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 9.79,
+                  "valor": 8.95,
                   "es_total": false
                 },
                 {
@@ -4988,27 +4988,27 @@
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 9.76,
+                  "valor": 9.35,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": 9.99,
+                  "valor": 9.9,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": 3.59,
+                  "valor": 4.39,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": 3.85,
+                  "valor": 3.73,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": 1.16,
+                  "valor": 1.07,
                   "es_total": false
                 },
                 {
@@ -5018,22 +5018,22 @@
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 9.83,
+                  "valor": 9.78,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CMAC",
-                  "valor": 8.88,
+                  "valor": 8.98,
                   "es_total": true
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 1.46,
+                  "valor": 1.43,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 8.77,
+                  "valor": 8.87,
                   "es_total": true
                 }
               ]
@@ -5045,52 +5045,52 @@
               "items": [
                 {
                   "entidad": "CMAC Arequipa",
-                  "valor": 0.462972,
+                  "valor": 0.457791,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Cusco",
-                  "valor": 0.031965,
+                  "valor": 0.031577,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Del Santa",
-                  "valor": -0.075615,
+                  "valor": -0.075696,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Huancayo",
-                  "valor": 0.070113,
+                  "valor": 0.068735,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Ica",
-                  "valor": -0.030294,
+                  "valor": -0.030047,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Maynas",
-                  "valor": -0.277346,
+                  "valor": -0.275958,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Paita",
-                  "valor": -0.174304,
+                  "valor": -0.173082,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Piura 1/",
-                  "valor": -0.415957,
+                  "valor": -0.40918,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Tacna",
-                  "valor": -0.35466,
+                  "valor": -0.350822,
                   "es_total": false
                 },
                 {
                   "entidad": "CMAC Trujillo",
-                  "valor": 0.005346,
+                  "valor": 0.005289,
                   "es_total": false
                 },
                 {
@@ -5100,26 +5100,17 @@
                 },
                 {
                   "entidad": "CMCP Lima",
-                  "valor": 0.142117,
+                  "valor": 0.139813,
                   "es_total": false
                 },
                 {
                   "entidad": "TOTAL CM",
-                  "valor": 0.048444,
+                  "valor": 0.04777,
                   "es_total": true
                 }
               ]
             }
-          ],
-          "carried_over": true,
-          "carried_over_from_cutoff": {
-            "year": 2026,
-            "month": 10,
-            "month_name": "Octubre",
-            "label": "Octubre 2026"
-          },
-          "missing_source_url": "https://intranet2.sbs.gob.pe/estadistica/financiera/2026/Noviembre/C-1301-no2026.XLS",
-          "missing_reason": "HTTP Error 404: Not Found"
+          ]
         }
       }
     },
